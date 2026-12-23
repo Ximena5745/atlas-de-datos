@@ -43,7 +43,7 @@ const VISTAS = {
         <div class="tarjeta" style="border-left:4px solid var(--b${i + 1})"><b>Proyecto integrador:</b> ${b.proyecto} ${T[b.id + "-P"] ? `<a class="btn" href="#/tema/${b.id}-P">Abrir proyecto</a>` : `<span class="estado">Pendiente</span>`}</div>` : "").join("");
   },
   tema(codigo, paso) {
-    const nb = +String(codigo).slice(1, 3) || 1;
+    const nb = +String(codigo).slice(1, 3) || 1;   // "PF" no pertenece a un bloque
     const t = temas().find(x => x.codigo === codigo) || (T[codigo] && { codigo, nombre: T[codigo].titulo, bloque: P.bloques[nb - 1], n: nb });
     if (!t) return VISTAS.temario();
     const c = T[codigo];
@@ -74,7 +74,7 @@ const VISTAS = {
   proyectos() {
     return heroe("Proyectos", "Cinco integradores, un proyecto final multisectorial y un banco de alternativas.") +
       `<h2>Integradores</h2><div class="rejilla">${P.bloques.map((b, i) => `<div class="tarjeta" style="--c:var(--b${i + 1})"><span class="num">${i + 1}</span><h3>${b.nombre}</h3><p>${b.proyecto}</p>${T[b.id + "-P"] ? `<a class="btn" href="#/tema/${b.id}-P">Abrir proyecto</a>` : `<span class="estado">Pendiente</span>`}</div>`).join("")}</div>
-       <div class="hoja"><h3>Proyecto final multisectorial</h3><p>Un problema transversal elegido entre los dos, aplicado a un sector y adaptado a otro, con prototipo funcional y comparación de resultados, riesgos y costos.</p><span class="estado">Pendiente</span></div>
+       <div class="hoja"><h3>Proyecto final multisectorial</h3><p>Un problema transversal elegido entre los dos, aplicado a un sector y adaptado a otro, con prototipo funcional y comparación de resultados, riesgos y costos.</p>${T.PF ? `<p><b>Elegido:</b> pronóstico y optimización, de comercio a urgencias.</p><a class="btn" href="#/tema/PF">Abrir proyecto final</a>` : `<span class="estado">Pendiente</span>`}</div>
        <h2>Banco de alternativas</h2><div class="rejilla">${P.banco.map((n, i) => `<div class="tarjeta"><span class="codigo-tema">${String(i + 1).padStart(2, "0")}</span><br>${n}</div>`).join("")}</div>
        <h2>Sectores de referencia</h2><p class="fichas">${P.sectores.map(s => `<i>${s}</i>`).join("")}</p>`;
   },
