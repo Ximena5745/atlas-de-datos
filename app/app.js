@@ -27,7 +27,9 @@ function tarjetaTema(t) {
 }
 
 const VISTAS = {
-  inicio() {
+  inicio: () => Mundos.casos(almacen),
+  ciudad: () => Mundos.ciudad(almacen),
+  resumen() {
     const disp = temas().filter(t => T[t.codigo]).length;
     return heroe("Mi formación en Ciencia de Datos", "Aprender haciendo: razona, programa, experimenta y demuestra. Todo tu plan en un solo lugar.", ["Autoaprendizaje", "Práctica integrada", "Multisectorial"]) +
       `<div class="rejilla"><div class="tarjeta kpi"><span>Temas disponibles</span><b>${disp} / 30</b><span>${disp < 30 ? "el resto se desarrolla según avances" : "plan completo"}</span></div>
@@ -89,7 +91,7 @@ const VISTAS = {
 
 function menu(ruta) {
   const a = (h, t, punto) => `<a href="#/${h}" class="${ruta === h ? "on" : ""}">${punto ? `<span class="punto" style="--c:${punto}"></span>` : ""}${t}</a>`;
-  lateral.innerHTML = a("inicio", "Inicio") + a("temario", "Temario") + `<h5>Bloques</h5>` +
+  lateral.innerHTML = a("inicio", "Casos") + a("ciudad", "Mi ciudad") + a("resumen", "Resumen del plan") + a("temario", "Temario") + `<h5>Bloques</h5>` +
     P.bloques.map((b, i) => a("temario/" + b.id, b.nombre, `var(--b${i + 1})`)).join("") +
     `<h5>Práctica y recursos</h5>` + a("laboratorio", "Laboratorio de código") + a("proyectos", "Proyectos") + a("infografias", "Infografías") + a("archivos", "Archivos") + a("progreso", "Mi progreso");
 }
@@ -114,6 +116,7 @@ function montar() {
   });
 }
 
+let ultima = null;
 function pintar() {
   const [ruta = "inicio", a, b] = location.hash.replace(/^#\//, "").split("/");
   const v = VISTAS[ruta] ? ruta : "inicio";
@@ -121,7 +124,8 @@ function pintar() {
   vista.innerHTML = VISTAS[v](a, b);
   montar();
   lateral.classList.remove("abierta");
-  window.scrollTo({ top: 0, behavior: "instant" });
+  if (location.hash !== ultima) window.scrollTo({ top: 0, behavior: "instant" });
+  ultima = location.hash;
 }
 
 function copiarTexto(texto, bien, mal) {
@@ -170,5 +174,6 @@ raiz.dataset.theme = almacen.leer("tema") || (matchMedia("(prefers-color-scheme:
 document.getElementById("tema").onclick = () => { raiz.dataset.theme = raiz.dataset.theme === "dark" ? "light" : "dark"; almacen.poner("tema", raiz.dataset.theme); };
 document.getElementById("menu").onclick = () => lateral.classList.toggle("abierta");
 window.addEventListener("hashchange", pintar);
+Mundos.conectar(vista, pintar);
 pintar();
 })();
