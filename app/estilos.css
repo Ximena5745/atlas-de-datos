@@ -98,10 +98,10 @@ figcaption{font-weight:600;margin-bottom:10px}figcaption small{display:block;fon
 .ficha div{background:var(--sup2);border-radius:10px;padding:8px 12px}.ficha dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--mu)}.ficha dd{margin:0}
 details summary{cursor:pointer;font-weight:600}hr{border:0;border-top:1px solid var(--bd);margin:28px 0}
 
-/* Bandeja de casos y ciudad */
-.bandeja header{display:flex;gap:12px;align-items:center;flex-wrap:wrap;max-width:760px;margin:0 auto}
+/* Casos y planeta */
+.bandeja header{display:flex;gap:12px;align-items:center;flex-wrap:wrap;max-width:900px;margin:0 auto 6px}
 .bandeja header h1{margin:0 auto 0 0}
-.ruta{font-size:.85rem;color:var(--mu)}.ruta select{font:inherit;color:var(--tx);background:var(--sup);border:1px solid var(--bd);border-radius:20px;padding:6px 10px}
+.ficha-obra select{font:inherit;color:var(--tx);background:var(--sup);border:1px solid var(--bd);border-radius:20px;padding:6px 10px;max-width:100%}
 .hilo{max-width:760px;margin:18px auto 0;display:flex;flex-direction:column;gap:10px}
 .msj{max-width:82%;padding:12px 18px;border-radius:22px 22px 22px 6px;background:var(--sup);border:1px solid var(--bd);box-shadow:var(--sombra)}
 .msj p{margin:.2em 0}.msj small{font-weight:700}.msj.de p{font-size:1.15rem}
@@ -110,13 +110,27 @@ details summary{cursor:pointer;font-weight:600}hr{border:0;border-top:1px solid 
 .msj.escribir{width:82%}.escribir label{display:block;font-size:.8rem;color:var(--mu)}
 .escribir textarea{width:100%;font:inherit;color:var(--tx);background:transparent;border:0;resize:vertical}
 .acciones{position:sticky;bottom:0;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:14px 0;margin-top:12px;background:linear-gradient(transparent,var(--bg) 30%)}
-.ciudad{border-radius:24px;background:linear-gradient(color-mix(in srgb,var(--ac2) 28%,var(--bg)),var(--bg) 62%,color-mix(in srgb,var(--ok) 20%,var(--bg)));overflow:auto}
-.ciudad svg{display:block;width:100%;min-width:640px;height:auto}
-.ciudad text{font-size:19px;font-weight:700}
-.edif{cursor:pointer}.edif:hover,.edif:focus-visible{filter:brightness(1.2);outline:none}
-.marcador{animation:flota 1.2s ease-in-out infinite}.marcador path{fill:var(--tx)}.marcador circle{fill:var(--bg)}
-@keyframes flota{50%{transform:translateY(-9px)}}
-.ficha-obra{position:sticky;bottom:10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--sup);border:1px solid var(--bd);border-radius:22px;padding:14px 20px;margin-top:12px;box-shadow:var(--sombra)}
-.ficha-obra div{flex:1;min-width:230px}
-@media(prefers-reduced-motion:reduce){.marcador{animation:none}}
-@media(max-width:900px){.ficha-obra{position:static}.acciones{position:static;background:none}}
+.espacio{border-radius:28px;background:radial-gradient(circle at 50% 40%,#141a44,#03040d)}
+.espacio canvas{display:block;width:100%;height:min(66vh,620px);min-height:340px;touch-action:none;cursor:grab}
+.ficha-obra{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--sup);border:1px solid var(--bd);border-radius:22px;padding:14px 20px;margin-top:12px;box-shadow:var(--sombra)}
+.ficha-obra div{flex:1 1 100%}.ficha-obra q{display:block;font-size:1.15rem}.ficha-obra small{color:var(--mu)}
+.continente{margin-top:30px;border-left:5px solid var(--c);border-radius:4px;padding-left:18px}
+.continente h2{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;margin:0 0 8px}.continente h2 a{color:inherit;text-decoration:none}.continente h2 span{font-size:.8rem;font-weight:400;color:var(--mu)}
+.barra-c{height:5px;border-radius:5px;background:var(--sup2);margin-bottom:6px}.barra-c i{display:block;height:100%;border-radius:5px;background:var(--c)}
+.fila{display:flex;gap:14px;align-items:center;padding:13px 4px;border-bottom:1px solid var(--bd);color:inherit;text-decoration:none}
+.fila:hover{background:var(--sup2)}.fila span{flex:1}.fila q{display:block;font-size:1.05rem}.fila small{color:var(--mu)}
+.fila em{font-style:normal;font-size:.75rem;color:var(--mu);text-align:right;white-space:nowrap}
+.orbe{width:18px;height:18px;border-radius:50%;border:3px solid var(--c);flex:none}
+.orbe.en-curso{background:linear-gradient(90deg,var(--c) 50%,transparent 50%)}.orbe.estudiado{background:var(--c);box-shadow:0 0 12px var(--c)}
+.expediente{display:flex;gap:22px;align-items:center;border-bottom:3px solid var(--c);padding-bottom:16px}
+.expediente h1{margin:.15em 0;font-size:1.7rem}.expediente p{margin:.3em 0}.expediente small{color:var(--mu)}
+.globo{flex:none;width:150px;height:150px;border-radius:50%;background:#070a22}.globo canvas{width:100%;height:100%}
+.fases{list-style:none;display:flex;flex-wrap:wrap;gap:8px 26px;padding:0;margin:16px 0}
+.fases>li>b{display:block;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);border-bottom:3px solid var(--bd);padding-bottom:4px;margin-bottom:6px}
+.fases>li.on>b{color:var(--tx);border-color:var(--c)}
+.fases button{font:inherit;font-size:.85rem;background:none;border:0;border-radius:20px;color:var(--tx);padding:4px 10px;cursor:pointer}
+.fases button:hover{background:var(--sup2)}.fases button.on{background:var(--c);color:var(--sobre);font-weight:700}
+@media(max-width:900px){.acciones{position:static;background:none}.expediente{flex-direction:column;align-items:flex-start;gap:10px}.globo{width:96px;height:96px}.expediente h1{font-size:1.3rem}}
+.rutas{flex:1 1 100%;display:flex;flex-wrap:wrap;gap:8px}
+.rutas button{font:inherit;font-size:.85rem;color:var(--tx);background:var(--sup);border:1px solid var(--bd);border-radius:30px;padding:6px 14px;cursor:pointer}
+.rutas button:hover{border-color:var(--ac)}.rutas button.on{background:var(--ac);border-color:var(--ac);color:var(--sobre);font-weight:700}

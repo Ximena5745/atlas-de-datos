@@ -19,70 +19,38 @@ const temas = () => P.bloques.flatMap((b, i) => b.temas.map((nombre, j) => ({ co
 const respondidas = c => T[c].entrega.filter(id => (almacen.leer(c + ":" + id) || "").trim()).length;
 const heroe = (titulo, texto, chips = []) => `<div class="heroe"><h1>${titulo}</h1><p>${texto}</p>${chips.length ? `<div class="chips">${chips.map(c => `<span class="chip">${c}</span>`).join("")}</div>` : ""}</div>`;
 
-function tarjetaTema(t) {
-  const listo = T[t.codigo];
-  return `<a class="tarjeta" style="--c:var(--b${t.n})" href="#/tema/${t.codigo}"><span class="codigo-tema">${t.codigo}</span><h3>${t.nombre}</h3>
-    <span class="estado ${listo ? "listo" : ""}">${listo ? "Disponible · " + listo.sesion : "Pendiente de desarrollar"}</span>
-    ${listo ? `<div class="prog"><i style="width:${respondidas(t.codigo) / listo.entrega.length * 100}%"></i></div><span class="nota">${respondidas(t.codigo)} de ${listo.entrega.length} respuestas escritas</span>` : ""}</a>`;
-}
 
 const VISTAS = {
   inicio: () => Mundos.casos(almacen),
-  ciudad: () => Mundos.ciudad(almacen),
+  planeta: () => Mundos.planeta(almacen),
   resumen() {
     const disp = temas().filter(t => T[t.codigo]).length;
     return heroe("Mi formación en Ciencia de Datos", "Aprender haciendo: razona, programa, experimenta y demuestra. Todo tu plan en un solo lugar.", ["Autoaprendizaje", "Práctica integrada", "Multisectorial"]) +
       `<div class="rejilla"><div class="tarjeta kpi"><span>Temas disponibles</span><b>${disp} / 30</b><span>${disp < 30 ? "el resto se desarrolla según avances" : "plan completo"}</span></div>
        <div class="tarjeta kpi"><span>Temas dominados</span><b>0</b><span>requiere evidencia revisada</span></div>
        <div class="tarjeta kpi"><span>Respuestas escritas</span><b>${Object.keys(T).reduce((a, c) => a + respondidas(c), 0)}</b><span>pendientes de revisión</span></div></div>
-       <h2>Continúa aquí</h2><div class="rejilla">${temas().filter(t => T[t.codigo]).map(tarjetaTema).join("")}</div>
+       <p><a class="btn" href="#/temario">Recorrer los continentes</a></p>
        ${Graficos.INFO.mapa()}${Graficos.INFO.ciclo()}
        <h2>Alcance comprometido del curso completo</h2><div class="rejilla">${P.alcance.map(([n, q]) => `<div class="tarjeta kpi"><b>${n}</b><span>${q} planificados</span></div>`).join("")}</div>`;
   },
-  temario(filtro) {
-    return heroe("Temario", "Cinco bloques y treinta temas, en su orden de referencia.") +
-      P.bloques.map((b, i) => !filtro || filtro === b.id ? `<h2>Bloque ${i + 1}. ${b.nombre}</h2><div class="rejilla">${temas().filter(t => t.bloque === b).map(tarjetaTema).join("")}</div>
-        <div class="tarjeta" style="border-left:4px solid var(--b${i + 1})"><b>Proyecto integrador:</b> ${b.proyecto} ${T[b.id + "-P"] ? `<a class="btn" href="#/tema/${b.id}-P">Abrir proyecto</a>` : `<span class="estado">Pendiente</span>`}</div>` : "").join("");
-  },
-  tema(codigo, paso) {
-    const nb = +String(codigo).slice(1, 3) || 1;   // "PF" no pertenece a un bloque
-    const t = temas().find(x => x.codigo === codigo) || (T[codigo] && { codigo, nombre: T[codigo].titulo, bloque: P.bloques[nb - 1], n: nb });
-    if (!t) return VISTAS.temario();
-    const c = T[codigo];
-    if (!c) return heroe(t.nombre, t.bloque.nombre, [codigo, "Pendiente de desarrollar"]) +
-      `<div class="hoja"><h2>Qué tendrá este tema</h2><p>Reto inicial, demostración, fundamentos, práctica guiada, experimentación, reto autónomo, transferencia, validación y evidencia. Además: 3 ejemplos resueltos, 1 laboratorio, 6 ejercicios y 10 preguntas.</p>
-       <p class="nota">Todavía no hay contenido generado. Se construye cuando llegues a él, con tus resultados anteriores revisados.</p></div>`;
-    const i = Math.max(0, c.pasos.findIndex(p => p.id === paso)), p = c.pasos[i];
-    const ir = k => `#/tema/${codigo}/${c.pasos[k].id}`;
-    return heroe(t.nombre, c.proposito, [codigo, c.sesion, c.tiempo, c.nivel]) +
-      `<p><b>Al terminar podrás:</b> ${c.resultado} <span class="nota">Herramientas: ${c.herramientas}.</span></p>
-       <div class="pasos">${c.pasos.map((x, k) => `<button data-ir="${ir(k)}" class="${k === i ? "on" : ""}"><b>${k + 1}</b>${x.titulo}</button>`).join("")}</div>
-       <article class="hoja" data-tema="${codigo}"><h2>${p.titulo}</h2>${p.html}</article>
-       <div class="pie">${i ? `<a class="btn sec" href="${ir(i - 1)}">← ${c.pasos[i - 1].titulo}</a>` : "<span></span>"}
-       ${i < c.pasos.length - 1 ? `<a class="btn" href="${ir(i + 1)}">${c.pasos[i + 1].titulo} →</a>` : ""}</div>`;
-  },
+  temario: filtro => Mundos.continentes(almacen, filtro),
+  tema: (codigo, paso) => Mundos.expediente(almacen, codigo, paso),
   laboratorio() {
-    return heroe("Laboratorio libre", "Programa en Python o consulta con SQL sin instalar nada. Los CSV del curso ya están cargados.", ["pandas, numpy y matplotlib disponibles al importarlos", "Ctrl+Enter ejecuta"]) +
+    return Mundos.cabeza("Laboratorio libre") + `<p class="nota">Programa en Python o consulta con SQL sin instalar nada. Los CSV del curso ya están cargados. Ctrl+Enter ejecuta.</p>` +
       `<h2>Python</h2><div data-libre="python"></div><h2>SQL</h2><p class="nota">Tablas disponibles: ${window.ARCHIVOS.filter(a => a.nombre.endsWith(".csv")).map(a => a.nombre.replace(".csv", "")).join(", ")}.</p><div data-libre="sql"></div>`;
   },
   archivos() {
-    return heroe("Biblioteca de archivos", "Datos, código y gráficos generados, organizados por bloque y tema.") +
+    return Mundos.cabeza("Archivos de los casos") +
       `<div class="hoja"><div class="scroll"><table><tr><th>Archivo</th><th>Tema</th><th>Descripción</th><th></th></tr>${window.ARCHIVOS.map((a, i) =>
         `<tr><td><b>${a.nombre}</b></td><td>${a.tema}</td><td>${a.descripcion}</td><td><button class="btn sec" data-ver="${i}">Ver</button> ${a.texto === null ? "" : `<button class="btn sec" data-copia="${i}">Copiar</button>`}</td></tr>`).join("")}</table></div></div><div id="visor"></div>`;
   },
   infografias() {
-    return heroe("Infografías", "Las ideas clave en un vistazo. La colección crece con cada tema.") + Object.values(Graficos.INFO).map(f => f()).join("");
+    return Mundos.cabeza("Infografías") + Object.values(Graficos.INFO).map(f => f()).join("");
   },
-  proyectos() {
-    return heroe("Proyectos", "Cinco integradores, un proyecto final multisectorial y un banco de alternativas.") +
-      `<h2>Integradores</h2><div class="rejilla">${P.bloques.map((b, i) => `<div class="tarjeta" style="--c:var(--b${i + 1})"><span class="num">${i + 1}</span><h3>${b.nombre}</h3><p>${b.proyecto}</p>${T[b.id + "-P"] ? `<a class="btn" href="#/tema/${b.id}-P">Abrir proyecto</a>` : `<span class="estado">Pendiente</span>`}</div>`).join("")}</div>
-       <div class="hoja"><h3>Proyecto final multisectorial</h3><p>Un problema transversal elegido entre los dos, aplicado a un sector y adaptado a otro, con prototipo funcional y comparación de resultados, riesgos y costos.</p>${T.PF ? `<p><b>Elegido:</b> pronóstico y optimización, de comercio a urgencias.</p><a class="btn" href="#/tema/PF">Abrir proyecto final</a>` : `<span class="estado">Pendiente</span>`}</div>
-       <h2>Banco de alternativas</h2><div class="rejilla">${P.banco.map((n, i) => `<div class="tarjeta"><span class="codigo-tema">${String(i + 1).padStart(2, "0")}</span><br>${n}</div>`).join("")}</div>
-       <h2>Sectores de referencia</h2><p class="fichas">${P.sectores.map(s => `<i>${s}</i>`).join("")}</p>`;
-  },
+  proyectos: () => Mundos.obras(almacen),
   progreso() {
-    return heroe("Mi progreso", "Material generado, respuestas escritas y dominio demostrado se registran por separado.") +
-      `<div class="hoja"><div class="scroll"><table><tr><th>Tema</th><th>Material</th><th>Respuestas</th><th>Dominio</th></tr>${temas().map(t => `<tr><td><a href="#/tema/${t.codigo}">${t.codigo}</a> ${t.nombre}</td><td>${T[t.codigo] ? T[t.codigo].sesion : "—"}</td><td>${T[t.codigo] ? respondidas(t.codigo) + " / " + T[t.codigo].entrega.length : "—"}</td><td><span class="estado">Pendiente de demostrar</span></td></tr>`).join("")}</table></div></div>
+    return Mundos.cabeza("Mi avance", `<a class="btn sec" href="#/planeta">Ver el planeta</a>`) + `<p class="nota">Lo estudiado, las respuestas escritas y el dominio demostrado se registran por separado.</p>` +
+      `<div class="hoja"><div class="scroll"><table><tr><th>Tema</th><th>Estado</th><th>Respuestas</th><th>Dominio</th></tr>${temas().map(t => `<tr><td><a href="#/tema/${t.codigo}">${t.codigo}</a> ${t.nombre}</td><td>${T[t.codigo] ? Mundos.estado(almacen, t.codigo) : "—"}</td><td>${T[t.codigo] ? respondidas(t.codigo) + " / " + T[t.codigo].entrega.length : "—"}</td><td><span class="estado">Pendiente de demostrar</span></td></tr>`).join("")}</table></div></div>
        <h2>Fases</h2><div class="rejilla">${P.fases.map(([n, d]) => `<div class="tarjeta"><span class="num">${n}</span><br>${d}</div>`).join("")}</div>
        <h2>Copia de seguridad</h2><p class="nota">Tus respuestas y tu código viven en este navegador. Exporta una copia para no perderlos.</p>
        <button class="btn" id="exportar">Copiar respaldo</button> <label class="btn sec">Importar archivo .json<input type="file" id="importar" accept=".json" hidden></label> <span class="nota" id="aviso-respaldo"></span><textarea id="respaldo" rows="6" aria-label="Respaldo: copiar o pegar"></textarea><p><button class="btn sec" id="restaurar">Restaurar desde el texto pegado</button></p>`;
@@ -91,9 +59,10 @@ const VISTAS = {
 
 function menu(ruta) {
   const a = (h, t, punto) => `<a href="#/${h}" class="${ruta === h ? "on" : ""}">${punto ? `<span class="punto" style="--c:${punto}"></span>` : ""}${t}</a>`;
-  lateral.innerHTML = a("inicio", "Casos") + a("ciudad", "Mi ciudad") + a("resumen", "Resumen del plan") + a("temario", "Temario") + `<h5>Bloques</h5>` +
-    P.bloques.map((b, i) => a("temario/" + b.id, b.nombre, `var(--b${i + 1})`)).join("") +
-    `<h5>Práctica y recursos</h5>` + a("laboratorio", "Laboratorio de código") + a("proyectos", "Proyectos") + a("infografias", "Infografías") + a("archivos", "Archivos") + a("progreso", "Mi progreso");
+  lateral.innerHTML = a("inicio", "Casos") + a("planeta", "El planeta") + `<h5>Continentes</h5>` + a("temario", "Todos") +
+    P.bloques.map((b, i) => a("temario/" + b.id, b.nombre, `var(--b${i + 1})`)).join("") + a("proyectos", "Grandes casos") +
+    `<h5>Taller</h5>` + a("laboratorio", "Laboratorio de código") + a("archivos", "Archivos") + a("infografias", "Infografías") +
+    `<h5>Mi avance</h5>` + a("progreso", "Progreso y respaldo") + a("resumen", "Resumen del plan");
 }
 
 function montar() {
@@ -119,10 +88,11 @@ function montar() {
 let ultima = null;
 function pintar() {
   const [ruta = "inicio", a, b] = location.hash.replace(/^#\//, "").split("/");
-  const v = VISTAS[ruta] ? ruta : "inicio";
+  const v = VISTAS[ruta] ? ruta : ruta === "ciudad" ? "planeta" : "inicio";
   menu(v === "temario" && a ? "temario/" + a : v);
   vista.innerHTML = VISTAS[v](a, b);
   montar();
+  Mundos.montar(vista);
   lateral.classList.remove("abierta");
   if (location.hash !== ultima) window.scrollTo({ top: 0, behavior: "instant" });
   ultima = location.hash;
