@@ -30,7 +30,7 @@ const VISTAS = {
   inicio() {
     const disp = temas().filter(t => T[t.codigo]).length;
     return heroe("Mi formación en Ciencia de Datos", "Aprender haciendo: razona, programa, experimenta y demuestra. Todo tu plan en un solo lugar.", ["Autoaprendizaje", "Práctica integrada", "Multisectorial"]) +
-      `<div class="rejilla"><div class="tarjeta kpi"><span>Temas disponibles</span><b>${disp} / 30</b><span>el resto se desarrolla según avances</span></div>
+      `<div class="rejilla"><div class="tarjeta kpi"><span>Temas disponibles</span><b>${disp} / 30</b><span>${disp < 30 ? "el resto se desarrolla según avances" : "plan completo"}</span></div>
        <div class="tarjeta kpi"><span>Temas dominados</span><b>0</b><span>requiere evidencia revisada</span></div>
        <div class="tarjeta kpi"><span>Respuestas escritas</span><b>${Object.keys(T).reduce((a, c) => a + respondidas(c), 0)}</b><span>pendientes de revisión</span></div></div>
        <h2>Continúa aquí</h2><div class="rejilla">${temas().filter(t => T[t.codigo]).map(tarjetaTema).join("")}</div>
