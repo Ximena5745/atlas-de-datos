@@ -123,7 +123,7 @@ function detener(motivo) {
 function ejecutar(lenguaje, codigo, avisar) {
   if (pendiente) return Promise.resolve(null);
   const archivos = {};
-  window.ARCHIVOS.filter(a => a.texto !== null && a.nombre.endsWith(".csv")).forEach(a => archivos[a.nombre] = a.texto);
+  window.ARCHIVOS.filter(a => a.texto !== null && /\.(csv|json|txt)$/.test(a.nombre)).forEach(a => archivos[a.nombre] = a.texto);
   const msg = { lenguaje, codigo, archivos, preparar: PREPARAR };
   if (incrustada) {
     pendiente = { id: ++turno };
@@ -156,12 +156,12 @@ function colorear(codigo, lenguaje) {
 
 /* Versión autosuficiente para un cuaderno externo: crea los CSV que el código usa. */
 function paraColab(codigo, lenguaje) {
-  const csv = window.ARCHIVOS.filter(a => a.nombre.endsWith(".csv") &&
+  const csv = window.ARCHIVOS.filter(a => /\.(csv|json|txt)$/.test(a.nombre) &&
     (lenguaje === "sql" ? new RegExp("\\b" + a.nombre.slice(0, -4) + "\\b").test(codigo) : codigo.includes(a.nombre)));
   const crear = csv.map(a => `open(${JSON.stringify(a.nombre)}, "w", encoding="utf-8").write(${JSON.stringify(a.texto)})`).join("\n");
   if (lenguaje !== "sql") return (crear ? crear + "\n\n" : "") + codigo;
   return `import sqlite3\nimport pandas as pd\n${crear}\ndb = sqlite3.connect(":memory:")\n` +
-    csv.map(a => `pd.read_csv(${JSON.stringify(a.nombre)}).to_sql(${JSON.stringify(a.nombre.slice(0, -4))}, db, index=False)`).join("\n") +
+    csv.filter(a => a.nombre.endsWith(".csv")).map(a => `pd.read_csv(${JSON.stringify(a.nombre)}).to_sql(${JSON.stringify(a.nombre.slice(0, -4))}, db, index=False)`).join("\n") +
     `\nprint(pd.read_sql_query(${JSON.stringify(codigo)}, db))\n`;
 }
 

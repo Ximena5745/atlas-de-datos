@@ -1,0 +1,13 @@
+cliente_id|ciudad|segmento
+C01|bogota |persona
+C02|bogota |empresa
+C03|bogota |empresa
+C04|Medellín|empresa
+C05|bogota |empresa
+C06|Medellin|empresa
+C07|Medellín|empresa
+C08|BOGOTÁ|empresa
+C09|bogota |persona
+C10|Medellin|empresa
+C11|Bogota|persona
+C12|BOGOTÁ|persona

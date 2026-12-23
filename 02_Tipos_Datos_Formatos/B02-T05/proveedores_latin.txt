@@ -1,0 +1,4 @@
+codigo;nombre;precio;fecha
+00123;Café Andino;1.250,50;03/04/2025
+00456;Ñame del Sur;980,00;12/11/2025
+00789;Panela "La Ceiba";2.100,75;01/02/2025

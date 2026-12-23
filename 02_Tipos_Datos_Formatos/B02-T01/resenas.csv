@@ -1,0 +1,11 @@
+id,canal,texto,estrellas
+1,web,Entrega rapida y producto excelente. Pedido 1001,5
+2,app,Llego tarde y la caja estaba rota. Pedido 1002,1
+3,web,Buen precio pero el soporte no responde. Pedido 1003,3
+4,web,"Excelente atencion, volveria a comprar. Pedido 1004",5
+5,app,"El producto no funciona, quiero reembolso. Pedido 1005",1
+6,app,Todo bien. Pedido 1006,4
+7,app,"Demora de una semana, muy mal. Pedido 1007",2
+8,web,Muy buena calidad. Pedido 1008,5
+9,web,"No tuve ningun problema, todo perfecto. Pedido 1009",5
+10,app,Que buena forma de perder el dinero. Pedido 1010,1

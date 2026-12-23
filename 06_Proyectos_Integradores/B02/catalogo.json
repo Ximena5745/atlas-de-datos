@@ -1,0 +1,58 @@
+{
+ "productos": [
+  {
+   "id": "P1",
+   "nombre": "Cuaderno",
+   "precio": {
+    "valor": 6000,
+    "moneda": "COP"
+   },
+   "categoria": "papeleria"
+  },
+  {
+   "id": "P2",
+   "nombre": "Morral",
+   "precio": {
+    "valor": 85000,
+    "moneda": "COP"
+   },
+   "categoria": "accesorios"
+  },
+  {
+   "id": "P3",
+   "nombre": "Lampara",
+   "precio": {
+    "valor": 42000,
+    "moneda": "COP"
+   },
+   "categoria": "hogar"
+  },
+  {
+   "id": "P4",
+   "nombre": "Termo",
+   "precio": {
+    "valor": 38000,
+    "moneda": "COP"
+   },
+   "categoria": "hogar"
+  },
+  {
+   "id": "P5",
+   "nombre": "Audifonos",
+   "precio": {
+    "valor": 120000,
+    "moneda": "COP"
+   },
+   "categoria": "tecnologia"
+  },
+  {
+   "id": "P6",
+   "nombre": "Agenda",
+   "precio": {
+    "valor": 18000,
+    "moneda": "COP"
+   },
+   "categoria": "papeleria"
+  }
+ ]
+}

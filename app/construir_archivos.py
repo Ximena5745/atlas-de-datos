@@ -16,6 +16,16 @@ DESCRIPCIONES = {
     "politicas.csv": "Políticas internas ficticias",
     "evolucion_metodos.py": "Experimento del proyecto integrador B01",
     "README.md": "Cómo reproducir el proyecto",
+    "resenas.csv": "Reseñas de clientes (sintéticas)",
+    "encuesta.csv": "Encuesta con distintos tipos de variable (sintética, semilla 2026)",
+    "demanda.csv": "Demanda mensual 2022-2025 (sintética: tendencia, estacionalidad y ruido)",
+    "sedes.csv": "Sedes en coordenadas aproximadas de tres ciudades",
+    "entregas.csv": "Entregas georreferenciadas (sintéticas)",
+    "proveedores_latin.txt": "Archivo delimitado con formato local (sintético)",
+    "pedido.json": "Pedidos anidados (sintéticos)",
+    "ventas_crudas.csv": "Proyecto B02: pedidos con errores sembrados (sintéticos)",
+    "catalogo.json": "Proyecto B02: catálogo de productos",
+    "clientes_crm.txt": "Proyecto B02: clientes separados por barras",
     "demo_ventas.py": "Demostración de media y mediana, para ejecutar en tu equipo",
     "practica_urgencias.py": "Plantilla de la práctica guiada",
     "ventas_media_mediana.png": "Gráfico generado por la demostración",
@@ -23,7 +33,7 @@ DESCRIPCIONES = {
 
 archivos = []
 for ruta in sorted(RAIZ.glob("0*/*/*")):
-    if ruta.suffix not in {".csv", ".py", ".sql", ".json", ".md", ".png"}:
+    if ruta.suffix not in {".csv", ".py", ".sql", ".json", ".txt", ".md", ".png"}:
         continue
     archivos.append({
         "nombre": ruta.name,

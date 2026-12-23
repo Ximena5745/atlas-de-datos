@@ -43,7 +43,8 @@ const VISTAS = {
         <div class="tarjeta" style="border-left:4px solid var(--b${i + 1})"><b>Proyecto integrador:</b> ${b.proyecto} ${T[b.id + "-P"] ? `<a class="btn" href="#/tema/${b.id}-P">Abrir proyecto</a>` : `<span class="estado">Pendiente</span>`}</div>` : "").join("");
   },
   tema(codigo, paso) {
-    const t = temas().find(x => x.codigo === codigo) || (T[codigo] && { codigo, nombre: T[codigo].titulo, bloque: P.bloques[0], n: 1 });
+    const nb = +String(codigo).slice(1, 3) || 1;
+    const t = temas().find(x => x.codigo === codigo) || (T[codigo] && { codigo, nombre: T[codigo].titulo, bloque: P.bloques[nb - 1], n: nb });
     if (!t) return VISTAS.temario();
     const c = T[codigo];
     if (!c) return heroe(t.nombre, t.bloque.nombre, [codigo, "Pendiente de desarrollar"]) +
