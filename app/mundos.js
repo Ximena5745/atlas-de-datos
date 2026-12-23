@@ -39,11 +39,26 @@ function reto(c) {
 const color = i => i > 4 ? "#ec4899" : `var(--b${i + 1})`;
 const selector = () => `<div class="rutas" role="group" aria-label="Ruta">${Object.keys(RUTAS).map(r => `<button data-mundo="elegir-ruta" data-ruta="${r}" class="${r === ruta() ? "on" : ""}" aria-pressed="${r === ruta()}">${r}</button>`).join("")}</div>`;
 const cabeza = (titulo, extra = "") => `<div class="bandeja"><header><h1>${titulo}</h1>${extra}</header></div>`;
-const orbe = c => `<i class="orbe ${estado(c).replace(" ", "-")}" style="--c:${color(N[c].i)}" title="${estado(c)}"></i>`;
-const filaCaso = c => {
-  const r = reto(c);
-  return `<a class="fila" href="#/tema/${c}">${orbe(c)}<span><q>${r.texto}</q><small>${r.quien} · ${c} · ${N[c].n}</small></span><em>${estado(c)}<br>${horas(c)} h</em></a>`;
-};
+const siglas = quien => quien.replace(/\(.*?\)/g, "").split(/\s+/).filter(p => p.length > 3).slice(0, 2).map(p => p[0].toUpperCase()).join("") || "?";
+/* Una senda serpenteante: cada caso es una estación con quien lo pide y lo que pide */
+function senda(codigos) {
+  const proximo = codigos.find(c => !estudiado(c));
+  return `<ol class="senda">${codigos.map(c => {
+    const r = reto(c), meta = N[c].k === 6 || c === "PF", v = estudiado(c) ? 100 : Math.round(avance(c) * 100);
+    return `<li class="${meta ? "meta " : ""}${c === proximo ? "proximo" : ""}" style="--c:${color(N[c].i)};--v:${v}">
+      <a href="#/tema/${c}"><span class="hito" aria-hidden="true"><b>${estudiado(c) ? "✓" : siglas(r.quien)}</b></span>
+      <span class="dicho">${c === proximo ? `<mark>Sigue aquí</mark>` : meta ? `<mark>Gran caso</mark>` : ""}<small>${r.quien}</small><q>${r.texto}</q>
+      <span class="pie-dicho">${c} · ${N[c].n} · ${horas(c)} h · ${estado(c)}</span></span></a></li>`;
+  }).join("")}</ol>`;
+}
+function portada(i, codigos, enlace) {
+  const h = codigos.filter(estudiado).length, b = P.bloques[i], total = codigos.reduce((a, c) => a + horas(c), 0);
+  return `<div class="portada" style="--c:${color(i)}"><span class="cifra" aria-hidden="true">${i + 1}</span>
+    <div><small>Continente ${i + 1}</small><h2>${enlace ? `<a href="#/temario/${b.id}">${b.nombre}</a>` : b.nombre}</h2>
+      <p>${codigos.length} casos · ${total} h aproximadas · ${h} estudiados</p>
+      <div class="puntos">${codigos.map(c => `<a href="#/tema/${c}" class="${estudiado(c) ? "si" : avance(c) ? "medio" : ""}" title="${c} · ${N[c].n}" aria-label="${c} ${N[c].n}"></a>`).join("")}</div></div>
+    <a class="astro" href="#/planeta" data-volar="${b.id}-P" title="Ver en el planeta"><canvas data-planeta="${b.id}-P" data-mini></canvas></a></div>`;
+}
 
 /* ---------- Bandeja de casos ---------- */
 let pista = false;
@@ -143,7 +158,7 @@ function lienzo(cv, foco, mini) {
     puntos = Object.values(N).map(n => { const [x, y, z] = proyecta(POS[n.c]); return { n, x, y, z }; }).sort((a, b) => a.z - b.z);
     puntos.forEach(p => {
       const n = p.n, e = estudiado(n.c), a = avance(n.c), sel = n.c === foco, col = TONOS[n.i];
-      const rr = (mini ? 2.5 : n.i === 5 ? 13 : n.k === 6 ? 10 : 7) * (.65 + Math.max(p.z, 0) * .45) * (sel ? 1.5 : 1);
+      const rr = (mini ? Math.max(2.5, W / 58) : n.i === 5 ? 13 : n.k === 6 ? 10 : 7) * (.65 + Math.max(p.z, 0) * .45) * (sel ? 1.5 : 1);
       g.globalAlpha = p.z < 0 ? .16 : rec.includes(n.c) ? 1 : .4;
       if (e) {                                   // faro encendido sobre lo estudiado
         const [fx, fy] = proyecta(POS[n.c], 1.17);
@@ -208,13 +223,9 @@ function continentes(almacen, filtro) {
   const uno = P.bloques.findIndex(b => b.id === filtro);
   const bloques = P.bloques.map((b, i) => ({ b, i })).filter(x => uno < 0 || x.i === uno);
   const codigos = i => Object.keys(N).filter(c => N[c].i === i && T[c]);
-  return cabeza(uno < 0 ? "Los continentes" : P.bloques[uno].nombre, `<a class="btn sec" href="#/planeta">Ver el planeta</a>`) +
-    bloques.map(({ b, i }) => {
-      const cs = codigos(i), h = cs.filter(estudiado).length;
-      return `<section class="continente" style="--c:${color(i)}">
-        <h2><a href="#/temario/${b.id}">Continente ${i + 1}. ${b.nombre}</a><span>${h} de ${cs.length} estudiados</span></h2>
-        <div class="barra-c"><i style="width:${h / cs.length * 100}%"></i></div>${cs.map(filaCaso).join("")}</section>`;
-    }).join("") + (uno < 0 && T.PF ? `<section class="continente" style="--c:${color(5)}"><h2>El polo: la meta</h2>${filaCaso("PF")}</section>` : "");
+  return cabeza(uno < 0 ? "Los continentes" : "Expedición", `<a class="btn sec" href="#/planeta">Ver el planeta</a>`) +
+    bloques.map(({ i }) => `<section class="continente">${portada(i, codigos(i), uno < 0)}${senda(codigos(i))}</section>`).join("") +
+    (uno < 0 && T.PF ? `<section class="continente"><h2 class="polo">El polo: la meta</h2>${senda(["PF"])}</section>` : "");
 }
 
 /* ---------- Expediente: el tema como caso ---------- */
@@ -252,8 +263,8 @@ function obras(almacen) {
   datos = almacen;
   return cabeza("Grandes casos", `<a class="btn sec" href="#/planeta">Ver el planeta</a>`) +
     `<p class="nota">Los proyectos integran todo un continente. El final une varios y cambia de sector.</p>
-     <section class="continente" style="--c:var(--ac)"><h2>Uno por continente</h2>${P.bloques.map(b => b.id + "-P").filter(c => T[c]).map(filaCaso).join("")}</section>
-     ${T.PF ? `<section class="continente" style="--c:${color(5)}"><h2>El caso final</h2>${filaCaso("PF")}</section>` : ""}
+     <section class="continente"><h2 class="polo">Uno por continente</h2>${senda(P.bloques.map(b => b.id + "-P").filter(c => T[c]))}</section>
+     ${T.PF ? `<section class="continente"><h2 class="polo">El caso final</h2>${senda(["PF"])}</section>` : ""}
      <details class="hoja"><summary>Banco de alternativas y sectores</summary><ol>${P.banco.map(x => `<li>${x}</li>`).join("")}</ol><p class="fichas">${P.sectores.map(s => `<i>${s}</i>`).join("")}</p></details>`;
 }
 
