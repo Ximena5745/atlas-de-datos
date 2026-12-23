@@ -1,0 +1,1801 @@
+cita_id,semana,fecha_cita,sede,especialidad,edad,distancia_km,dias_anticipacion,recordatorio,inasistencias_previas,no_asistio
+C46100000,1,2026-11-02,Sur,Odontologia,24,1.2,4,0,0,0
+C46100001,1,2026-11-02,Centro,Dermatologia,80,14.6,8,1,0,0
+C46100002,1,2026-11-02,Sur,Dermatologia,27,4.6,28,1,0,1
+C46100003,1,2026-11-02,Centro,Medicina general,22,8.5,25,1,0,1
+C46100004,1,2026-11-02,Sur,Medicina general,38,3.7,31,0,0,0
+C46100005,1,2026-11-02,Centro,Dermatologia,68,1.5,12,1,0,0
+C46100006,1,2026-11-02,Norte,Medicina general,23,7.1,27,0,2,0
+C46100007,1,2026-11-02,Norte,Medicina general,20,4.6,0,0,0,0
+C46100008,1,2026-11-02,Centro,Cardiologia,79,3.5,4,0,0,1
+C46100009,1,2026-11-02,Centro,Medicina general,41,7.1,17,1,0,0
+C46100010,1,2026-11-02,Centro,Odontologia,58,8.8,45,0,0,0
+C46100011,1,2026-11-02,Norte,Odontologia,21,6.1,42,0,0,1
+C46100012,1,2026-11-02,Sur,Odontologia,27,5.8,3,0,0,0
+C46100013,1,2026-11-02,Sur,Medicina general,44,8.3,32,1,2,1
+C46100014,1,2026-11-02,Norte,Cardiologia,25,3.5,5,1,0,0
+C46100015,1,2026-11-02,Sur,Medicina general,57,5.6,37,1,1,1
+C46100016,1,2026-11-02,Centro,Dermatologia,41,6.9,34,1,0,1
+C46100017,1,2026-11-02,Norte,Odontologia,63,3.1,44,1,1,1
+C46100018,1,2026-11-02,Sur,Medicina general,57,3.9,36,0,1,1
+C46100019,1,2026-11-02,Norte,Dermatologia,36,2.3,32,0,0,0
+C46100020,1,2026-11-02,Sur,Medicina general,79,15.9,8,1,1,0
+C46100021,1,2026-11-02,Sur,Medicina general,48,2.6,27,0,1,0
+C46100022,1,2026-11-02,Norte,Odontologia,73,6.1,35,0,0,1
+C46100023,1,2026-11-02,Norte,Odontologia,79,6.6,3,1,0,0
+C46100024,1,2026-11-02,Sur,Odontologia,53,11.3,40,1,0,0
+C46100025,1,2026-11-02,Centro,Medicina general,78,3.4,42,1,0,1
+C46100026,1,2026-11-02,Centro,Odontologia,72,3.3,14,0,0,1
+C46100027,1,2026-11-02,Norte,Medicina general,60,0.9,2,1,0,0
+C46100028,1,2026-11-02,Centro,Odontologia,21,5.1,29,1,1,1
+C46100029,1,2026-11-02,Norte,Dermatologia,32,9.5,8,1,3,0
+C46100030,1,2026-11-02,Norte,Medicina general,73,3.7,22,1,2,0
+C46100031,1,2026-11-03,Centro,Odontologia,58,5.2,22,1,1,0
+C46100032,1,2026-11-03,Centro,Cardiologia,54,23.8,8,1,0,0
+C46100033,1,2026-11-03,Centro,Odontologia,35,5.4,33,0,0,1
+C46100034,1,2026-11-03,Centro,Dermatologia,62,11.7,37,0,0,1
+C46100035,1,2026-11-03,Centro,Cardiologia,76,3.9,31,0,0,0
+C46100036,1,2026-11-03,Centro,Medicina general,42,1.4,25,0,0,0
+C46100037,1,2026-11-03,Centro,Dermatologia,29,14.4,28,0,1,0
+C46100038,1,2026-11-03,Norte,Medicina general,40,5.0,45,0,1,1
+C46100039,1,2026-11-03,Norte,Medicina general,62,4.0,19,1,1,0
+C46100040,1,2026-11-03,Centro,Odontologia,54,10.6,11,1,0,0
+C46100041,1,2026-11-03,Sur,Odontologia,74,5.0,25,1,0,0
+C46100042,1,2026-11-03,Centro,Medicina general,51,3.2,37,1,2,1
+C46100043,1,2026-11-03,Sur,Dermatologia,58,6.9,33,1,1,1
+C46100044,1,2026-11-03,Sur,Odontologia,80,4.6,45,0,0,0
+C46100045,1,2026-11-03,Centro,Medicina general,58,3.9,16,0,0,0
+C46100046,1,2026-11-03,Centro,Cardiologia,34,0.7,13,1,1,0
+C46100047,1,2026-11-03,Sur,Medicina general,48,1.3,40,1,1,1
+C46100048,1,2026-11-03,Centro,Cardiologia,37,10.9,42,0,0,1
+C46100049,1,2026-11-03,Norte,Cardiologia,24,3.7,31,0,1,0
+C46100050,1,2026-11-03,Centro,Medicina general,78,9.8,24,0,0,0
+C46100051,1,2026-11-04,Sur,Odontologia,49,4.9,41,1,2,1
+C46100052,1,2026-11-04,Norte,Medicina general,63,1.5,1,1,1,0
+C46100053,1,2026-11-04,Sur,Medicina general,65,10.2,17,0,1,0
+C46100054,1,2026-11-04,Centro,Medicina general,46,6.5,2,1,0,0
+C46100055,1,2026-11-04,Norte,Odontologia,39,10.9,10,1,0,1
+C46100056,1,2026-11-04,Norte,Odontologia,41,6.7,0,0,0,0
+C46100057,1,2026-11-04,Centro,Medicina general,33,8.2,7,1,1,0
+C46100058,1,2026-11-04,Sur,Dermatologia,47,5.5,25,1,1,0
+C46100059,1,2026-11-04,Norte,Medicina general,56,5.8,35,0,0,0
+C46100060,1,2026-11-04,Centro,Medicina general,37,4.3,6,0,0,0
+C46100061,1,2026-11-04,Centro,Odontologia,58,3.1,1,1,0,0
+C46100062,1,2026-11-04,Norte,Cardiologia,53,11.4,15,1,2,1
+C46100063,1,2026-11-04,Centro,Cardiologia,73,1.9,33,0,0,0
+C46100064,1,2026-11-04,Norte,Dermatologia,41,2.0,33,1,1,0
+C46100065,1,2026-11-04,Sur,Medicina general,29,7.6,27,1,0,1
+C46100066,1,2026-11-04,Centro,Odontologia,36,5.6,5,1,0,1
+C46100067,1,2026-11-04,Sur,Medicina general,64,8.1,22,0,0,1
+C46100068,1,2026-11-04,Centro,Medicina general,23,4.1,6,1,0,1
+C46100069,1,2026-11-04,Norte,Odontologia,64,10.2,19,0,1,1
+C46100070,1,2026-11-04,Sur,Cardiologia,66,16.0,10,1,1,0
+C46100071,1,2026-11-04,Norte,Cardiologia,65,4.6,18,1,1,0
+C46100072,1,2026-11-04,Centro,Medicina general,47,8.1,28,1,0,0
+C46100073,1,2026-11-04,Sur,Dermatologia,65,6.2,6,0,0,1
+C46100074,1,2026-11-04,Sur,Cardiologia,54,14.1,18,0,0,1
+C46100075,1,2026-11-04,Centro,Medicina general,69,3.3,34,0,1,0
+C46100076,1,2026-11-04,Norte,Dermatologia,46,6.0,6,1,0,0
+C46100077,1,2026-11-04,Centro,Odontologia,59,14.7,31,1,0,0
+C46100078,1,2026-11-04,Centro,Odontologia,60,6.3,38,1,1,1
+C46100079,1,2026-11-04,Centro,Odontologia,19,8.2,38,0,0,1
+C46100080,1,2026-11-05,Sur,Odontologia,32,5.4,26,1,0,0
+C46100081,1,2026-11-05,Sur,Odontologia,71,0.3,37,0,1,1
+C46100082,1,2026-11-05,Sur,Cardiologia,51,1.7,33,0,0,1
+C46100083,1,2026-11-05,Norte,Medicina general,66,0.4,7,1,0,0
+C46100084,1,2026-11-05,Sur,Medicina general,62,16.5,0,1,0,0
+C46100085,1,2026-11-05,Centro,Odontologia,23,4.9,37,1,1,1
+C46100086,1,2026-11-05,Centro,Medicina general,40,5.8,43,1,0,0
+C46100087,1,2026-11-05,Centro,Medicina general,66,9.3,26,1,1,0
+C46100088,1,2026-11-05,Norte,Medicina general,23,13.3,43,1,1,1
+C46100089,1,2026-11-05,Centro,Cardiologia,70,4.9,11,1,0,1
+C46100090,1,2026-11-05,Centro,Cardiologia,51,4.3,32,1,1,0
+C46100091,1,2026-11-05,Centro,Odontologia,38,4.3,26,1,2,1
+C46100092,1,2026-11-05,Norte,Odontologia,73,9.2,44,0,0,1
+C46100093,1,2026-11-05,Centro,Medicina general,68,7.4,5,0,0,0
+C46100094,1,2026-11-05,Sur,Medicina general,32,0.5,1,1,1,0
+C46100095,1,2026-11-05,Centro,Odontologia,50,4.9,2,1,1,0
+C46100096,1,2026-11-05,Sur,Medicina general,76,4.8,18,0,0,0
+C46100097,1,2026-11-05,Norte,Odontologia,72,7.3,13,1,1,1
+C46100098,1,2026-11-05,Sur,Medicina general,32,1.8,30,1,0,0
+C46100099,1,2026-11-05,Centro,Medicina general,27,5.9,31,1,0,0
+C46100100,1,2026-11-05,Norte,Cardiologia,56,8.3,26,1,1,0
+C46100101,1,2026-11-05,Centro,Medicina general,18,17.8,45,0,1,1
+C46100102,1,2026-11-05,Centro,Cardiologia,79,1.2,42,0,0,0
+C46100103,1,2026-11-05,Norte,Odontologia,34,1.8,30,1,0,0
+C46100104,1,2026-11-06,Norte,Dermatologia,36,2.5,25,1,1,0
+C46100105,1,2026-11-06,Sur,Medicina general,55,7.0,0,1,0,0
+C46100106,1,2026-11-06,Centro,Dermatologia,27,5.9,21,1,0,0
+C46100107,1,2026-11-06,Sur,Medicina general,47,2.3,40,0,0,0
+C46100108,1,2026-11-06,Norte,Medicina general,48,16.6,7,0,0,0
+C46100109,1,2026-11-06,Centro,Dermatologia,26,8.8,39,1,1,0
+C46100110,1,2026-11-06,Centro,Medicina general,74,0.8,31,1,0,0
+C46100111,1,2026-11-06,Sur,Medicina general,64,6.5,34,0,0,0
+C46100112,1,2026-11-06,Sur,Medicina general,44,1.9,3,1,0,0
+C46100113,1,2026-11-06,Sur,Medicina general,57,6.8,37,1,2,0
+C46100114,1,2026-11-06,Centro,Cardiologia,20,4.2,12,0,0,0
+C46100115,1,2026-11-06,Sur,Dermatologia,45,5.0,45,1,0,1
+C46100116,1,2026-11-06,Sur,Dermatologia,70,6.5,32,1,0,1
+C46100117,1,2026-11-06,Sur,Medicina general,43,7.7,3,1,0,0
+C46100118,1,2026-11-06,Centro,Cardiologia,44,7.0,15,0,1,0
+C46100119,1,2026-11-06,Centro,Cardiologia,58,2.8,10,1,0,0
+C46100120,1,2026-11-06,Centro,Medicina general,58,3.8,15,0,0,0
+C46100121,1,2026-11-06,Norte,Medicina general,53,7.9,26,1,1,0
+C46100122,1,2026-11-06,Centro,Medicina general,54,5.3,30,1,0,0
+C46100123,1,2026-11-06,Norte,Medicina general,65,4.5,22,0,1,1
+C46100124,1,2026-11-07,Sur,Dermatologia,29,3.8,21,1,0,1
+C46100125,1,2026-11-07,Norte,Cardiologia,52,5.4,37,0,2,1
+C46100126,1,2026-11-07,Norte,Medicina general,62,8.3,36,0,0,1
+C46100127,1,2026-11-07,Norte,Medicina general,25,9.4,26,0,1,0
+C46100128,1,2026-11-07,Norte,Dermatologia,40,5.4,17,1,0,0
+C46100129,1,2026-11-07,Norte,Cardiologia,51,2.1,43,0,0,1
+C46100130,1,2026-11-07,Centro,Odontologia,30,9.2,25,1,0,0
+C46100131,1,2026-11-07,Norte,Odontologia,70,7.5,36,0,0,0
+C46100132,1,2026-11-07,Norte,Medicina general,64,5.4,27,1,0,1
+C46100133,1,2026-11-07,Centro,Medicina general,67,6.1,39,0,1,0
+C46100134,1,2026-11-07,Sur,Dermatologia,59,7.7,43,0,1,1
+C46100135,1,2026-11-07,Sur,Cardiologia,49,4.4,16,1,0,0
+C46100136,1,2026-11-07,Centro,Cardiologia,48,4.3,16,1,0,0
+C46100137,1,2026-11-07,Sur,Cardiologia,40,7.6,40,1,0,0
+C46100138,1,2026-11-07,Centro,Medicina general,65,5.7,19,1,0,0
+C46100139,1,2026-11-07,Norte,Dermatologia,27,2.8,0,0,0,0
+C46100140,1,2026-11-07,Norte,Odontologia,65,4.8,32,1,1,0
+C46100141,1,2026-11-07,Centro,Medicina general,34,2.1,3,1,0,0
+C46100142,1,2026-11-07,Norte,Cardiologia,50,12.7,39,1,0,0
+C46100143,1,2026-11-07,Centro,Medicina general,65,5.2,34,1,0,1
+C46100144,1,2026-11-07,Norte,Medicina general,56,9.0,15,1,0,0
+C46100145,1,2026-11-07,Sur,Cardiologia,68,3.1,40,1,1,1
+C46100146,1,2026-11-07,Sur,Odontologia,78,4.5,0,1,1,0
+C46100147,1,2026-11-07,Norte,Medicina general,31,2.9,35,1,1,1
+C46100148,1,2026-11-07,Centro,Medicina general,31,2.5,29,1,0,0
+C46100149,1,2026-11-07,Centro,Medicina general,76,10.4,25,0,0,0
+C46200000,2,2026-11-09,Centro,Dermatologia,55,2.0,30,1,0,0
+C46200001,2,2026-11-09,Sur,Cardiologia,60,4.3,2,1,0,0
+C46200002,2,2026-11-09,Norte,Medicina general,69,8.3,22,1,0,0
+C46200003,2,2026-11-09,Centro,Odontologia,34,5.7,30,1,0,1
+C46200004,2,2026-11-09,Centro,Medicina general,51,5.1,37,1,0,1
+C46200005,2,2026-11-09,Centro,Medicina general,31,6.3,20,1,2,0
+C46200006,2,2026-11-09,Centro,Cardiologia,35,8.7,37,0,0,0
+C46200007,2,2026-11-09,Norte,Medicina general,80,5.5,8,1,0,0
+C46200008,2,2026-11-09,Centro,Odontologia,24,7.5,27,0,0,0
+C46200009,2,2026-11-09,Centro,Medicina general,37,6.7,9,1,1,0
+C46200010,2,2026-11-09,Norte,Medicina general,52,6.1,43,1,0,1
+C46200011,2,2026-11-09,Centro,Medicina general,28,2.8,13,1,0,0
+C46200012,2,2026-11-09,Centro,Dermatologia,73,2.1,31,0,0,1
+C46200013,2,2026-11-09,Norte,Cardiologia,27,1.2,33,1,1,1
+C46200014,2,2026-11-09,Norte,Medicina general,68,3.2,30,1,0,1
+C46200015,2,2026-11-09,Sur,Odontologia,79,1.4,18,1,1,0
+C46200016,2,2026-11-09,Sur,Medicina general,45,7.1,31,1,1,0
+C46200017,2,2026-11-09,Norte,Odontologia,60,21.7,38,0,1,0
+C46200018,2,2026-11-09,Norte,Dermatologia,61,1.1,44,1,1,0
+C46200019,2,2026-11-09,Norte,Cardiologia,60,3.8,2,1,0,0
+C46200020,2,2026-11-09,Norte,Medicina general,64,1.1,22,1,0,0
+C46200021,2,2026-11-09,Sur,Medicina general,41,6.0,33,0,1,0
+C46200022,2,2026-11-09,Norte,Odontologia,48,11.2,20,0,0,0
+C46200023,2,2026-11-09,Centro,Odontologia,52,3.9,40,0,0,0
+C46200024,2,2026-11-09,Norte,Odontologia,64,3.7,42,0,0,0
+C46200025,2,2026-11-10,Norte,Odontologia,36,3.8,11,0,1,0
+C46200026,2,2026-11-10,Norte,Dermatologia,76,6.9,30,0,1,1
+C46200027,2,2026-11-10,Norte,Odontologia,40,13.7,34,1,0,0
+C46200028,2,2026-11-10,Norte,Cardiologia,71,5.9,18,0,0,0
+C46200029,2,2026-11-10,Centro,Cardiologia,65,0.9,2,1,0,0
+C46200030,2,2026-11-10,Centro,Dermatologia,65,5.3,45,0,0,0
+C46200031,2,2026-11-10,Centro,Odontologia,30,7.7,8,1,1,0
+C46200032,2,2026-11-10,Centro,Cardiologia,21,11.0,38,1,0,1
+C46200033,2,2026-11-10,Centro,Dermatologia,49,3.6,10,0,0,1
+C46200034,2,2026-11-10,Sur,Medicina general,61,8.1,16,0,1,0
+C46200035,2,2026-11-10,Centro,Medicina general,73,4.7,13,1,0,0
+C46200036,2,2026-11-10,Norte,Odontologia,24,9.8,38,1,0,0
+C46200037,2,2026-11-10,Norte,Cardiologia,79,10.6,40,1,0,0
+C46200038,2,2026-11-10,Norte,Cardiologia,18,24.7,29,0,1,0
+C46200039,2,2026-11-10,Centro,Odontologia,55,2.4,28,1,0,0
+C46200040,2,2026-11-10,Centro,Medicina general,47,2.7,35,1,0,0
+C46200041,2,2026-11-10,Sur,Cardiologia,39,4.5,20,1,0,0
+C46200042,2,2026-11-10,Sur,Medicina general,63,5.2,31,0,1,0
+C46200043,2,2026-11-10,Sur,Cardiologia,69,19.1,24,1,1,0
+C46200044,2,2026-11-10,Norte,Dermatologia,33,8.9,25,1,0,0
+C46200045,2,2026-11-10,Centro,Dermatologia,56,4.3,16,1,0,0
+C46200046,2,2026-11-10,Sur,Medicina general,35,9.8,45,1,0,0
+C46200047,2,2026-11-10,Sur,Cardiologia,42,0.9,8,1,1,0
+C46200048,2,2026-11-11,Sur,Medicina general,67,1.8,31,0,0,0
+C46200049,2,2026-11-11,Norte,Medicina general,60,7.8,31,1,0,1
+C46200050,2,2026-11-11,Centro,Medicina general,67,2.1,33,1,1,0
+C46200051,2,2026-11-11,Centro,Cardiologia,78,9.9,27,1,0,0
+C46200052,2,2026-11-11,Sur,Medicina general,47,1.9,2,0,0,1
+C46200053,2,2026-11-11,Sur,Odontologia,68,6.5,7,1,0,0
+C46200054,2,2026-11-11,Norte,Dermatologia,29,7.4,15,0,2,1
+C46200055,2,2026-11-11,Norte,Cardiologia,74,3.0,18,1,1,0
+C46200056,2,2026-11-11,Centro,Odontologia,72,1.2,11,1,1,0
+C46200057,2,2026-11-11,Norte,Odontologia,40,4.0,42,1,0,0
+C46200058,2,2026-11-11,Norte,Odontologia,74,6.0,16,1,0,0
+C46200059,2,2026-11-11,Norte,Medicina general,80,15.0,37,1,1,0
+C46200060,2,2026-11-11,Centro,Cardiologia,45,6.1,26,1,1,0
+C46200061,2,2026-11-11,Norte,Cardiologia,37,3.3,42,0,0,0
+C46200062,2,2026-11-11,Sur,Odontologia,61,7.0,21,1,0,0
+C46200063,2,2026-11-11,Sur,Odontologia,67,11.0,35,0,0,1
+C46200064,2,2026-11-11,Centro,Odontologia,42,3.1,7,1,0,0
+C46200065,2,2026-11-11,Norte,Medicina general,51,9.7,44,1,1,0
+C46200066,2,2026-11-11,Sur,Dermatologia,19,1.0,40,1,2,0
+C46200067,2,2026-11-11,Norte,Medicina general,36,14.7,31,1,1,1
+C46200068,2,2026-11-11,Centro,Medicina general,31,6.7,18,0,0,1
+C46200069,2,2026-11-11,Centro,Medicina general,75,3.2,18,1,0,0
+C46200070,2,2026-11-11,Norte,Medicina general,61,5.4,10,0,0,0
+C46200071,2,2026-11-11,Centro,Medicina general,52,8.0,41,1,0,0
+C46200072,2,2026-11-11,Norte,Medicina general,76,3.5,11,1,2,1
+C46200073,2,2026-11-12,Centro,Medicina general,79,1.7,11,1,3,1
+C46200074,2,2026-11-12,Norte,Medicina general,19,2.2,2,1,0,0
+C46200075,2,2026-11-12,Norte,Medicina general,59,5.0,44,1,1,0
+C46200076,2,2026-11-12,Centro,Medicina general,19,2.6,28,1,0,1
+C46200077,2,2026-11-12,Centro,Cardiologia,72,5.6,16,1,0,1
+C46200078,2,2026-11-12,Centro,Dermatologia,21,11.3,36,1,0,0
+C46200079,2,2026-11-12,Sur,Medicina general,58,2.4,0,1,0,0
+C46200080,2,2026-11-12,Centro,Dermatologia,50,3.9,20,1,1,0
+C46200081,2,2026-11-12,Norte,Medicina general,69,12.9,11,1,1,0
+C46200082,2,2026-11-12,Centro,Odontologia,62,8.2,43,0,0,1
+C46200083,2,2026-11-12,Norte,Medicina general,52,5.7,6,1,0,0
+C46200084,2,2026-11-12,Sur,Cardiologia,75,22.6,10,1,1,1
+C46200085,2,2026-11-12,Norte,Odontologia,60,5.2,6,0,0,0
+C46200086,2,2026-11-12,Sur,Medicina general,80,6.7,42,0,0,0
+C46200087,2,2026-11-12,Norte,Medicina general,36,0.9,14,1,0,0
+C46200088,2,2026-11-12,Norte,Medicina general,59,2.6,1,1,1,0
+C46200089,2,2026-11-12,Norte,Medicina general,67,6.3,27,1,0,0
+C46200090,2,2026-11-12,Norte,Medicina general,19,2.4,0,1,0,0
+C46200091,2,2026-11-12,Centro,Odontologia,44,3.3,17,1,0,0
+C46200092,2,2026-11-12,Norte,Medicina general,59,9.2,35,1,0,0
+C46200093,2,2026-11-13,Sur,Dermatologia,24,23.2,39,0,0,1
+C46200094,2,2026-11-13,Centro,Odontologia,39,5.7,13,1,0,1
+C46200095,2,2026-11-13,Sur,Medicina general,73,17.6,29,1,1,0
+C46200096,2,2026-11-13,Centro,Odontologia,76,1.3,13,0,0,0
+C46200097,2,2026-11-13,Centro,Medicina general,73,4.3,34,1,1,0
+C46200098,2,2026-11-13,Centro,Odontologia,44,10.8,12,0,4,1
+C46200099,2,2026-11-13,Centro,Medicina general,40,11.5,31,0,0,1
+C46200100,2,2026-11-13,Sur,Medicina general,54,0.4,24,1,2,1
+C46200101,2,2026-11-13,Norte,Odontologia,46,4.8,4,1,0,0
+C46200102,2,2026-11-13,Norte,Dermatologia,28,10.6,0,1,0,0
+C46200103,2,2026-11-13,Norte,Medicina general,34,6.5,37,0,0,1
+C46200104,2,2026-11-13,Centro,Dermatologia,59,2.6,4,0,0,1
+C46200105,2,2026-11-13,Sur,Dermatologia,25,2.4,20,0,1,0
+C46200106,2,2026-11-13,Norte,Odontologia,75,3.2,45,1,0,0
+C46200107,2,2026-11-13,Sur,Dermatologia,69,4.6,0,1,0,0
+C46200108,2,2026-11-13,Centro,Odontologia,48,10.0,9,0,1,1
+C46200109,2,2026-11-13,Sur,Odontologia,52,7.9,33,1,0,1
+C46200110,2,2026-11-13,Centro,Odontologia,18,11.5,3,0,0,0
+C46200111,2,2026-11-13,Centro,Medicina general,71,3.5,8,1,0,0
+C46200112,2,2026-11-13,Centro,Odontologia,76,7.8,27,1,1,1
+C46200113,2,2026-11-13,Centro,Dermatologia,29,4.2,32,1,1,1
+C46200114,2,2026-11-13,Sur,Odontologia,56,8.3,16,1,1,0
+C46200115,2,2026-11-13,Norte,Medicina general,54,12.4,37,1,0,0
+C46200116,2,2026-11-13,Centro,Dermatologia,19,7.6,29,1,1,0
+C46200117,2,2026-11-13,Centro,Cardiologia,69,2.1,23,0,1,1
+C46200118,2,2026-11-13,Centro,Medicina general,65,9.9,24,1,0,0
+C46200119,2,2026-11-13,Centro,Cardiologia,20,18.2,6,0,0,1
+C46200120,2,2026-11-13,Centro,Odontologia,72,15.5,28,0,0,0
+C46200121,2,2026-11-13,Norte,Odontologia,28,3.8,15,0,1,0
+C46200122,2,2026-11-14,Sur,Dermatologia,77,1.8,27,1,1,0
+C46200123,2,2026-11-14,Norte,Dermatologia,33,9.0,29,1,0,0
+C46200124,2,2026-11-14,Sur,Medicina general,42,4.3,18,1,0,0
+C46200125,2,2026-11-14,Norte,Medicina general,62,2.5,21,1,0,0
+C46200126,2,2026-11-14,Norte,Odontologia,75,6.4,41,0,0,1
+C46200127,2,2026-11-14,Sur,Medicina general,42,11.2,20,1,1,0
+C46200128,2,2026-11-14,Sur,Dermatologia,45,18.2,20,1,0,0
+C46200129,2,2026-11-14,Sur,Medicina general,62,3.6,33,1,1,0
+C46200130,2,2026-11-14,Sur,Medicina general,28,3.1,37,1,0,0
+C46200131,2,2026-11-14,Norte,Dermatologia,46,3.5,13,0,1,0
+C46200132,2,2026-11-14,Centro,Medicina general,27,9.0,3,0,0,1
+C46200133,2,2026-11-14,Sur,Medicina general,77,17.9,38,1,0,1
+C46200134,2,2026-11-14,Sur,Medicina general,36,16.4,3,0,0,0
+C46200135,2,2026-11-14,Norte,Odontologia,47,1.3,4,1,0,0
+C46200136,2,2026-11-14,Sur,Medicina general,41,8.5,44,1,0,1
+C46200137,2,2026-11-14,Norte,Medicina general,53,8.2,7,1,0,0
+C46200138,2,2026-11-14,Norte,Cardiologia,56,1.1,27,0,0,0
+C46200139,2,2026-11-14,Centro,Dermatologia,69,8.7,1,1,0,0
+C46200140,2,2026-11-14,Centro,Odontologia,35,10.2,43,1,0,1
+C46200141,2,2026-11-14,Centro,Medicina general,43,6.7,34,1,0,0
+C46200142,2,2026-11-14,Centro,Cardiologia,62,4.0,3,1,0,0
+C46200143,2,2026-11-14,Norte,Medicina general,25,1.7,25,0,3,1
+C46200144,2,2026-11-14,Centro,Medicina general,34,6.9,36,1,0,0
+C46200145,2,2026-11-14,Sur,Dermatologia,76,3.8,29,1,0,0
+C46200146,2,2026-11-14,Centro,Odontologia,69,2.3,23,0,2,0
+C46200147,2,2026-11-14,Sur,Medicina general,46,2.8,20,1,3,0
+C46200148,2,2026-11-14,Centro,Medicina general,68,3.3,39,0,2,1
+C46200149,2,2026-11-14,Sur,Cardiologia,40,13.1,20,0,1,0
+C46300000,3,2026-11-16,Sur,Cardiologia,43,8.7,7,0,0,0
+C46300001,3,2026-11-16,Centro,Dermatologia,42,9.7,29,0,0,0
+C46300002,3,2026-11-16,Centro,Odontologia,44,6.0,31,0,0,0
+C46300003,3,2026-11-16,Centro,Odontologia,51,3.2,26,1,0,0
+C46300004,3,2026-11-16,Norte,Cardiologia,45,3.2,16,1,0,0
+C46300005,3,2026-11-16,Norte,Medicina general,52,10.2,29,1,1,0
+C46300006,3,2026-11-16,Centro,Medicina general,53,4.8,44,0,2,1
+C46300007,3,2026-11-16,Centro,Odontologia,37,7.2,13,1,0,0
+C46300008,3,2026-11-16,Norte,Dermatologia,42,7.0,31,1,0,0
+C46300009,3,2026-11-16,Sur,Medicina general,49,1.9,28,1,0,0
+C46300010,3,2026-11-16,Sur,Cardiologia,60,4.6,10,0,0,0
+C46300011,3,2026-11-16,Norte,Dermatologia,27,6.6,28,1,2,1
+C46300012,3,2026-11-16,Norte,Medicina general,37,3.4,34,0,1,1
+C46300013,3,2026-11-16,Sur,Medicina general,61,2.3,15,1,1,0
+C46300014,3,2026-11-16,Norte,Odontologia,48,8.1,42,1,1,1
+C46300015,3,2026-11-16,Sur,Odontologia,40,4.3,43,1,0,0
+C46300016,3,2026-11-16,Centro,Medicina general,52,9.0,38,1,0,1
+C46300017,3,2026-11-16,Norte,Dermatologia,26,1.7,0,1,1,0
+C46300018,3,2026-11-16,Centro,Cardiologia,78,4.9,1,0,1,1
+C46300019,3,2026-11-16,Centro,Medicina general,57,10.6,5,1,0,0
+C46300020,3,2026-11-16,Norte,Medicina general,51,3.9,9,0,0,1
+C46300021,3,2026-11-16,Norte,Odontologia,44,4.9,26,1,0,0
+C46300022,3,2026-11-16,Centro,Odontologia,46,4.1,44,1,0,0
+C46300023,3,2026-11-16,Centro,Odontologia,67,4.7,29,1,1,0
+C46300024,3,2026-11-16,Norte,Medicina general,76,5.4,8,0,0,0
+C46300025,3,2026-11-16,Sur,Dermatologia,47,3.4,13,0,0,1
+C46300026,3,2026-11-16,Norte,Medicina general,79,1.8,35,0,1,1
+C46300027,3,2026-11-16,Centro,Cardiologia,34,10.9,23,1,0,1
+C46300028,3,2026-11-17,Norte,Medicina general,18,8.9,24,0,1,0
+C46300029,3,2026-11-17,Norte,Odontologia,20,15.9,14,1,0,0
+C46300030,3,2026-11-17,Norte,Medicina general,72,4.4,32,0,0,1
+C46300031,3,2026-11-17,Sur,Medicina general,51,1.8,31,0,1,1
+C46300032,3,2026-11-17,Sur,Odontologia,78,4.0,1,1,0,0
+C46300033,3,2026-11-17,Centro,Dermatologia,56,15.7,44,0,0,1
+C46300034,3,2026-11-17,Norte,Medicina general,47,2.5,13,1,1,0
+C46300035,3,2026-11-17,Norte,Dermatologia,74,20.4,25,0,1,0
+C46300036,3,2026-11-17,Norte,Odontologia,64,16.8,18,1,0,0
+C46300037,3,2026-11-17,Centro,Dermatologia,19,0.9,9,0,4,1
+C46300038,3,2026-11-17,Centro,Medicina general,54,9.5,29,1,0,1
+C46300039,3,2026-11-17,Centro,Cardiologia,34,6.3,19,1,0,0
+C46300040,3,2026-11-17,Centro,Cardiologia,33,1.9,35,0,0,1
+C46300041,3,2026-11-17,Norte,Cardiologia,24,7.3,36,0,1,1
+C46300042,3,2026-11-17,Norte,Odontologia,71,9.9,11,0,1,1
+C46300043,3,2026-11-17,Centro,Odontologia,49,15.5,41,1,0,1
+C46300044,3,2026-11-17,Norte,Odontologia,76,6.5,25,1,1,0
+C46300045,3,2026-11-17,Centro,Medicina general,46,7.6,38,0,0,1
+C46300046,3,2026-11-17,Centro,Odontologia,52,15.7,6,1,1,0
+C46300047,3,2026-11-17,Centro,Dermatologia,53,8.4,25,1,0,0
+C46300048,3,2026-11-17,Centro,Dermatologia,25,2.7,18,1,0,1
+C46300049,3,2026-11-17,Centro,Odontologia,47,6.7,18,0,0,1
+C46300050,3,2026-11-17,Norte,Cardiologia,52,3.1,1,1,0,0
+C46300051,3,2026-11-17,Norte,Medicina general,65,6.2,12,0,0,0
+C46300052,3,2026-11-17,Centro,Odontologia,60,4.9,1,0,0,0
+C46300053,3,2026-11-18,Centro,Medicina general,25,3.8,2,0,0,0
+C46300054,3,2026-11-18,Sur,Dermatologia,20,2.1,33,0,0,0
+C46300055,3,2026-11-18,Centro,Dermatologia,70,7.2,28,1,0,0
+C46300056,3,2026-11-18,Sur,Medicina general,51,4.0,14,1,1,0
+C46300057,3,2026-11-18,Norte,Medicina general,74,7.8,12,1,1,1
+C46300058,3,2026-11-18,Centro,Medicina general,75,16.4,25,0,0,1
+C46300059,3,2026-11-18,Centro,Medicina general,43,6.0,15,1,0,0
+C46300060,3,2026-11-18,Norte,Odontologia,72,5.2,0,1,0,0
+C46300061,3,2026-11-18,Centro,Dermatologia,24,10.9,5,0,3,0
+C46300062,3,2026-11-18,Centro,Odontologia,33,7.6,8,1,0,0
+C46300063,3,2026-11-18,Norte,Medicina general,34,3.0,4,0,0,0
+C46300064,3,2026-11-18,Sur,Odontologia,55,4.0,16,0,1,0
+C46300065,3,2026-11-18,Centro,Cardiologia,50,5.4,18,1,2,1
+C46300066,3,2026-11-18,Sur,Odontologia,52,10.2,13,0,2,0
+C46300067,3,2026-11-18,Sur,Odontologia,29,7.2,36,1,1,0
+C46300068,3,2026-11-18,Norte,Dermatologia,55,2.1,16,1,0,0
+C46300069,3,2026-11-18,Sur,Medicina general,22,9.3,24,0,2,1
+C46300070,3,2026-11-18,Sur,Odontologia,20,10.0,38,1,0,1
+C46300071,3,2026-11-18,Centro,Dermatologia,46,4.2,34,1,1,0
+C46300072,3,2026-11-18,Centro,Odontologia,71,4.7,14,1,1,0
+C46300073,3,2026-11-18,Centro,Medicina general,26,1.5,32,0,3,1
+C46300074,3,2026-11-19,Sur,Medicina general,49,12.1,19,0,0,0
+C46300075,3,2026-11-19,Norte,Dermatologia,46,4.8,5,1,0,0
+C46300076,3,2026-11-19,Centro,Odontologia,58,1.3,16,1,1,0
+C46300077,3,2026-11-19,Norte,Odontologia,64,10.9,21,1,0,0
+C46300078,3,2026-11-19,Norte,Medicina general,51,0.3,31,1,0,0
+C46300079,3,2026-11-19,Norte,Medicina general,53,4.4,7,1,1,0
+C46300080,3,2026-11-19,Norte,Cardiologia,61,1.5,20,1,0,1
+C46300081,3,2026-11-19,Centro,Odontologia,64,11.8,8,1,1,1
+C46300082,3,2026-11-19,Norte,Odontologia,66,5.3,43,0,0,1
+C46300083,3,2026-11-19,Norte,Odontologia,27,7.5,6,0,0,0
+C46300084,3,2026-11-19,Centro,Medicina general,61,11.7,17,1,1,1
+C46300085,3,2026-11-19,Sur,Cardiologia,61,19.1,12,1,0,0
+C46300086,3,2026-11-19,Centro,Medicina general,41,3.0,43,1,0,1
+C46300087,3,2026-11-19,Norte,Odontologia,78,11.5,4,1,1,0
+C46300088,3,2026-11-19,Sur,Medicina general,34,5.2,33,1,0,0
+C46300089,3,2026-11-19,Centro,Dermatologia,28,7.0,19,1,0,0
+C46300090,3,2026-11-19,Centro,Odontologia,59,2.1,31,0,0,0
+C46300091,3,2026-11-19,Sur,Dermatologia,78,18.3,21,1,0,0
+C46300092,3,2026-11-19,Norte,Medicina general,29,4.4,35,1,1,0
+C46300093,3,2026-11-19,Sur,Medicina general,44,5.2,43,1,1,0
+C46300094,3,2026-11-19,Norte,Dermatologia,60,14.7,0,1,0,0
+C46300095,3,2026-11-19,Norte,Medicina general,58,1.2,5,1,0,0
+C46300096,3,2026-11-19,Sur,Medicina general,36,11.9,35,1,1,0
+C46300097,3,2026-11-19,Norte,Medicina general,48,2.3,21,0,1,1
+C46300098,3,2026-11-19,Sur,Odontologia,54,2.4,41,1,1,1
+C46300099,3,2026-11-20,Norte,Odontologia,44,4.8,26,1,1,0
+C46300100,3,2026-11-20,Norte,Medicina general,30,4.4,8,1,2,0
+C46300101,3,2026-11-20,Sur,Dermatologia,72,6.2,37,1,0,0
+C46300102,3,2026-11-20,Sur,Medicina general,24,1.3,25,0,0,0
+C46300103,3,2026-11-20,Centro,Dermatologia,31,3.8,5,0,0,0
+C46300104,3,2026-11-20,Norte,Medicina general,23,7.6,2,0,1,0
+C46300105,3,2026-11-20,Sur,Medicina general,54,4.0,42,1,0,0
+C46300106,3,2026-11-20,Sur,Dermatologia,20,1.1,23,1,1,0
+C46300107,3,2026-11-20,Sur,Medicina general,56,15.6,34,1,0,1
+C46300108,3,2026-11-20,Centro,Dermatologia,33,8.5,14,1,1,0
+C46300109,3,2026-11-20,Sur,Medicina general,40,1.7,11,1,0,0
+C46300110,3,2026-11-20,Norte,Medicina general,66,8.2,21,1,0,0
+C46300111,3,2026-11-20,Sur,Medicina general,30,8.3,20,0,0,1
+C46300112,3,2026-11-20,Norte,Medicina general,49,3.4,7,1,0,0
+C46300113,3,2026-11-20,Sur,Odontologia,32,3.5,23,1,2,0
+C46300114,3,2026-11-20,Centro,Medicina general,80,3.5,45,0,0,0
+C46300115,3,2026-11-20,Sur,Medicina general,70,1.8,33,0,2,1
+C46300116,3,2026-11-20,Centro,Medicina general,74,1.7,26,1,1,1
+C46300117,3,2026-11-20,Centro,Medicina general,20,14.2,31,1,0,1
+C46300118,3,2026-11-20,Centro,Medicina general,44,2.5,13,0,0,0
+C46300119,3,2026-11-20,Norte,Medicina general,55,3.1,7,0,1,1
+C46300120,3,2026-11-20,Sur,Dermatologia,72,3.2,22,0,0,0
+C46300121,3,2026-11-21,Centro,Cardiologia,47,13.2,11,1,1,0
+C46300122,3,2026-11-21,Norte,Medicina general,52,4.3,31,1,0,0
+C46300123,3,2026-11-21,Norte,Dermatologia,55,2.8,41,1,0,0
+C46300124,3,2026-11-21,Centro,Odontologia,18,16.0,5,1,0,1
+C46300125,3,2026-11-21,Centro,Medicina general,51,7.9,6,1,0,0
+C46300126,3,2026-11-21,Centro,Medicina general,38,3.3,5,1,0,0
+C46300127,3,2026-11-21,Centro,Odontologia,46,2.6,5,0,0,0
+C46300128,3,2026-11-21,Sur,Dermatologia,72,5.6,1,1,0,0
+C46300129,3,2026-11-21,Sur,Medicina general,31,3.9,2,1,0,0
+C46300130,3,2026-11-21,Norte,Dermatologia,31,3.6,0,1,0,1
+C46300131,3,2026-11-21,Norte,Medicina general,40,9.9,44,0,0,0
+C46300132,3,2026-11-21,Norte,Odontologia,59,13.2,1,1,1,0
+C46300133,3,2026-11-21,Centro,Medicina general,45,4.7,27,0,1,1
+C46300134,3,2026-11-21,Centro,Odontologia,59,12.1,15,1,0,0
+C46300135,3,2026-11-21,Norte,Dermatologia,46,0.8,22,1,0,0
+C46300136,3,2026-11-21,Centro,Medicina general,62,4.6,42,1,0,0
+C46300137,3,2026-11-21,Norte,Medicina general,78,12.3,32,1,0,0
+C46300138,3,2026-11-21,Norte,Medicina general,74,2.1,20,1,1,0
+C46300139,3,2026-11-21,Centro,Cardiologia,31,3.2,30,1,0,0
+C46300140,3,2026-11-21,Centro,Dermatologia,21,5.1,17,1,0,0
+C46300141,3,2026-11-21,Centro,Medicina general,62,4.1,14,1,0,0
+C46300142,3,2026-11-21,Norte,Medicina general,72,1.6,13,1,0,0
+C46300143,3,2026-11-21,Centro,Medicina general,55,4.2,27,1,1,0
+C46300144,3,2026-11-21,Sur,Medicina general,45,4.4,9,0,0,0
+C46300145,3,2026-11-21,Norte,Odontologia,52,2.9,29,1,0,0
+C46300146,3,2026-11-21,Centro,Dermatologia,29,13.4,31,0,0,1
+C46300147,3,2026-11-21,Centro,Cardiologia,61,3.6,44,1,0,0
+C46300148,3,2026-11-21,Sur,Dermatologia,64,5.8,9,0,1,0
+C46300149,3,2026-11-21,Norte,Dermatologia,27,9.3,9,1,1,0
+C46400000,4,2026-11-23,Norte,Dermatologia,27,3.6,20,1,0,0
+C46400001,4,2026-11-23,Centro,Dermatologia,49,7.5,28,0,1,0
+C46400002,4,2026-11-23,Centro,Odontologia,50,12.6,30,1,0,0
+C46400003,4,2026-11-23,Norte,Odontologia,67,5.1,9,1,1,0
+C46400004,4,2026-11-23,Norte,Dermatologia,47,4.4,15,1,1,0
+C46400005,4,2026-11-23,Centro,Dermatologia,51,0.3,11,1,0,0
+C46400006,4,2026-11-23,Centro,Cardiologia,33,9.3,13,1,1,1
+C46400007,4,2026-11-23,Norte,Medicina general,41,12.2,15,1,0,0
+C46400008,4,2026-11-23,Norte,Dermatologia,41,13.7,13,0,0,0
+C46400009,4,2026-11-23,Centro,Cardiologia,65,10.5,39,0,0,1
+C46400010,4,2026-11-23,Centro,Odontologia,21,15.8,6,1,0,0
+C46400011,4,2026-11-23,Centro,Odontologia,35,6.0,28,0,1,1
+C46400012,4,2026-11-23,Norte,Cardiologia,31,2.5,7,0,0,0
+C46400013,4,2026-11-23,Centro,Medicina general,76,5.0,34,0,0,1
+C46400014,4,2026-11-23,Norte,Medicina general,52,5.6,3,0,0,0
+C46400015,4,2026-11-23,Sur,Odontologia,78,8.0,0,1,0,0
+C46400016,4,2026-11-23,Norte,Medicina general,34,3.8,40,1,0,0
+C46400017,4,2026-11-23,Sur,Medicina general,39,12.5,38,0,0,1
+C46400018,4,2026-11-23,Sur,Odontologia,25,2.7,45,1,1,0
+C46400019,4,2026-11-23,Norte,Odontologia,56,4.0,27,0,0,0
+C46400020,4,2026-11-23,Norte,Odontologia,63,7.6,22,1,0,0
+C46400021,4,2026-11-23,Norte,Odontologia,57,8.5,38,0,1,0
+C46400022,4,2026-11-23,Centro,Dermatologia,70,10.6,36,1,1,0
+C46400023,4,2026-11-24,Norte,Medicina general,75,5.4,41,1,2,0
+C46400024,4,2026-11-24,Norte,Odontologia,24,8.4,17,1,1,0
+C46400025,4,2026-11-24,Norte,Dermatologia,57,5.8,19,0,0,0
+C46400026,4,2026-11-24,Norte,Medicina general,61,3.4,11,0,1,1
+C46400027,4,2026-11-24,Norte,Odontologia,71,3.8,3,1,1,0
+C46400028,4,2026-11-24,Centro,Odontologia,58,2.9,11,0,1,0
+C46400029,4,2026-11-24,Centro,Medicina general,44,5.2,43,0,0,1
+C46400030,4,2026-11-24,Sur,Medicina general,36,2.4,24,1,0,0
+C46400031,4,2026-11-24,Centro,Medicina general,21,5.7,13,0,1,0
+C46400032,4,2026-11-24,Centro,Cardiologia,18,1.4,29,1,0,0
+C46400033,4,2026-11-24,Centro,Odontologia,61,7.0,12,1,0,0
+C46400034,4,2026-11-24,Norte,Odontologia,43,1.2,0,0,0,0
+C46400035,4,2026-11-24,Centro,Medicina general,28,5.1,21,1,2,0
+C46400036,4,2026-11-24,Sur,Dermatologia,39,6.7,24,1,2,0
+C46400037,4,2026-11-24,Sur,Medicina general,35,5.5,25,0,0,1
+C46400038,4,2026-11-24,Centro,Odontologia,50,5.9,19,0,0,0
+C46400039,4,2026-11-24,Sur,Odontologia,31,15.7,5,0,0,0
+C46400040,4,2026-11-24,Norte,Dermatologia,48,5.3,11,0,0,1
+C46400041,4,2026-11-24,Centro,Dermatologia,52,6.8,14,1,1,0
+C46400042,4,2026-11-24,Norte,Dermatologia,38,4.2,41,1,0,0
+C46400043,4,2026-11-24,Sur,Medicina general,41,3.7,39,1,0,1
+C46400044,4,2026-11-24,Sur,Dermatologia,38,2.3,22,1,0,0
+C46400045,4,2026-11-24,Centro,Medicina general,41,2.5,17,0,0,0
+C46400046,4,2026-11-24,Sur,Medicina general,51,2.2,7,0,1,1
+C46400047,4,2026-11-24,Sur,Medicina general,69,10.8,9,0,0,0
+C46400048,4,2026-11-24,Centro,Cardiologia,78,2.5,17,1,2,0
+C46400049,4,2026-11-24,Sur,Odontologia,42,15.2,11,1,1,0
+C46400050,4,2026-11-24,Centro,Odontologia,26,6.8,11,1,1,0
+C46400051,4,2026-11-24,Sur,Odontologia,21,2.9,44,1,0,0
+C46400052,4,2026-11-24,Norte,Medicina general,79,12.5,35,1,0,0
+C46400053,4,2026-11-25,Sur,Medicina general,73,6.9,45,1,0,1
+C46400054,4,2026-11-25,Sur,Medicina general,50,14.0,40,0,0,1
+C46400055,4,2026-11-25,Sur,Medicina general,54,10.5,34,1,0,0
+C46400056,4,2026-11-25,Sur,Dermatologia,61,2.1,24,0,1,1
+C46400057,4,2026-11-25,Norte,Odontologia,79,7.8,6,1,0,0
+C46400058,4,2026-11-25,Centro,Medicina general,55,3.4,44,1,1,1
+C46400059,4,2026-11-25,Sur,Cardiologia,48,8.8,7,1,0,0
+C46400060,4,2026-11-25,Sur,Medicina general,69,3.5,23,1,0,0
+C46400061,4,2026-11-25,Centro,Odontologia,29,10.3,10,1,1,0
+C46400062,4,2026-11-25,Sur,Medicina general,21,5.6,34,1,1,0
+C46400063,4,2026-11-25,Norte,Medicina general,57,12.2,28,0,0,0
+C46400064,4,2026-11-25,Centro,Medicina general,31,5.6,7,1,0,0
+C46400065,4,2026-11-25,Centro,Medicina general,20,10.4,4,1,0,0
+C46400066,4,2026-11-25,Norte,Medicina general,73,19.0,41,1,1,0
+C46400067,4,2026-11-25,Sur,Medicina general,26,7.9,9,1,0,0
+C46400068,4,2026-11-25,Centro,Cardiologia,24,3.5,30,0,0,0
+C46400069,4,2026-11-25,Norte,Medicina general,20,4.5,20,0,1,1
+C46400070,4,2026-11-25,Norte,Odontologia,52,4.5,12,1,0,0
+C46400071,4,2026-11-25,Norte,Cardiologia,66,5.4,17,0,0,0
+C46400072,4,2026-11-25,Sur,Medicina general,46,5.4,22,0,0,1
+C46400073,4,2026-11-25,Centro,Medicina general,55,7.1,15,0,0,0
+C46400074,4,2026-11-25,Norte,Odontologia,68,5.6,43,1,1,0
+C46400075,4,2026-11-26,Sur,Cardiologia,45,3.2,19,1,1,1
+C46400076,4,2026-11-26,Norte,Cardiologia,71,9.1,7,1,0,0
+C46400077,4,2026-11-26,Norte,Cardiologia,52,3.9,36,1,2,1
+C46400078,4,2026-11-26,Centro,Cardiologia,35,3.2,3,1,1,0
+C46400079,4,2026-11-26,Norte,Dermatologia,77,8.3,5,1,1,0
+C46400080,4,2026-11-26,Norte,Cardiologia,60,12.1,32,1,1,0
+C46400081,4,2026-11-26,Sur,Cardiologia,52,3.6,17,1,1,0
+C46400082,4,2026-11-26,Centro,Dermatologia,78,1.7,37,1,1,0
+C46400083,4,2026-11-26,Centro,Odontologia,47,4.7,16,0,1,0
+C46400084,4,2026-11-26,Sur,Medicina general,76,2.1,41,1,3,1
+C46400085,4,2026-11-26,Sur,Medicina general,21,8.4,22,0,1,0
+C46400086,4,2026-11-26,Norte,Odontologia,80,4.9,5,1,0,0
+C46400087,4,2026-11-26,Centro,Medicina general,50,3.7,13,0,0,0
+C46400088,4,2026-11-26,Norte,Medicina general,62,15.1,6,0,0,0
+C46400089,4,2026-11-26,Norte,Cardiologia,57,2.6,45,1,0,1
+C46400090,4,2026-11-26,Sur,Medicina general,21,1.8,44,0,0,0
+C46400091,4,2026-11-26,Centro,Medicina general,18,6.5,25,0,1,0
+C46400092,4,2026-11-26,Sur,Odontologia,53,7.5,12,1,0,0
+C46400093,4,2026-11-26,Centro,Dermatologia,34,10.0,40,0,0,1
+C46400094,4,2026-11-27,Sur,Medicina general,66,4.6,6,0,1,1
+C46400095,4,2026-11-27,Centro,Medicina general,33,13.2,10,1,0,1
+C46400096,4,2026-11-27,Norte,Medicina general,47,5.8,8,1,1,0
+C46400097,4,2026-11-27,Sur,Odontologia,71,0.8,26,0,0,0
+C46400098,4,2026-11-27,Sur,Medicina general,73,4.0,33,0,0,1
+C46400099,4,2026-11-27,Norte,Odontologia,29,17.0,25,0,1,1
+C46400100,4,2026-11-27,Centro,Dermatologia,80,5.5,41,1,0,0
+C46400101,4,2026-11-27,Sur,Medicina general,46,1.6,15,0,1,0
+C46400102,4,2026-11-27,Centro,Odontologia,70,1.1,20,1,1,0
+C46400103,4,2026-11-27,Centro,Odontologia,31,4.3,19,1,1,1
+C46400104,4,2026-11-27,Centro,Medicina general,50,2.5,27,1,1,0
+C46400105,4,2026-11-27,Norte,Medicina general,41,8.5,23,0,1,0
+C46400106,4,2026-11-27,Sur,Medicina general,38,6.6,12,0,0,1
+C46400107,4,2026-11-27,Norte,Dermatologia,23,10.1,45,1,1,0
+C46400108,4,2026-11-27,Norte,Medicina general,35,1.9,43,0,0,1
+C46400109,4,2026-11-27,Norte,Medicina general,72,4.5,30,1,0,0
+C46400110,4,2026-11-27,Norte,Medicina general,23,4.3,12,1,0,0
+C46400111,4,2026-11-27,Norte,Cardiologia,36,8.5,26,1,1,0
+C46400112,4,2026-11-27,Norte,Medicina general,41,12.8,37,1,0,0
+C46400113,4,2026-11-27,Centro,Dermatologia,42,13.4,31,1,0,1
+C46400114,4,2026-11-27,Sur,Odontologia,32,4.0,37,0,0,0
+C46400115,4,2026-11-27,Sur,Medicina general,59,5.3,2,0,1,0
+C46400116,4,2026-11-27,Norte,Odontologia,80,4.4,39,1,1,0
+C46400117,4,2026-11-27,Sur,Medicina general,50,17.8,32,1,0,1
+C46400118,4,2026-11-28,Sur,Medicina general,34,9.7,43,1,2,1
+C46400119,4,2026-11-28,Sur,Odontologia,46,1.6,11,1,2,0
+C46400120,4,2026-11-28,Norte,Dermatologia,43,5.2,6,1,1,0
+C46400121,4,2026-11-28,Centro,Medicina general,67,2.8,19,0,0,1
+C46400122,4,2026-11-28,Centro,Odontologia,80,4.8,0,0,0,0
+C46400123,4,2026-11-28,Norte,Medicina general,45,8.8,44,1,1,1
+C46400124,4,2026-11-28,Centro,Medicina general,20,4.8,1,0,0,1
+C46400125,4,2026-11-28,Norte,Medicina general,60,6.8,10,0,0,0
+C46400126,4,2026-11-28,Centro,Odontologia,80,4.8,44,1,0,1
+C46400127,4,2026-11-28,Norte,Dermatologia,58,2.7,1,0,0,0
+C46400128,4,2026-11-28,Sur,Odontologia,76,3.2,11,0,0,0
+C46400129,4,2026-11-28,Centro,Medicina general,37,15.2,41,1,0,1
+C46400130,4,2026-11-28,Sur,Cardiologia,65,13.2,11,0,1,1
+C46400131,4,2026-11-28,Norte,Medicina general,65,10.8,30,1,1,0
+C46400132,4,2026-11-28,Norte,Medicina general,72,6.1,22,1,2,0
+C46400133,4,2026-11-28,Centro,Odontologia,25,6.6,22,0,0,1
+C46400134,4,2026-11-28,Norte,Dermatologia,23,14.5,30,1,1,0
+C46400135,4,2026-11-28,Sur,Odontologia,80,11.1,45,1,2,1
+C46400136,4,2026-11-28,Centro,Dermatologia,68,0.8,40,1,1,0
+C46400137,4,2026-11-28,Centro,Odontologia,18,2.2,2,1,0,0
+C46400138,4,2026-11-28,Centro,Medicina general,27,12.5,16,0,1,0
+C46400139,4,2026-11-28,Norte,Medicina general,77,10.1,22,0,0,0
+C46400140,4,2026-11-28,Centro,Cardiologia,69,5.9,19,0,0,0
+C46400141,4,2026-11-28,Centro,Odontologia,49,9.6,1,0,1,0
+C46400142,4,2026-11-28,Norte,Medicina general,47,5.0,3,1,1,0
+C46400143,4,2026-11-28,Norte,Medicina general,79,0.7,14,0,0,0
+C46400144,4,2026-11-28,Norte,Odontologia,51,7.4,19,0,0,0
+C46400145,4,2026-11-28,Centro,Odontologia,61,7.2,11,0,1,0
+C46400146,4,2026-11-28,Sur,Cardiologia,38,0.6,7,1,0,0
+C46400147,4,2026-11-28,Centro,Medicina general,46,5.7,25,0,0,1
+C46400148,4,2026-11-28,Norte,Odontologia,47,3.0,18,0,1,0
+C46400149,4,2026-11-28,Centro,Medicina general,39,15.3,14,1,1,0
+C46500000,5,2026-11-30,Norte,Medicina general,71,17.8,31,0,2,1
+C46500001,5,2026-11-30,Sur,Cardiologia,77,1.0,34,1,0,0
+C46500002,5,2026-11-30,Centro,Medicina general,68,4.5,14,1,1,0
+C46500003,5,2026-11-30,Norte,Medicina general,60,7.3,34,1,2,0
+C46500004,5,2026-11-30,Centro,Cardiologia,44,4.3,10,1,0,0
+C46500005,5,2026-11-30,Norte,Cardiologia,72,6.3,45,1,0,0
+C46500006,5,2026-11-30,Norte,Cardiologia,65,6.8,39,0,0,1
+C46500007,5,2026-11-30,Norte,Medicina general,53,16.6,0,1,0,0
+C46500008,5,2026-11-30,Sur,Medicina general,29,8.7,0,0,0,0
+C46500009,5,2026-11-30,Centro,Medicina general,47,3.3,29,0,0,0
+C46500010,5,2026-11-30,Sur,Odontologia,20,4.3,27,1,1,0
+C46500011,5,2026-11-30,Centro,Cardiologia,18,11.6,45,1,0,0
+C46500012,5,2026-11-30,Centro,Medicina general,63,10.5,16,1,0,1
+C46500013,5,2026-11-30,Sur,Odontologia,80,4.6,25,1,0,0
+C46500014,5,2026-11-30,Norte,Odontologia,77,5.3,36,0,1,1
+C46500015,5,2026-11-30,Norte,Odontologia,78,1.5,22,0,0,0
+C46500016,5,2026-11-30,Sur,Odontologia,56,5.1,36,0,1,0
+C46500017,5,2026-11-30,Sur,Cardiologia,25,2.1,8,1,1,1
+C46500018,5,2026-11-30,Norte,Odontologia,44,5.4,27,1,2,0
+C46500019,5,2026-12-01,Sur,Dermatologia,20,10.6,35,1,0,0
+C46500020,5,2026-12-01,Norte,Medicina general,19,3.3,32,0,0,0
+C46500021,5,2026-12-01,Sur,Medicina general,32,7.3,8,0,0,1
+C46500022,5,2026-12-01,Centro,Dermatologia,73,3.6,28,1,0,0
+C46500023,5,2026-12-01,Norte,Medicina general,62,2.6,15,1,0,0
+C46500024,5,2026-12-01,Centro,Medicina general,72,3.2,40,1,0,0
+C46500025,5,2026-12-01,Norte,Dermatologia,55,3.6,45,0,0,0
+C46500026,5,2026-12-01,Sur,Medicina general,67,4.7,24,1,2,0
+C46500027,5,2026-12-01,Centro,Medicina general,40,18.7,34,0,0,1
+C46500028,5,2026-12-01,Centro,Medicina general,61,3.6,15,1,1,0
+C46500029,5,2026-12-01,Sur,Medicina general,68,17.0,0,1,1,0
+C46500030,5,2026-12-01,Centro,Medicina general,24,5.3,12,0,0,0
+C46500031,5,2026-12-01,Norte,Medicina general,26,25.1,35,1,0,1
+C46500032,5,2026-12-01,Centro,Medicina general,70,4.2,19,1,1,1
+C46500033,5,2026-12-01,Norte,Medicina general,31,3.6,40,0,1,0
+C46500034,5,2026-12-01,Centro,Dermatologia,68,5.2,31,0,0,0
+C46500035,5,2026-12-01,Centro,Dermatologia,26,12.7,23,1,1,0
+C46500036,5,2026-12-01,Centro,Odontologia,61,5.9,41,1,0,0
+C46500037,5,2026-12-01,Centro,Cardiologia,20,17.8,6,0,0,0
+C46500038,5,2026-12-01,Norte,Cardiologia,71,9.6,12,0,0,1
+C46500039,5,2026-12-01,Sur,Cardiologia,49,8.9,27,0,2,1
+C46500040,5,2026-12-01,Centro,Medicina general,19,4.0,16,1,2,0
+C46500041,5,2026-12-01,Centro,Odontologia,31,21.5,17,0,0,1
+C46500042,5,2026-12-01,Sur,Dermatologia,39,16.6,8,1,0,0
+C46500043,5,2026-12-01,Centro,Medicina general,61,8.9,44,1,3,1
+C46500044,5,2026-12-01,Centro,Dermatologia,30,3.2,28,1,1,0
+C46500045,5,2026-12-01,Centro,Dermatologia,76,2.2,3,1,0,0
+C46500046,5,2026-12-01,Centro,Cardiologia,73,11.5,14,1,0,0
+C46500047,5,2026-12-01,Norte,Medicina general,57,6.4,41,0,0,1
+C46500048,5,2026-12-01,Norte,Cardiologia,72,2.0,40,1,0,0
+C46500049,5,2026-12-01,Norte,Odontologia,18,18.0,9,1,0,0
+C46500050,5,2026-12-01,Norte,Odontologia,54,9.5,8,1,0,1
+C46500051,5,2026-12-01,Norte,Medicina general,78,1.5,40,1,1,1
+C46500052,5,2026-12-01,Centro,Dermatologia,37,6.4,30,0,0,0
+C46500053,5,2026-12-01,Centro,Medicina general,76,10.1,33,1,1,0
+C46500054,5,2026-12-01,Centro,Medicina general,73,20.3,11,0,0,0
+C46500055,5,2026-12-02,Centro,Medicina general,20,15.9,43,0,0,1
+C46500056,5,2026-12-02,Norte,Odontologia,25,9.4,38,1,0,0
+C46500057,5,2026-12-02,Norte,Medicina general,79,2.2,36,1,1,0
+C46500058,5,2026-12-02,Norte,Dermatologia,76,17.0,16,0,0,0
+C46500059,5,2026-12-02,Norte,Medicina general,27,4.2,8,1,1,0
+C46500060,5,2026-12-02,Centro,Dermatologia,55,7.1,41,1,1,0
+C46500061,5,2026-12-02,Centro,Dermatologia,78,12.1,21,1,0,0
+C46500062,5,2026-12-02,Sur,Dermatologia,35,1.8,16,0,0,0
+C46500063,5,2026-12-02,Norte,Dermatologia,24,3.9,4,1,0,0
+C46500064,5,2026-12-02,Centro,Dermatologia,62,3.9,5,1,0,0
+C46500065,5,2026-12-02,Centro,Cardiologia,36,8.3,35,0,2,1
+C46500066,5,2026-12-02,Centro,Odontologia,70,11.8,10,0,0,0
+C46500067,5,2026-12-02,Norte,Odontologia,39,4.5,10,1,0,0
+C46500068,5,2026-12-02,Centro,Odontologia,32,8.9,12,1,0,0
+C46500069,5,2026-12-02,Centro,Medicina general,35,22.2,11,0,3,0
+C46500070,5,2026-12-02,Norte,Medicina general,62,7.1,7,0,0,1
+C46500071,5,2026-12-02,Centro,Cardiologia,49,19.3,11,0,0,0
+C46500072,5,2026-12-02,Centro,Medicina general,34,5.3,9,1,0,0
+C46500073,5,2026-12-02,Centro,Medicina general,60,3.3,1,1,3,0
+C46500074,5,2026-12-02,Norte,Odontologia,35,4.6,3,1,2,0
+C46500075,5,2026-12-02,Centro,Dermatologia,65,12.5,43,0,0,1
+C46500076,5,2026-12-02,Sur,Medicina general,75,1.6,8,1,1,0
+C46500077,5,2026-12-02,Centro,Odontologia,42,10.1,15,0,1,1
+C46500078,5,2026-12-02,Norte,Medicina general,41,11.2,18,0,1,1
+C46500079,5,2026-12-02,Centro,Medicina general,25,1.9,12,0,2,1
+C46500080,5,2026-12-02,Centro,Cardiologia,18,7.7,39,1,1,1
+C46500081,5,2026-12-02,Centro,Medicina general,19,6.6,15,1,0,0
+C46500082,5,2026-12-02,Centro,Medicina general,20,3.9,22,0,2,0
+C46500083,5,2026-12-02,Sur,Medicina general,35,2.0,14,1,0,1
+C46500084,5,2026-12-02,Sur,Cardiologia,18,7.6,26,1,2,1
+C46500085,5,2026-12-03,Norte,Cardiologia,26,18.6,14,1,0,0
+C46500086,5,2026-12-03,Norte,Medicina general,45,4.5,13,1,0,0
+C46500087,5,2026-12-03,Centro,Medicina general,78,14.1,25,0,0,0
+C46500088,5,2026-12-03,Norte,Medicina general,74,7.3,2,1,0,0
+C46500089,5,2026-12-03,Norte,Odontologia,66,1.6,25,1,3,0
+C46500090,5,2026-12-03,Centro,Medicina general,63,4.5,15,0,0,0
+C46500091,5,2026-12-03,Centro,Dermatologia,23,8.2,33,0,1,1
+C46500092,5,2026-12-03,Sur,Odontologia,35,2.4,35,1,1,0
+C46500093,5,2026-12-03,Centro,Cardiologia,64,2.8,28,1,0,1
+C46500094,5,2026-12-03,Sur,Medicina general,22,5.4,36,0,1,0
+C46500095,5,2026-12-03,Norte,Dermatologia,40,9.3,31,0,0,0
+C46500096,5,2026-12-03,Sur,Odontologia,37,2.4,37,1,0,1
+C46500097,5,2026-12-03,Norte,Odontologia,39,4.6,38,1,0,1
+C46500098,5,2026-12-03,Norte,Odontologia,29,10.8,2,1,0,1
+C46500099,5,2026-12-03,Centro,Odontologia,62,5.9,38,1,0,0
+C46500100,5,2026-12-03,Sur,Medicina general,68,5.2,9,1,0,0
+C46500101,5,2026-12-03,Sur,Medicina general,71,5.2,8,1,0,0
+C46500102,5,2026-12-03,Centro,Medicina general,63,1.4,1,1,0,0
+C46500103,5,2026-12-03,Sur,Odontologia,35,4.2,19,0,1,1
+C46500104,5,2026-12-03,Centro,Odontologia,73,3.9,16,0,1,1
+C46500105,5,2026-12-03,Sur,Medicina general,22,3.4,32,0,2,1
+C46500106,5,2026-12-03,Sur,Dermatologia,46,8.7,26,1,0,1
+C46500107,5,2026-12-03,Centro,Dermatologia,63,8.5,22,0,0,0
+C46500108,5,2026-12-03,Centro,Dermatologia,57,12.1,23,1,0,0
+C46500109,5,2026-12-03,Sur,Medicina general,73,5.8,15,1,0,0
+C46500110,5,2026-12-04,Norte,Odontologia,39,2.7,29,0,1,1
+C46500111,5,2026-12-04,Sur,Medicina general,36,13.2,11,0,4,0
+C46500112,5,2026-12-04,Centro,Medicina general,42,10.9,10,1,1,0
+C46500113,5,2026-12-04,Sur,Odontologia,67,4.0,31,1,0,0
+C46500114,5,2026-12-04,Norte,Odontologia,79,2.8,6,0,2,1
+C46500115,5,2026-12-04,Norte,Medicina general,69,7.0,17,1,1,0
+C46500116,5,2026-12-04,Norte,Dermatologia,27,6.1,36,1,2,1
+C46500117,5,2026-12-04,Centro,Odontologia,75,2.2,39,0,1,0
+C46500118,5,2026-12-04,Sur,Dermatologia,79,1.2,39,1,0,0
+C46500119,5,2026-12-04,Sur,Odontologia,80,7.2,18,1,0,0
+C46500120,5,2026-12-04,Sur,Cardiologia,39,15.1,18,0,1,1
+C46500121,5,2026-12-04,Sur,Dermatologia,77,12.9,3,0,1,0
+C46500122,5,2026-12-04,Norte,Medicina general,37,1.7,20,0,0,0
+C46500123,5,2026-12-04,Sur,Odontologia,46,1.6,9,1,0,0
+C46500124,5,2026-12-04,Centro,Cardiologia,59,4.4,2,0,0,1
+C46500125,5,2026-12-04,Sur,Odontologia,52,5.1,1,1,0,0
+C46500126,5,2026-12-04,Sur,Medicina general,39,12.2,4,0,2,0
+C46500127,5,2026-12-04,Centro,Odontologia,63,10.0,36,1,0,0
+C46500128,5,2026-12-04,Norte,Medicina general,39,5.9,30,0,0,0
+C46500129,5,2026-12-05,Sur,Odontologia,28,4.5,37,1,0,0
+C46500130,5,2026-12-05,Centro,Medicina general,70,6.3,5,0,0,0
+C46500131,5,2026-12-05,Centro,Dermatologia,37,1.2,25,1,0,1
+C46500132,5,2026-12-05,Centro,Medicina general,58,6.3,11,0,0,1
+C46500133,5,2026-12-05,Norte,Odontologia,80,1.6,3,1,0,0
+C46500134,5,2026-12-05,Sur,Medicina general,66,2.8,23,0,0,0
+C46500135,5,2026-12-05,Norte,Medicina general,65,17.8,20,0,0,0
+C46500136,5,2026-12-05,Sur,Odontologia,37,1.5,34,1,0,0
+C46500137,5,2026-12-05,Sur,Medicina general,77,2.4,28,0,1,0
+C46500138,5,2026-12-05,Centro,Odontologia,64,9.7,23,0,1,1
+C46500139,5,2026-12-05,Sur,Odontologia,56,2.4,21,0,0,1
+C46500140,5,2026-12-05,Centro,Medicina general,47,7.2,34,0,1,1
+C46500141,5,2026-12-05,Centro,Odontologia,35,3.6,36,1,1,1
+C46500142,5,2026-12-05,Centro,Dermatologia,26,21.6,16,0,0,1
+C46500143,5,2026-12-05,Norte,Odontologia,75,5.6,3,1,0,0
+C46500144,5,2026-12-05,Norte,Dermatologia,31,10.7,24,0,1,0
+C46500145,5,2026-12-05,Sur,Dermatologia,60,6.6,5,1,0,0
+C46500146,5,2026-12-05,Centro,Cardiologia,56,6.4,28,1,0,1
+C46500147,5,2026-12-05,Centro,Dermatologia,65,2.9,9,0,0,0
+C46500148,5,2026-12-05,Sur,Odontologia,21,8.5,18,0,0,1
+C46500149,5,2026-12-05,Norte,Medicina general,37,6.1,5,0,0,0
+C46600000,6,2026-12-07,Centro,Cardiologia,34,3.9,14,1,2,1
+C46600001,6,2026-12-07,Norte,Medicina general,73,9.7,20,1,0,0
+C46600002,6,2026-12-07,Centro,Dermatologia,64,1.2,21,0,1,1
+C46600003,6,2026-12-07,Norte,Cardiologia,32,7.7,25,0,2,1
+C46600004,6,2026-12-07,Norte,Odontologia,80,3.1,33,0,0,0
+C46600005,6,2026-12-07,Sur,Medicina general,36,8.5,20,1,0,0
+C46600006,6,2026-12-07,Norte,Dermatologia,32,8.3,10,1,2,0
+C46600007,6,2026-12-07,Centro,Medicina general,46,1.5,15,1,0,0
+C46600008,6,2026-12-07,Centro,Odontologia,60,6.9,17,1,0,1
+C46600009,6,2026-12-07,Centro,Odontologia,75,6.9,0,1,0,0
+C46600010,6,2026-12-07,Centro,Odontologia,36,1.9,25,1,1,0
+C46600011,6,2026-12-07,Norte,Medicina general,62,7.8,39,1,1,0
+C46600012,6,2026-12-07,Centro,Medicina general,26,0.9,6,1,2,0
+C46600013,6,2026-12-07,Centro,Medicina general,32,6.3,9,0,0,0
+C46600014,6,2026-12-07,Centro,Cardiologia,76,1.9,33,1,0,0
+C46600015,6,2026-12-07,Centro,Odontologia,37,11.3,16,0,0,1
+C46600016,6,2026-12-07,Norte,Cardiologia,60,9.0,23,1,3,1
+C46600017,6,2026-12-07,Centro,Medicina general,40,1.0,0,0,0,0
+C46600018,6,2026-12-07,Centro,Cardiologia,32,4.6,13,1,0,0
+C46600019,6,2026-12-07,Centro,Medicina general,43,9.8,33,1,0,0
+C46600020,6,2026-12-08,Norte,Dermatologia,68,3.6,3,0,0,1
+C46600021,6,2026-12-08,Centro,Cardiologia,71,4.0,24,0,0,0
+C46600022,6,2026-12-08,Centro,Odontologia,29,3.3,45,1,0,0
+C46600023,6,2026-12-08,Centro,Odontologia,25,10.7,6,0,1,1
+C46600024,6,2026-12-08,Sur,Medicina general,22,7.9,44,0,1,1
+C46600025,6,2026-12-08,Centro,Dermatologia,20,2.3,33,1,1,0
+C46600026,6,2026-12-08,Sur,Cardiologia,79,5.3,20,0,1,1
+C46600027,6,2026-12-08,Centro,Odontologia,67,4.7,18,1,0,0
+C46600028,6,2026-12-08,Norte,Medicina general,26,12.8,2,1,3,0
+C46600029,6,2026-12-08,Sur,Medicina general,64,3.1,20,0,0,1
+C46600030,6,2026-12-08,Norte,Medicina general,43,2.4,6,1,0,0
+C46600031,6,2026-12-08,Centro,Odontologia,41,3.1,39,1,0,0
+C46600032,6,2026-12-08,Norte,Cardiologia,18,2.5,29,0,1,1
+C46600033,6,2026-12-08,Norte,Odontologia,22,7.8,34,0,1,1
+C46600034,6,2026-12-08,Centro,Medicina general,60,3.8,36,0,0,1
+C46600035,6,2026-12-08,Norte,Medicina general,76,5.7,13,1,0,0
+C46600036,6,2026-12-08,Centro,Medicina general,61,1.4,35,0,1,0
+C46600037,6,2026-12-08,Norte,Medicina general,37,3.6,44,0,0,1
+C46600038,6,2026-12-08,Sur,Medicina general,20,2.1,2,1,3,0
+C46600039,6,2026-12-08,Sur,Medicina general,68,2.1,38,1,0,1
+C46600040,6,2026-12-08,Norte,Dermatologia,32,5.0,27,1,0,0
+C46600041,6,2026-12-08,Norte,Medicina general,28,7.4,22,1,0,1
+C46600042,6,2026-12-08,Centro,Medicina general,27,17.5,44,0,0,1
+C46600043,6,2026-12-08,Norte,Medicina general,28,9.5,29,0,1,1
+C46600044,6,2026-12-09,Norte,Medicina general,35,5.3,21,0,1,1
+C46600045,6,2026-12-09,Sur,Odontologia,37,7.5,0,0,1,0
+C46600046,6,2026-12-09,Centro,Medicina general,32,7.8,13,0,1,0
+C46600047,6,2026-12-09,Norte,Odontologia,47,0.9,1,0,0,0
+C46600048,6,2026-12-09,Centro,Medicina general,20,8.2,17,1,0,0
+C46600049,6,2026-12-09,Centro,Dermatologia,72,3.1,16,1,0,0
+C46600050,6,2026-12-09,Norte,Dermatologia,44,5.2,1,1,1,0
+C46600051,6,2026-12-09,Centro,Medicina general,22,12.5,4,1,0,0
+C46600052,6,2026-12-09,Sur,Dermatologia,68,3.5,44,1,0,0
+C46600053,6,2026-12-09,Centro,Odontologia,18,12.5,21,1,0,1
+C46600054,6,2026-12-09,Sur,Medicina general,35,9.1,7,1,1,0
+C46600055,6,2026-12-09,Norte,Odontologia,49,8.2,20,0,0,0
+C46600056,6,2026-12-09,Norte,Medicina general,37,9.8,40,0,0,0
+C46600057,6,2026-12-09,Norte,Cardiologia,42,3.9,21,1,1,0
+C46600058,6,2026-12-09,Centro,Odontologia,59,2.3,4,1,0,0
+C46600059,6,2026-12-09,Centro,Medicina general,51,6.6,12,1,0,0
+C46600060,6,2026-12-09,Norte,Medicina general,61,6.7,16,0,0,0
+C46600061,6,2026-12-09,Norte,Medicina general,40,6.0,32,1,0,0
+C46600062,6,2026-12-09,Centro,Medicina general,64,10.6,23,1,0,0
+C46600063,6,2026-12-09,Centro,Medicina general,79,5.7,2,1,0,0
+C46600064,6,2026-12-09,Centro,Dermatologia,76,2.9,29,1,1,0
+C46600065,6,2026-12-09,Centro,Medicina general,52,7.9,32,1,0,0
+C46600066,6,2026-12-09,Norte,Odontologia,64,13.3,22,1,0,0
+C46600067,6,2026-12-09,Norte,Medicina general,58,10.0,42,1,0,0
+C46600068,6,2026-12-10,Centro,Dermatologia,29,9.5,43,0,0,1
+C46600069,6,2026-12-10,Centro,Medicina general,52,11.9,32,0,1,1
+C46600070,6,2026-12-10,Centro,Dermatologia,29,5.9,45,0,0,1
+C46600071,6,2026-12-10,Sur,Odontologia,18,7.0,23,1,1,0
+C46600072,6,2026-12-10,Centro,Medicina general,23,2.6,25,1,1,0
+C46600073,6,2026-12-10,Norte,Medicina general,66,3.3,24,0,3,1
+C46600074,6,2026-12-10,Norte,Odontologia,18,0.9,10,0,0,0
+C46600075,6,2026-12-10,Centro,Dermatologia,23,1.1,14,0,1,1
+C46600076,6,2026-12-10,Centro,Cardiologia,28,12.6,13,1,0,0
+C46600077,6,2026-12-10,Norte,Odontologia,65,4.4,41,0,3,1
+C46600078,6,2026-12-10,Centro,Medicina general,45,14.3,30,1,0,1
+C46600079,6,2026-12-10,Sur,Medicina general,42,9.0,8,1,1,0
+C46600080,6,2026-12-10,Sur,Dermatologia,39,2.5,8,0,1,0
+C46600081,6,2026-12-10,Centro,Cardiologia,68,6.4,30,1,1,0
+C46600082,6,2026-12-10,Norte,Medicina general,37,6.6,44,1,0,0
+C46600083,6,2026-12-10,Centro,Medicina general,50,6.1,6,1,2,1
+C46600084,6,2026-12-10,Sur,Dermatologia,65,2.7,34,0,0,0
+C46600085,6,2026-12-10,Centro,Medicina general,64,8.8,36,0,1,1
+C46600086,6,2026-12-10,Centro,Medicina general,58,8.0,28,0,1,0
+C46600087,6,2026-12-10,Centro,Cardiologia,76,1.0,41,1,1,0
+C46600088,6,2026-12-10,Centro,Cardiologia,48,2.7,35,0,0,0
+C46600089,6,2026-12-10,Norte,Cardiologia,76,7.4,11,1,1,0
+C46600090,6,2026-12-10,Centro,Odontologia,29,8.4,44,0,0,0
+C46600091,6,2026-12-10,Norte,Odontologia,28,6.6,40,1,0,1
+C46600092,6,2026-12-10,Sur,Odontologia,20,10.1,21,1,0,0
+C46600093,6,2026-12-10,Norte,Medicina general,25,1.2,33,0,1,1
+C46600094,6,2026-12-10,Sur,Medicina general,28,5.3,25,1,1,0
+C46600095,6,2026-12-10,Centro,Odontologia,67,6.6,10,0,1,0
+C46600096,6,2026-12-10,Norte,Medicina general,60,7.5,4,1,2,1
+C46600097,6,2026-12-11,Centro,Medicina general,44,9.4,20,1,1,0
+C46600098,6,2026-12-11,Norte,Dermatologia,45,14.2,12,1,0,0
+C46600099,6,2026-12-11,Centro,Medicina general,65,9.1,24,1,0,1
+C46600100,6,2026-12-11,Norte,Dermatologia,57,3.8,18,0,0,1
+C46600101,6,2026-12-11,Norte,Medicina general,31,7.2,1,1,0,0
+C46600102,6,2026-12-11,Centro,Odontologia,75,3.1,28,1,0,0
+C46600103,6,2026-12-11,Centro,Cardiologia,31,3.8,11,1,0,0
+C46600104,6,2026-12-11,Norte,Medicina general,56,7.6,10,0,0,0
+C46600105,6,2026-12-11,Norte,Medicina general,70,6.0,1,1,0,0
+C46600106,6,2026-12-11,Sur,Odontologia,66,3.4,33,1,0,0
+C46600107,6,2026-12-11,Centro,Cardiologia,55,3.3,19,0,0,1
+C46600108,6,2026-12-11,Norte,Cardiologia,80,3.9,39,0,1,0
+C46600109,6,2026-12-11,Norte,Medicina general,41,7.5,24,0,1,1
+C46600110,6,2026-12-11,Norte,Medicina general,48,1.4,6,1,0,0
+C46600111,6,2026-12-11,Norte,Medicina general,80,1.7,0,0,1,0
+C46600112,6,2026-12-11,Sur,Medicina general,43,2.5,8,0,0,0
+C46600113,6,2026-12-11,Norte,Cardiologia,57,9.0,6,1,1,0
+C46600114,6,2026-12-11,Norte,Dermatologia,62,4.5,41,1,0,0
+C46600115,6,2026-12-11,Sur,Cardiologia,73,9.7,1,0,0,0
+C46600116,6,2026-12-11,Norte,Dermatologia,29,4.1,13,1,0,0
+C46600117,6,2026-12-11,Sur,Dermatologia,35,5.9,42,0,1,1
+C46600118,6,2026-12-11,Norte,Dermatologia,72,2.9,40,1,0,0
+C46600119,6,2026-12-11,Centro,Medicina general,70,13.1,13,1,2,1
+C46600120,6,2026-12-11,Norte,Medicina general,62,1.2,35,0,0,0
+C46600121,6,2026-12-11,Norte,Medicina general,27,3.0,3,1,2,0
+C46600122,6,2026-12-11,Centro,Medicina general,18,10.1,18,0,1,0
+C46600123,6,2026-12-11,Norte,Dermatologia,57,3.1,44,1,1,1
+C46600124,6,2026-12-11,Norte,Odontologia,25,11.6,16,0,0,0
+C46600125,6,2026-12-12,Centro,Medicina general,35,15.1,42,1,1,1
+C46600126,6,2026-12-12,Centro,Medicina general,59,4.8,16,0,0,0
+C46600127,6,2026-12-12,Sur,Odontologia,75,3.2,29,1,1,0
+C46600128,6,2026-12-12,Centro,Cardiologia,53,3.9,0,1,0,0
+C46600129,6,2026-12-12,Centro,Odontologia,26,10.0,43,1,1,0
+C46600130,6,2026-12-12,Centro,Dermatologia,52,5.6,2,0,0,0
+C46600131,6,2026-12-12,Norte,Odontologia,37,2.4,1,0,1,0
+C46600132,6,2026-12-12,Centro,Dermatologia,44,13.8,44,0,1,1
+C46600133,6,2026-12-12,Centro,Cardiologia,27,3.2,4,0,1,0
+C46600134,6,2026-12-12,Centro,Medicina general,34,6.3,8,1,0,1
+C46600135,6,2026-12-12,Sur,Cardiologia,21,9.3,17,1,0,1
+C46600136,6,2026-12-12,Norte,Medicina general,21,8.5,43,1,1,0
+C46600137,6,2026-12-12,Norte,Medicina general,48,2.8,5,1,0,0
+C46600138,6,2026-12-12,Norte,Medicina general,40,14.8,26,1,0,1
+C46600139,6,2026-12-12,Centro,Odontologia,54,5.3,0,1,3,0
+C46600140,6,2026-12-12,Centro,Dermatologia,37,5.7,14,0,0,0
+C46600141,6,2026-12-12,Centro,Odontologia,35,0.5,31,0,1,0
+C46600142,6,2026-12-12,Norte,Medicina general,20,7.9,33,1,0,1
+C46600143,6,2026-12-12,Norte,Odontologia,68,3.1,37,0,0,0
+C46600144,6,2026-12-12,Norte,Dermatologia,41,3.4,6,1,4,0
+C46600145,6,2026-12-12,Centro,Odontologia,48,8.0,44,0,2,1
+C46600146,6,2026-12-12,Centro,Medicina general,33,5.7,0,1,1,0
+C46600147,6,2026-12-12,Sur,Cardiologia,61,4.5,40,0,0,1
+C46600148,6,2026-12-12,Sur,Medicina general,42,2.5,14,0,0,0
+C46600149,6,2026-12-12,Norte,Dermatologia,51,5.4,27,0,0,0
+C46700000,7,2026-12-14,Sur,Medicina general,25,8.2,21,1,0,0
+C46700001,7,2026-12-14,Norte,Dermatologia,56,6.8,11,0,0,0
+C46700002,7,2026-12-14,Centro,Medicina general,36,6.7,17,1,0,0
+C46700003,7,2026-12-14,Norte,Dermatologia,61,2.3,31,0,1,1
+C46700004,7,2026-12-14,Norte,Odontologia,75,7.0,8,0,1,1
+C46700005,7,2026-12-14,Sur,Medicina general,55,14.8,32,1,1,0
+C46700006,7,2026-12-14,Centro,Medicina general,53,3.1,26,1,1,1
+C46700007,7,2026-12-14,Norte,Odontologia,64,14.5,34,1,3,1
+C46700008,7,2026-12-14,Centro,Cardiologia,64,34.8,37,1,0,1
+C46700009,7,2026-12-14,Norte,Odontologia,54,1.2,8,0,0,0
+C46700010,7,2026-12-14,Centro,Medicina general,19,10.7,13,1,0,0
+C46700011,7,2026-12-14,Centro,Dermatologia,70,7.5,11,1,0,0
+C46700012,7,2026-12-14,Norte,Cardiologia,48,8.3,21,0,1,1
+C46700013,7,2026-12-14,Norte,Cardiologia,24,5.8,43,1,0,1
+C46700014,7,2026-12-14,Norte,Medicina general,59,2.0,30,0,2,0
+C46700015,7,2026-12-14,Centro,Medicina general,45,5.3,23,1,0,0
+C46700016,7,2026-12-14,Norte,Odontologia,48,3.7,8,0,0,0
+C46700017,7,2026-12-14,Norte,Odontologia,35,3.8,8,0,0,1
+C46700018,7,2026-12-14,Centro,Odontologia,41,6.7,35,1,0,0
+C46700019,7,2026-12-14,Centro,Dermatologia,28,3.2,21,0,0,0
+C46700020,7,2026-12-14,Centro,Odontologia,36,5.0,21,1,0,0
+C46700021,7,2026-12-14,Centro,Odontologia,70,7.9,25,0,1,0
+C46700022,7,2026-12-14,Norte,Medicina general,57,4.3,42,0,0,0
+C46700023,7,2026-12-14,Centro,Odontologia,67,11.7,42,0,1,1
+C46700024,7,2026-12-14,Norte,Medicina general,47,13.1,37,0,0,0
+C46700025,7,2026-12-14,Centro,Odontologia,78,7.1,34,1,2,1
+C46700026,7,2026-12-14,Sur,Odontologia,19,1.8,23,1,1,0
+C46700027,7,2026-12-14,Centro,Medicina general,27,1.9,32,1,2,0
+C46700028,7,2026-12-14,Norte,Odontologia,47,3.9,15,1,0,0
+C46700029,7,2026-12-15,Sur,Cardiologia,44,8.2,14,1,0,0
+C46700030,7,2026-12-15,Sur,Medicina general,42,6.5,31,1,0,0
+C46700031,7,2026-12-15,Centro,Medicina general,40,2.0,36,0,0,0
+C46700032,7,2026-12-15,Sur,Odontologia,61,15.6,24,0,0,0
+C46700033,7,2026-12-15,Norte,Dermatologia,46,3.0,17,1,2,0
+C46700034,7,2026-12-15,Centro,Medicina general,73,4.7,1,1,1,0
+C46700035,7,2026-12-15,Norte,Odontologia,79,0.4,25,0,0,0
+C46700036,7,2026-12-15,Centro,Dermatologia,31,5.4,27,0,0,0
+C46700037,7,2026-12-15,Centro,Medicina general,67,4.0,3,1,1,0
+C46700038,7,2026-12-15,Norte,Medicina general,33,6.1,19,0,0,0
+C46700039,7,2026-12-15,Centro,Medicina general,66,3.8,8,0,1,0
+C46700040,7,2026-12-15,Norte,Dermatologia,58,9.4,37,1,1,0
+C46700041,7,2026-12-15,Norte,Medicina general,60,5.1,44,0,2,1
+C46700042,7,2026-12-15,Sur,Medicina general,56,9.0,28,0,3,0
+C46700043,7,2026-12-15,Sur,Cardiologia,68,2.2,12,1,1,0
+C46700044,7,2026-12-15,Norte,Medicina general,56,3.1,24,0,0,0
+C46700045,7,2026-12-15,Norte,Medicina general,57,2.4,28,1,1,0
+C46700046,7,2026-12-15,Centro,Medicina general,33,5.6,11,1,0,0
+C46700047,7,2026-12-15,Norte,Odontologia,26,4.9,25,1,0,0
+C46700048,7,2026-12-15,Sur,Cardiologia,28,2.3,11,1,1,0
+C46700049,7,2026-12-15,Sur,Odontologia,66,7.0,9,0,1,0
+C46700050,7,2026-12-15,Norte,Medicina general,55,2.7,12,1,0,0
+C46700051,7,2026-12-16,Norte,Medicina general,56,7.0,25,1,0,0
+C46700052,7,2026-12-16,Norte,Medicina general,76,4.9,7,1,0,0
+C46700053,7,2026-12-16,Norte,Medicina general,52,2.1,27,1,0,0
+C46700054,7,2026-12-16,Sur,Odontologia,66,4.1,43,1,0,0
+C46700055,7,2026-12-16,Sur,Medicina general,58,3.1,38,0,1,1
+C46700056,7,2026-12-16,Centro,Medicina general,24,2.9,25,1,0,0
+C46700057,7,2026-12-16,Centro,Medicina general,50,10.2,24,1,0,1
+C46700058,7,2026-12-16,Centro,Medicina general,34,2.0,40,0,1,1
+C46700059,7,2026-12-16,Norte,Odontologia,44,0.9,28,0,1,0
+C46700060,7,2026-12-16,Norte,Cardiologia,62,10.9,4,1,0,0
+C46700061,7,2026-12-16,Norte,Medicina general,59,5.1,32,0,0,0
+C46700062,7,2026-12-16,Norte,Cardiologia,31,8.8,12,0,0,1
+C46700063,7,2026-12-16,Norte,Odontologia,21,5.0,15,0,0,1
+C46700064,7,2026-12-16,Norte,Cardiologia,23,3.7,14,0,1,0
+C46700065,7,2026-12-16,Norte,Odontologia,31,5.0,5,1,2,1
+C46700066,7,2026-12-16,Sur,Odontologia,41,3.6,36,0,0,0
+C46700067,7,2026-12-16,Norte,Cardiologia,60,18.2,25,1,1,0
+C46700068,7,2026-12-16,Centro,Odontologia,55,6.9,29,0,0,0
+C46700069,7,2026-12-16,Norte,Medicina general,29,2.0,2,1,1,1
+C46700070,7,2026-12-16,Norte,Medicina general,23,11.5,10,1,0,1
+C46700071,7,2026-12-16,Centro,Medicina general,47,13.9,44,0,0,0
+C46700072,7,2026-12-16,Centro,Medicina general,64,0.5,4,1,1,0
+C46700073,7,2026-12-16,Sur,Cardiologia,45,5.5,40,0,1,1
+C46700074,7,2026-12-16,Norte,Medicina general,54,6.4,43,0,1,1
+C46700075,7,2026-12-16,Sur,Odontologia,56,6.0,16,1,1,1
+C46700076,7,2026-12-16,Norte,Cardiologia,50,2.6,4,1,0,0
+C46700077,7,2026-12-16,Norte,Odontologia,35,6.0,28,1,3,0
+C46700078,7,2026-12-16,Norte,Medicina general,55,10.1,23,1,1,1
+C46700079,7,2026-12-16,Norte,Dermatologia,72,5.1,39,1,0,0
+C46700080,7,2026-12-16,Centro,Odontologia,70,6.9,16,0,0,1
+C46700081,7,2026-12-17,Norte,Medicina general,26,7.2,39,1,1,1
+C46700082,7,2026-12-17,Sur,Dermatologia,52,2.2,23,1,0,0
+C46700083,7,2026-12-17,Centro,Dermatologia,22,5.2,24,1,1,1
+C46700084,7,2026-12-17,Centro,Cardiologia,31,6.2,27,1,0,0
+C46700085,7,2026-12-17,Sur,Medicina general,63,8.3,6,1,0,0
+C46700086,7,2026-12-17,Sur,Odontologia,46,12.9,31,0,0,1
+C46700087,7,2026-12-17,Centro,Medicina general,24,2.9,2,1,0,0
+C46700088,7,2026-12-17,Norte,Odontologia,54,4.2,38,0,0,0
+C46700089,7,2026-12-17,Centro,Medicina general,55,2.0,25,0,0,0
+C46700090,7,2026-12-17,Centro,Odontologia,77,9.7,2,1,1,0
+C46700091,7,2026-12-17,Norte,Odontologia,62,10.9,23,1,0,0
+C46700092,7,2026-12-17,Centro,Odontologia,51,3.6,4,1,0,0
+C46700093,7,2026-12-17,Norte,Medicina general,24,7.9,41,1,0,1
+C46700094,7,2026-12-17,Centro,Medicina general,26,7.1,9,1,0,0
+C46700095,7,2026-12-17,Centro,Odontologia,25,5.1,22,1,0,0
+C46700096,7,2026-12-17,Norte,Cardiologia,60,4.8,39,0,0,0
+C46700097,7,2026-12-17,Norte,Odontologia,67,7.8,29,0,0,1
+C46700098,7,2026-12-17,Sur,Medicina general,71,6.5,16,0,0,1
+C46700099,7,2026-12-17,Centro,Odontologia,21,17.0,40,0,1,1
+C46700100,7,2026-12-17,Centro,Medicina general,37,7.9,44,0,1,1
+C46700101,7,2026-12-17,Norte,Medicina general,37,3.6,19,0,0,0
+C46700102,7,2026-12-17,Centro,Cardiologia,51,6.1,18,0,2,1
+C46700103,7,2026-12-17,Sur,Medicina general,65,8.7,36,0,0,0
+C46700104,7,2026-12-18,Centro,Cardiologia,45,4.6,22,1,1,1
+C46700105,7,2026-12-18,Centro,Dermatologia,26,3.3,3,1,3,0
+C46700106,7,2026-12-18,Centro,Odontologia,24,5.4,10,1,2,0
+C46700107,7,2026-12-18,Norte,Cardiologia,25,14.8,38,0,1,1
+C46700108,7,2026-12-18,Sur,Odontologia,32,2.3,38,1,0,0
+C46700109,7,2026-12-18,Centro,Medicina general,76,0.8,3,1,2,0
+C46700110,7,2026-12-18,Centro,Medicina general,20,1.9,5,1,0,0
+C46700111,7,2026-12-18,Sur,Medicina general,60,17.7,9,1,0,0
+C46700112,7,2026-12-18,Centro,Medicina general,50,11.3,17,0,0,0
+C46700113,7,2026-12-18,Centro,Medicina general,32,2.5,25,0,1,1
+C46700114,7,2026-12-18,Centro,Medicina general,34,24.0,15,1,0,1
+C46700115,7,2026-12-18,Sur,Dermatologia,73,7.8,22,0,0,0
+C46700116,7,2026-12-18,Centro,Odontologia,31,4.2,25,1,1,1
+C46700117,7,2026-12-18,Norte,Medicina general,39,2.7,19,1,0,0
+C46700118,7,2026-12-18,Sur,Medicina general,32,5.9,5,0,1,0
+C46700119,7,2026-12-18,Norte,Medicina general,71,5.6,10,1,1,0
+C46700120,7,2026-12-18,Norte,Medicina general,58,4.0,3,1,1,0
+C46700121,7,2026-12-18,Norte,Medicina general,66,12.9,19,1,0,0
+C46700122,7,2026-12-18,Sur,Medicina general,52,3.6,41,1,1,0
+C46700123,7,2026-12-18,Sur,Cardiologia,30,2.2,24,0,0,0
+C46700124,7,2026-12-18,Centro,Medicina general,70,1.1,10,1,2,1
+C46700125,7,2026-12-18,Sur,Medicina general,41,4.1,26,0,0,1
+C46700126,7,2026-12-18,Norte,Medicina general,65,12.2,34,0,1,0
+C46700127,7,2026-12-19,Sur,Dermatologia,80,3.4,3,0,1,0
+C46700128,7,2026-12-19,Sur,Medicina general,41,1.2,10,1,0,0
+C46700129,7,2026-12-19,Norte,Odontologia,61,3.9,21,1,0,0
+C46700130,7,2026-12-19,Norte,Cardiologia,35,7.8,6,0,4,1
+C46700131,7,2026-12-19,Norte,Medicina general,59,2.4,40,1,1,1
+C46700132,7,2026-12-19,Centro,Dermatologia,56,5.0,14,1,0,0
+C46700133,7,2026-12-19,Sur,Medicina general,27,11.1,27,1,1,1
+C46700134,7,2026-12-19,Sur,Odontologia,51,3.5,29,1,1,0
+C46700135,7,2026-12-19,Sur,Odontologia,41,0.7,9,1,0,0
+C46700136,7,2026-12-19,Norte,Odontologia,32,6.8,3,1,0,0
+C46700137,7,2026-12-19,Centro,Medicina general,75,12.5,15,0,1,0
+C46700138,7,2026-12-19,Sur,Dermatologia,60,3.3,11,1,1,0
+C46700139,7,2026-12-19,Sur,Cardiologia,48,4.1,45,0,0,1
+C46700140,7,2026-12-19,Centro,Odontologia,29,4.6,28,1,1,1
+C46700141,7,2026-12-19,Centro,Odontologia,55,6.7,12,1,0,0
+C46700142,7,2026-12-19,Centro,Medicina general,43,9.3,44,1,3,1
+C46700143,7,2026-12-19,Centro,Odontologia,21,13.4,2,0,1,0
+C46700144,7,2026-12-19,Centro,Medicina general,43,2.8,38,0,1,0
+C46700145,7,2026-12-19,Sur,Medicina general,44,4.1,4,1,0,1
+C46700146,7,2026-12-19,Norte,Medicina general,62,4.8,6,1,0,0
+C46700147,7,2026-12-19,Norte,Cardiologia,33,13.3,19,0,1,0
+C46700148,7,2026-12-19,Norte,Cardiologia,76,22.1,35,0,0,1
+C46700149,7,2026-12-19,Centro,Medicina general,38,3.8,39,0,2,1
+C46800000,8,2026-12-21,Norte,Medicina general,66,6.7,8,0,0,0
+C46800001,8,2026-12-21,Norte,Medicina general,78,5.6,37,0,1,0
+C46800002,8,2026-12-21,Sur,Odontologia,52,9.2,21,0,0,0
+C46800003,8,2026-12-21,Sur,Odontologia,69,9.9,58,0,0,1
+C46800004,8,2026-12-21,Centro,Medicina general,75,7.7,47,0,1,1
+C46800005,8,2026-12-21,Centro,Medicina general,19,16.4,28,0,0,1
+C46800006,8,2026-12-21,Norte,Dermatologia,38,11.2,41,0,1,1
+C46800007,8,2026-12-21,Norte,Cardiologia,25,9.6,71,1,0,1
+C46800008,8,2026-12-21,Centro,Cardiologia,69,12.6,62,0,0,1
+C46800009,8,2026-12-21,Sur,Dermatologia,40,7.4,44,0,1,1
+C46800010,8,2026-12-21,Sur,Medicina general,31,11.8,3,0,1,0
+C46800011,8,2026-12-21,Sur,Medicina general,54,12.1,40,0,0,0
+C46800012,8,2026-12-21,Sur,Medicina general,21,4.5,33,0,1,0
+C46800013,8,2026-12-21,Centro,Medicina general,29,5.6,0,0,0,0
+C46800014,8,2026-12-21,Norte,Dermatologia,46,7.1,17,1,0,0
+C46800015,8,2026-12-21,Centro,Cardiologia,20,6.2,15,0,1,0
+C46800016,8,2026-12-21,Norte,Dermatologia,59,4.4,39,0,4,1
+C46800017,8,2026-12-21,Centro,Odontologia,56,4.2,17,1,0,0
+C46800018,8,2026-12-21,Centro,Medicina general,75,5.1,24,0,0,0
+C46800019,8,2026-12-21,Norte,Dermatologia,24,3.4,67,0,1,1
+C46800020,8,2026-12-21,Centro,Medicina general,70,11.9,7,0,0,0
+C46800021,8,2026-12-21,Norte,Cardiologia,50,13.7,43,0,1,1
+C46800022,8,2026-12-21,Sur,Medicina general,19,6.8,2,1,0,0
+C46800023,8,2026-12-21,Centro,Medicina general,66,9.4,11,0,0,0
+C46800024,8,2026-12-21,Centro,Dermatologia,36,11.5,24,0,0,0
+C46800025,8,2026-12-21,Sur,Cardiologia,21,10.7,65,0,1,1
+C46800026,8,2026-12-21,Sur,Medicina general,71,15.6,1,0,0,0
+C46800027,8,2026-12-21,Sur,Dermatologia,35,6.2,62,0,1,0
+C46800028,8,2026-12-21,Norte,Medicina general,22,7.2,30,1,1,0
+C46800029,8,2026-12-21,Centro,Odontologia,41,6.1,23,0,1,1
+C46800030,8,2026-12-21,Norte,Odontologia,41,9.7,34,0,1,0
+C46800031,8,2026-12-21,Centro,Odontologia,55,10.2,19,0,1,1
+C46800032,8,2026-12-21,Norte,Odontologia,80,17.3,38,0,0,0
+C46800033,8,2026-12-21,Norte,Cardiologia,66,12.0,26,0,2,1
+C46800034,8,2026-12-22,Centro,Medicina general,47,8.8,28,1,0,0
+C46800035,8,2026-12-22,Sur,Dermatologia,47,3.8,51,0,0,1
+C46800036,8,2026-12-22,Norte,Odontologia,66,9.9,68,0,0,1
+C46800037,8,2026-12-22,Centro,Cardiologia,53,10.5,35,0,0,1
+C46800038,8,2026-12-22,Norte,Medicina general,39,14.6,71,0,1,1
+C46800039,8,2026-12-22,Norte,Dermatologia,45,8.5,58,0,0,1
+C46800040,8,2026-12-22,Sur,Medicina general,66,10.5,49,1,1,0
+C46800041,8,2026-12-22,Norte,Cardiologia,38,3.8,48,0,0,0
+C46800042,8,2026-12-22,Sur,Medicina general,27,9.9,23,1,0,0
+C46800043,8,2026-12-22,Centro,Cardiologia,55,5.3,27,1,0,0
+C46800044,8,2026-12-22,Centro,Medicina general,61,9.2,6,0,1,0
+C46800045,8,2026-12-22,Centro,Dermatologia,56,3.9,68,0,0,1
+C46800046,8,2026-12-22,Norte,Cardiologia,80,5.6,16,1,1,0
+C46800047,8,2026-12-22,Sur,Odontologia,60,13.4,8,0,1,1
+C46800048,8,2026-12-22,Centro,Dermatologia,64,6.4,28,1,1,1
+C46800049,8,2026-12-22,Norte,Dermatologia,56,6.3,28,0,0,0
+C46800050,8,2026-12-22,Centro,Odontologia,43,4.8,3,0,0,0
+C46800051,8,2026-12-22,Norte,Medicina general,35,17.4,4,0,1,0
+C46800052,8,2026-12-22,Norte,Odontologia,47,4.8,66,1,0,0
+C46800053,8,2026-12-22,Norte,Dermatologia,37,13.8,15,1,0,0
+C46800054,8,2026-12-22,Norte,Dermatologia,32,12.3,52,0,1,0
+C46800055,8,2026-12-22,Norte,Medicina general,31,8.9,11,1,1,0
+C46800056,8,2026-12-22,Centro,Odontologia,68,5.9,16,1,1,0
+C46800057,8,2026-12-22,Centro,Medicina general,18,10.7,25,0,1,1
+C46800058,8,2026-12-22,Sur,Medicina general,37,7.8,8,0,1,0
+C46800059,8,2026-12-22,Sur,Cardiologia,29,8.8,45,0,0,1
+C46800060,8,2026-12-22,Sur,Medicina general,55,18.6,27,1,0,0
+C46800061,8,2026-12-22,Norte,Medicina general,31,5.0,33,1,0,0
+C46800062,8,2026-12-22,Norte,Odontologia,41,15.8,53,0,0,1
+C46800063,8,2026-12-22,Sur,Medicina general,61,6.3,60,0,0,0
+C46800064,8,2026-12-23,Sur,Odontologia,50,6.7,25,1,1,0
+C46800065,8,2026-12-23,Sur,Odontologia,33,6.8,11,0,1,0
+C46800066,8,2026-12-23,Norte,Dermatologia,22,4.3,63,0,0,1
+C46800067,8,2026-12-23,Centro,Cardiologia,65,9.8,49,0,0,0
+C46800068,8,2026-12-23,Norte,Cardiologia,79,18.1,32,0,0,1
+C46800069,8,2026-12-23,Centro,Medicina general,79,10.3,21,0,1,0
+C46800070,8,2026-12-23,Sur,Odontologia,61,8.7,51,0,0,0
+C46800071,8,2026-12-23,Norte,Medicina general,44,6.8,31,0,0,1
+C46800072,8,2026-12-23,Centro,Medicina general,52,7.1,25,1,1,1
+C46800073,8,2026-12-23,Norte,Medicina general,76,16.0,2,1,2,0
+C46800074,8,2026-12-23,Centro,Medicina general,38,16.8,8,0,0,0
+C46800075,8,2026-12-23,Norte,Medicina general,26,15.3,26,0,1,1
+C46800076,8,2026-12-23,Centro,Dermatologia,30,7.6,47,0,0,1
+C46800077,8,2026-12-23,Norte,Medicina general,31,10.3,66,1,1,0
+C46800078,8,2026-12-23,Centro,Medicina general,28,9.5,62,0,2,1
+C46800079,8,2026-12-23,Sur,Medicina general,62,18.8,57,1,0,0
+C46800080,8,2026-12-23,Norte,Dermatologia,50,9.0,26,0,0,0
+C46800081,8,2026-12-23,Norte,Cardiologia,80,7.3,23,1,0,0
+C46800082,8,2026-12-23,Sur,Medicina general,55,17.9,14,1,0,0
+C46800083,8,2026-12-23,Centro,Medicina general,22,7.8,5,0,0,0
+C46800084,8,2026-12-23,Norte,Medicina general,59,17.1,10,1,0,0
+C46800085,8,2026-12-23,Sur,Odontologia,68,14.8,8,0,0,0
+C46800086,8,2026-12-23,Sur,Medicina general,22,6.6,56,0,2,1
+C46800087,8,2026-12-23,Norte,Medicina general,80,11.0,51,1,0,0
+C46800088,8,2026-12-23,Sur,Dermatologia,57,7.6,11,0,0,0
+C46800089,8,2026-12-23,Sur,Dermatologia,72,20.8,32,1,0,1
+C46800090,8,2026-12-23,Norte,Dermatologia,34,4.0,72,1,1,1
+C46800091,8,2026-12-23,Centro,Medicina general,79,8.6,38,0,0,1
+C46800092,8,2026-12-23,Centro,Dermatologia,79,12.2,10,1,0,0
+C46800093,8,2026-12-23,Centro,Medicina general,68,9.9,41,0,0,0
+C46800094,8,2026-12-24,Centro,Medicina general,46,14.3,1,0,4,1
+C46800095,8,2026-12-24,Norte,Odontologia,67,12.3,49,0,0,1
+C46800096,8,2026-12-24,Norte,Cardiologia,31,4.7,1,1,1,0
+C46800097,8,2026-12-24,Norte,Odontologia,54,4.9,21,0,0,0
+C46800098,8,2026-12-24,Sur,Odontologia,36,10.9,73,0,2,1
+C46800099,8,2026-12-24,Centro,Medicina general,48,15.8,72,1,0,1
+C46800100,8,2026-12-24,Norte,Medicina general,35,11.8,28,0,0,1
+C46800101,8,2026-12-24,Centro,Dermatologia,21,8.9,6,0,2,1
+C46800102,8,2026-12-24,Centro,Medicina general,21,5.6,53,1,0,1
+C46800103,8,2026-12-24,Norte,Medicina general,37,15.2,14,0,0,0
+C46800104,8,2026-12-24,Centro,Odontologia,31,6.1,45,1,0,0
+C46800105,8,2026-12-24,Sur,Dermatologia,39,6.8,70,0,0,1
+C46800106,8,2026-12-24,Sur,Odontologia,58,3.8,56,1,1,1
+C46800107,8,2026-12-24,Norte,Medicina general,79,8.8,11,0,0,0
+C46800108,8,2026-12-24,Centro,Cardiologia,24,5.8,43,1,1,1
+C46800109,8,2026-12-24,Sur,Odontologia,70,4.5,11,0,0,1
+C46800110,8,2026-12-24,Norte,Odontologia,28,8.9,39,0,0,1
+C46800111,8,2026-12-25,Sur,Dermatologia,34,8.2,71,0,1,1
+C46800112,8,2026-12-25,Sur,Medicina general,47,12.1,72,0,1,1
+C46800113,8,2026-12-25,Centro,Odontologia,18,6.6,64,0,2,1
+C46800114,8,2026-12-25,Sur,Dermatologia,36,16.6,51,0,3,1
+C46800115,8,2026-12-25,Sur,Dermatologia,73,3.2,24,0,0,0
+C46800116,8,2026-12-25,Sur,Dermatologia,55,8.4,39,0,0,1
+C46800117,8,2026-12-25,Norte,Medicina general,46,12.3,23,0,0,1
+C46800118,8,2026-12-25,Centro,Medicina general,74,6.0,33,1,0,1
+C46800119,8,2026-12-25,Centro,Dermatologia,30,9.0,29,0,0,1
+C46800120,8,2026-12-25,Centro,Medicina general,32,9.8,10,0,1,0
+C46800121,8,2026-12-25,Sur,Medicina general,24,6.1,59,0,1,1
+C46800122,8,2026-12-25,Sur,Medicina general,56,21.4,66,0,1,1
+C46800123,8,2026-12-25,Norte,Dermatologia,49,7.3,9,0,0,0
+C46800124,8,2026-12-25,Norte,Medicina general,71,5.6,17,1,1,0
+C46800125,8,2026-12-25,Centro,Odontologia,43,14.2,30,0,1,1
+C46800126,8,2026-12-25,Sur,Dermatologia,61,6.3,28,0,2,0
+C46800127,8,2026-12-25,Norte,Cardiologia,29,3.8,43,0,0,0
+C46800128,8,2026-12-26,Norte,Odontologia,40,6.8,25,0,2,1
+C46800129,8,2026-12-26,Norte,Medicina general,52,4.1,44,0,1,1
+C46800130,8,2026-12-26,Centro,Medicina general,64,18.4,47,1,1,1
+C46800131,8,2026-12-26,Norte,Dermatologia,73,8.4,13,0,0,1
+C46800132,8,2026-12-26,Centro,Cardiologia,70,22.6,22,0,1,0
+C46800133,8,2026-12-26,Centro,Cardiologia,55,7.4,25,0,0,0
+C46800134,8,2026-12-26,Sur,Medicina general,68,12.5,20,0,0,0
+C46800135,8,2026-12-26,Sur,Medicina general,79,10.3,17,1,1,0
+C46800136,8,2026-12-26,Norte,Medicina general,61,11.5,69,0,1,1
+C46800137,8,2026-12-26,Norte,Odontologia,80,10.4,58,0,0,1
+C46800138,8,2026-12-26,Sur,Odontologia,19,12.1,9,0,0,0
+C46800139,8,2026-12-26,Norte,Medicina general,19,5.5,72,1,0,0
+C46800140,8,2026-12-26,Sur,Medicina general,61,8.3,12,0,1,1
+C46800141,8,2026-12-26,Norte,Medicina general,27,4.4,27,0,1,0
+C46800142,8,2026-12-26,Norte,Medicina general,19,9.0,17,0,0,0
+C46800143,8,2026-12-26,Sur,Odontologia,70,6.9,5,0,0,0
+C46800144,8,2026-12-26,Centro,Medicina general,37,8.1,1,1,0,0
+C46800145,8,2026-12-26,Centro,Dermatologia,29,13.7,37,0,1,1
+C46800146,8,2026-12-26,Centro,Dermatologia,37,4.9,43,1,0,1
+C46800147,8,2026-12-26,Norte,Medicina general,18,6.4,19,0,0,1
+C46800148,8,2026-12-26,Sur,Medicina general,20,7.2,70,1,2,1
+C46800149,8,2026-12-26,Sur,Cardiologia,58,6.1,70,0,3,1
+C46900000,9,2026-12-28,Norte,Dermatologia,43,7.0,36,0,0,0
+C46900001,9,2026-12-28,Norte,Cardiologia,46,15.9,7,1,1,1
+C46900002,9,2026-12-28,Norte,Medicina general,30,10.0,0,0,1,0
+C46900003,9,2026-12-28,Sur,Cardiologia,33,7.1,1,1,0,0
+C46900004,9,2026-12-28,Norte,Medicina general,38,4.5,29,0,0,0
+C46900005,9,2026-12-28,Centro,Medicina general,54,9.4,16,0,0,0
+C46900006,9,2026-12-28,Centro,Medicina general,23,16.4,63,0,0,1
+C46900007,9,2026-12-28,Norte,Dermatologia,43,12.8,31,0,1,0
+C46900008,9,2026-12-28,Centro,Medicina general,80,11.4,29,0,1,0
+C46900009,9,2026-12-28,Norte,Dermatologia,70,10.8,73,0,1,1
+C46900010,9,2026-12-28,Sur,Medicina general,43,8.8,9,0,0,1
+C46900011,9,2026-12-28,Sur,Medicina general,56,8.3,7,0,0,1
+C46900012,9,2026-12-28,Norte,Cardiologia,43,9.6,19,0,0,0
+C46900013,9,2026-12-28,Centro,Medicina general,65,14.5,25,1,1,0
+C46900014,9,2026-12-28,Norte,Dermatologia,48,8.0,72,1,1,1
+C46900015,9,2026-12-28,Centro,Dermatologia,53,6.0,72,0,0,0
+C46900016,9,2026-12-28,Sur,Medicina general,32,11.4,38,1,0,0
+C46900017,9,2026-12-28,Centro,Odontologia,38,10.3,74,1,2,1
+C46900018,9,2026-12-29,Centro,Dermatologia,43,11.5,1,1,1,0
+C46900019,9,2026-12-29,Sur,Odontologia,67,8.8,69,0,0,1
+C46900020,9,2026-12-29,Centro,Odontologia,42,10.4,34,0,1,1
+C46900021,9,2026-12-29,Centro,Medicina general,59,16.0,44,1,1,1
+C46900022,9,2026-12-29,Norte,Odontologia,56,16.7,27,1,1,1
+C46900023,9,2026-12-29,Centro,Medicina general,70,8.3,19,0,0,0
+C46900024,9,2026-12-29,Sur,Dermatologia,61,7.5,48,0,5,1
+C46900025,9,2026-12-29,Centro,Odontologia,41,9.3,23,1,1,0
+C46900026,9,2026-12-29,Centro,Odontologia,22,11.1,67,0,1,1
+C46900027,9,2026-12-29,Norte,Dermatologia,69,18.8,69,0,0,1
+C46900028,9,2026-12-29,Norte,Odontologia,51,6.4,12,0,0,0
+C46900029,9,2026-12-29,Centro,Medicina general,66,5.3,54,1,0,1
+C46900030,9,2026-12-29,Sur,Medicina general,68,9.4,42,0,1,0
+C46900031,9,2026-12-29,Centro,Dermatologia,23,7.6,30,0,1,1
+C46900032,9,2026-12-29,Centro,Medicina general,60,3.6,74,0,0,1
+C46900033,9,2026-12-29,Norte,Odontologia,40,6.5,63,0,2,1
+C46900034,9,2026-12-29,Centro,Dermatologia,22,4.9,53,1,0,0
+C46900035,9,2026-12-29,Centro,Medicina general,26,6.0,64,0,0,1
+C46900036,9,2026-12-29,Sur,Cardiologia,76,13.7,5,0,2,1
+C46900037,9,2026-12-29,Centro,Odontologia,59,8.7,54,0,1,1
+C46900038,9,2026-12-29,Centro,Odontologia,75,5.7,55,0,1,0
+C46900039,9,2026-12-29,Sur,Medicina general,46,10.4,14,0,0,1
+C46900040,9,2026-12-29,Norte,Odontologia,50,11.6,58,0,0,1
+C46900041,9,2026-12-29,Norte,Medicina general,71,11.6,50,1,0,1
+C46900042,9,2026-12-29,Norte,Odontologia,52,8.8,70,0,1,1
+C46900043,9,2026-12-29,Centro,Cardiologia,79,5.6,74,0,0,1
+C46900044,9,2026-12-30,Sur,Medicina general,73,6.1,74,0,1,1
+C46900045,9,2026-12-30,Sur,Medicina general,65,10.8,14,0,0,0
+C46900046,9,2026-12-30,Norte,Odontologia,38,5.8,32,0,0,0
+C46900047,9,2026-12-30,Norte,Cardiologia,18,7.1,65,0,1,1
+C46900048,9,2026-12-30,Sur,Medicina general,23,13.4,24,0,0,1
+C46900049,9,2026-12-30,Centro,Dermatologia,57,3.8,55,1,0,1
+C46900050,9,2026-12-30,Norte,Cardiologia,72,9.0,39,0,0,0
+C46900051,9,2026-12-30,Sur,Cardiologia,31,4.0,45,0,0,1
+C46900052,9,2026-12-30,Centro,Medicina general,64,4.7,74,0,0,0
+C46900053,9,2026-12-30,Centro,Odontologia,44,10.9,33,1,0,0
+C46900054,9,2026-12-30,Norte,Medicina general,61,6.8,42,0,0,0
+C46900055,9,2026-12-30,Centro,Medicina general,32,26.8,19,0,0,1
+C46900056,9,2026-12-30,Centro,Medicina general,70,6.6,41,0,0,1
+C46900057,9,2026-12-30,Sur,Medicina general,76,6.9,27,0,0,1
+C46900058,9,2026-12-30,Norte,Medicina general,43,8.3,51,0,0,0
+C46900059,9,2026-12-30,Norte,Medicina general,66,14.0,13,1,1,0
+C46900060,9,2026-12-30,Centro,Medicina general,52,10.3,54,0,0,1
+C46900061,9,2026-12-30,Norte,Cardiologia,31,8.1,1,0,0,0
+C46900062,9,2026-12-30,Sur,Medicina general,79,6.1,32,1,0,0
+C46900063,9,2026-12-30,Centro,Odontologia,19,7.0,26,0,1,1
+C46900064,9,2026-12-30,Centro,Cardiologia,22,3.9,0,1,2,0
+C46900065,9,2026-12-30,Centro,Dermatologia,63,6.3,68,0,1,1
+C46900066,9,2026-12-30,Sur,Medicina general,19,13.8,53,1,1,1
+C46900067,9,2026-12-30,Norte,Medicina general,30,15.7,51,0,0,1
+C46900068,9,2026-12-30,Centro,Odontologia,43,12.5,17,0,1,0
+C46900069,9,2026-12-30,Sur,Cardiologia,58,8.1,48,0,0,1
+C46900070,9,2026-12-30,Centro,Medicina general,54,6.2,45,1,0,0
+C46900071,9,2026-12-30,Centro,Medicina general,50,8.7,24,1,1,1
+C46900072,9,2026-12-30,Centro,Odontologia,67,8.4,47,0,0,0
+C46900073,9,2026-12-30,Centro,Dermatologia,36,5.3,49,1,0,1
+C46900074,9,2026-12-30,Norte,Dermatologia,73,11.5,38,0,0,0
+C46900075,9,2026-12-30,Sur,Medicina general,32,3.7,26,0,1,1
+C46900076,9,2026-12-30,Centro,Dermatologia,79,11.0,44,0,1,1
+C46900077,9,2026-12-30,Centro,Odontologia,37,6.8,24,1,0,0
+C46900078,9,2026-12-31,Centro,Medicina general,63,14.1,31,0,0,1
+C46900079,9,2026-12-31,Centro,Medicina general,49,7.0,41,0,0,0
+C46900080,9,2026-12-31,Sur,Odontologia,74,4.8,70,1,0,1
+C46900081,9,2026-12-31,Sur,Medicina general,77,8.0,30,1,1,0
+C46900082,9,2026-12-31,Centro,Medicina general,73,6.0,51,1,1,0
+C46900083,9,2026-12-31,Centro,Dermatologia,37,4.2,17,0,2,1
+C46900084,9,2026-12-31,Centro,Medicina general,52,4.6,40,1,0,1
+C46900085,9,2026-12-31,Sur,Odontologia,51,6.1,31,0,0,1
+C46900086,9,2026-12-31,Centro,Odontologia,61,6.9,65,0,0,1
+C46900087,9,2026-12-31,Centro,Medicina general,77,6.8,36,0,1,1
+C46900088,9,2026-12-31,Centro,Medicina general,69,7.7,58,0,1,1
+C46900089,9,2026-12-31,Norte,Odontologia,33,11.8,24,0,0,0
+C46900090,9,2026-12-31,Sur,Medicina general,42,12.9,51,0,2,1
+C46900091,9,2026-12-31,Sur,Medicina general,67,17.5,16,0,1,0
+C46900092,9,2026-12-31,Norte,Medicina general,40,7.9,66,0,1,0
+C46900093,9,2026-12-31,Centro,Odontologia,28,8.4,8,0,2,1
+C46900094,9,2026-12-31,Norte,Odontologia,31,7.8,19,0,1,1
+C46900095,9,2026-12-31,Sur,Odontologia,42,8.3,3,0,0,0
+C46900096,9,2026-12-31,Norte,Medicina general,58,7.5,54,0,1,1
+C46900097,9,2026-12-31,Sur,Dermatologia,50,14.7,24,0,0,0
+C46900098,9,2026-12-31,Sur,Medicina general,63,9.1,1,1,0,0
+C46900099,9,2026-12-31,Centro,Cardiologia,39,5.8,10,0,1,0
+C46900100,9,2026-12-31,Sur,Dermatologia,18,13.9,42,0,0,1
+C46900101,9,2026-12-31,Centro,Dermatologia,41,4.9,52,0,1,1
+C46900102,9,2026-12-31,Norte,Medicina general,24,13.4,18,0,0,0
+C46900103,9,2026-12-31,Norte,Dermatologia,50,12.6,46,0,0,1
+C46900104,9,2026-12-31,Norte,Medicina general,72,11.8,43,0,1,1
+C46900105,9,2026-12-31,Centro,Odontologia,42,13.7,6,1,0,0
+C46900106,9,2026-12-31,Norte,Cardiologia,25,10.4,69,1,0,1
+C46900107,9,2026-12-31,Norte,Dermatologia,64,17.9,35,0,0,1
+C46900108,9,2027-01-01,Norte,Dermatologia,38,9.9,55,0,0,1
+C46900109,9,2027-01-01,Sur,Odontologia,19,6.0,0,0,0,0
+C46900110,9,2027-01-01,Sur,Medicina general,23,7.3,23,0,1,1
+C46900111,9,2027-01-01,Norte,Cardiologia,46,6.7,21,1,0,1
+C46900112,9,2027-01-01,Centro,Odontologia,46,12.8,5,0,0,0
+C46900113,9,2027-01-01,Norte,Medicina general,70,4.5,34,0,0,0
+C46900114,9,2027-01-01,Centro,Dermatologia,65,6.1,26,0,0,1
+C46900115,9,2027-01-01,Sur,Cardiologia,29,11.4,35,1,1,0
+C46900116,9,2027-01-01,Sur,Odontologia,36,9.8,36,0,0,1
+C46900117,9,2027-01-01,Centro,Odontologia,23,7.5,63,1,1,1
+C46900118,9,2027-01-01,Norte,Odontologia,40,4.6,10,0,0,0
+C46900119,9,2027-01-01,Norte,Medicina general,51,9.2,0,1,0,0
+C46900120,9,2027-01-01,Norte,Medicina general,28,4.5,7,0,0,0
+C46900121,9,2027-01-01,Norte,Odontologia,20,14.3,65,0,1,1
+C46900122,9,2027-01-01,Centro,Medicina general,38,8.5,45,1,0,0
+C46900123,9,2027-01-02,Norte,Odontologia,71,6.5,64,1,0,1
+C46900124,9,2027-01-02,Norte,Medicina general,38,8.3,8,0,0,0
+C46900125,9,2027-01-02,Norte,Medicina general,44,9.1,47,0,0,1
+C46900126,9,2027-01-02,Centro,Cardiologia,78,4.1,46,1,0,0
+C46900127,9,2027-01-02,Centro,Dermatologia,61,11.3,32,0,0,1
+C46900128,9,2027-01-02,Norte,Medicina general,28,4.1,16,0,1,0
+C46900129,9,2027-01-02,Norte,Cardiologia,42,4.3,17,0,0,0
+C46900130,9,2027-01-02,Centro,Cardiologia,35,16.3,73,1,1,1
+C46900131,9,2027-01-02,Norte,Medicina general,59,4.0,68,0,1,1
+C46900132,9,2027-01-02,Norte,Medicina general,64,15.8,0,0,1,1
+C46900133,9,2027-01-02,Norte,Medicina general,46,14.9,21,0,0,1
+C46900134,9,2027-01-02,Sur,Odontologia,26,13.1,40,0,0,0
+C46900135,9,2027-01-02,Norte,Medicina general,30,5.2,48,0,0,0
+C46900136,9,2027-01-02,Sur,Medicina general,37,6.5,30,1,1,0
+C46900137,9,2027-01-02,Centro,Odontologia,61,6.6,31,0,1,0
+C46900138,9,2027-01-02,Norte,Dermatologia,18,5.2,62,0,0,1
+C46900139,9,2027-01-02,Sur,Dermatologia,58,8.8,69,0,0,1
+C46900140,9,2027-01-02,Norte,Medicina general,33,9.4,1,1,2,0
+C46900141,9,2027-01-02,Centro,Medicina general,19,20.3,64,0,1,1
+C46900142,9,2027-01-02,Sur,Medicina general,31,11.5,31,1,1,0
+C46900143,9,2027-01-02,Norte,Medicina general,46,13.0,36,1,0,0
+C46900144,9,2027-01-02,Norte,Medicina general,80,4.1,27,0,0,1
+C46900145,9,2027-01-02,Sur,Medicina general,24,10.7,37,0,1,1
+C46900146,9,2027-01-02,Centro,Medicina general,63,19.9,35,0,2,1
+C46900147,9,2027-01-02,Sur,Dermatologia,29,15.1,11,0,0,0
+C46900148,9,2027-01-02,Norte,Dermatologia,55,8.0,12,0,0,0
+C46900149,9,2027-01-02,Norte,Medicina general,74,11.0,17,0,0,0
+C47000000,10,2027-01-04,Norte,Medicina general,70,9.6,57,0,1,1
+C47000001,10,2027-01-04,Centro,Medicina general,68,7.7,22,0,0,0
+C47000002,10,2027-01-04,Centro,Medicina general,70,5.8,5,0,2,1
+C47000003,10,2027-01-04,Sur,Medicina general,19,6.9,12,1,0,0
+C47000004,10,2027-01-04,Norte,Dermatologia,37,10.3,23,0,1,1
+C47000005,10,2027-01-04,Centro,Dermatologia,57,5.1,56,0,0,1
+C47000006,10,2027-01-04,Centro,Medicina general,23,10.3,57,1,0,1
+C47000007,10,2027-01-04,Norte,Medicina general,76,6.5,52,0,0,0
+C47000008,10,2027-01-04,Sur,Medicina general,65,14.5,15,1,1,0
+C47000009,10,2027-01-04,Centro,Odontologia,43,10.5,26,0,0,0
+C47000010,10,2027-01-04,Norte,Medicina general,72,10.8,13,0,3,1
+C47000011,10,2027-01-04,Centro,Medicina general,73,8.4,53,0,1,1
+C47000012,10,2027-01-04,Norte,Dermatologia,63,8.5,65,0,2,1
+C47000013,10,2027-01-04,Norte,Odontologia,48,16.3,54,0,0,1
+C47000014,10,2027-01-04,Sur,Dermatologia,73,10.6,34,1,0,1
+C47000015,10,2027-01-04,Sur,Medicina general,72,5.8,24,0,0,0
+C47000016,10,2027-01-04,Sur,Dermatologia,26,10.6,25,0,2,1
+C47000017,10,2027-01-04,Norte,Odontologia,73,7.2,28,0,0,1
+C47000018,10,2027-01-04,Centro,Cardiologia,77,6.2,64,1,2,1
+C47000019,10,2027-01-04,Norte,Odontologia,27,11.6,8,0,0,0
+C47000020,10,2027-01-04,Sur,Medicina general,22,12.0,54,0,0,1
+C47000021,10,2027-01-05,Centro,Odontologia,80,13.5,48,0,0,1
+C47000022,10,2027-01-05,Sur,Dermatologia,68,16.7,18,0,0,0
+C47000023,10,2027-01-05,Sur,Dermatologia,36,6.3,69,0,1,1
+C47000024,10,2027-01-05,Centro,Medicina general,20,8.3,51,0,0,1
+C47000025,10,2027-01-05,Centro,Medicina general,54,12.7,16,0,2,1
+C47000026,10,2027-01-05,Norte,Medicina general,65,4.5,34,0,0,0
+C47000027,10,2027-01-05,Sur,Dermatologia,40,8.1,23,0,0,0
+C47000028,10,2027-01-05,Centro,Medicina general,50,11.0,3,1,0,0
+C47000029,10,2027-01-05,Norte,Medicina general,31,4.7,65,0,0,0
+C47000030,10,2027-01-05,Norte,Medicina general,74,19.0,23,0,1,1
+C47000031,10,2027-01-05,Centro,Cardiologia,47,11.1,41,0,1,1
+C47000032,10,2027-01-05,Norte,Medicina general,48,6.9,3,0,0,0
+C47000033,10,2027-01-05,Norte,Medicina general,49,8.7,17,0,0,0
+C47000034,10,2027-01-05,Sur,Medicina general,60,15.5,37,0,0,0
+C47000035,10,2027-01-05,Norte,Medicina general,40,9.4,58,0,0,1
+C47000036,10,2027-01-05,Norte,Odontologia,35,7.4,57,0,0,1
+C47000037,10,2027-01-05,Centro,Medicina general,77,9.8,68,1,1,1
+C47000038,10,2027-01-05,Sur,Dermatologia,24,14.9,45,1,1,1
+C47000039,10,2027-01-05,Norte,Dermatologia,25,14.1,57,0,3,1
+C47000040,10,2027-01-05,Centro,Medicina general,29,4.5,33,0,1,0
+C47000041,10,2027-01-05,Centro,Medicina general,69,11.9,33,1,0,1
+C47000042,10,2027-01-05,Centro,Odontologia,47,9.8,36,0,1,0
+C47000043,10,2027-01-05,Centro,Medicina general,71,7.2,55,0,1,1
+C47000044,10,2027-01-05,Centro,Cardiologia,49,8.0,41,0,0,1
+C47000045,10,2027-01-05,Centro,Medicina general,36,9.9,18,0,0,1
+C47000046,10,2027-01-05,Norte,Medicina general,74,15.3,12,0,0,0
+C47000047,10,2027-01-05,Centro,Medicina general,64,9.2,60,0,0,1
+C47000048,10,2027-01-05,Norte,Dermatologia,75,5.0,56,0,0,1
+C47000049,10,2027-01-05,Centro,Medicina general,54,5.4,73,1,0,0
+C47000050,10,2027-01-05,Sur,Dermatologia,70,7.1,12,0,0,0
+C47000051,10,2027-01-05,Centro,Medicina general,63,4.5,60,0,0,1
+C47000052,10,2027-01-06,Centro,Odontologia,69,7.4,19,0,1,0
+C47000053,10,2027-01-06,Norte,Medicina general,66,5.5,66,0,0,1
+C47000054,10,2027-01-06,Centro,Medicina general,57,5.9,53,0,0,1
+C47000055,10,2027-01-06,Centro,Medicina general,77,8.6,7,0,1,0
+C47000056,10,2027-01-06,Norte,Odontologia,45,16.1,67,0,0,1
+C47000057,10,2027-01-06,Norte,Medicina general,29,5.3,72,0,2,1
+C47000058,10,2027-01-06,Sur,Odontologia,68,4.5,21,1,0,0
+C47000059,10,2027-01-06,Sur,Dermatologia,27,7.8,12,0,0,1
+C47000060,10,2027-01-06,Norte,Odontologia,64,5.9,60,0,0,0
+C47000061,10,2027-01-06,Norte,Medicina general,33,10.4,65,1,1,1
+C47000062,10,2027-01-06,Norte,Medicina general,51,10.4,46,0,0,1
+C47000063,10,2027-01-06,Centro,Medicina general,41,3.4,72,0,0,1
+C47000064,10,2027-01-06,Norte,Medicina general,37,10.7,3,1,0,0
+C47000065,10,2027-01-06,Centro,Medicina general,42,5.8,9,0,0,0
+C47000066,10,2027-01-06,Centro,Medicina general,60,5.2,64,0,2,1
+C47000067,10,2027-01-06,Sur,Odontologia,49,8.7,50,0,0,0
+C47000068,10,2027-01-06,Centro,Medicina general,55,4.6,3,1,1,0
+C47000069,10,2027-01-06,Norte,Odontologia,36,9.5,44,0,0,1
+C47000070,10,2027-01-06,Norte,Medicina general,43,6.4,4,0,0,0
+C47000071,10,2027-01-06,Centro,Dermatologia,21,8.2,43,0,0,1
+C47000072,10,2027-01-06,Centro,Medicina general,48,4.8,68,1,1,1
+C47000073,10,2027-01-06,Centro,Dermatologia,68,7.5,31,1,0,0
+C47000074,10,2027-01-06,Centro,Dermatologia,50,7.8,53,0,0,0
+C47000075,10,2027-01-06,Norte,Dermatologia,69,5.7,35,0,0,0
+C47000076,10,2027-01-06,Norte,Cardiologia,22,13.4,52,0,0,1
+C47000077,10,2027-01-06,Norte,Medicina general,18,23.5,67,1,1,1
+C47000078,10,2027-01-06,Centro,Cardiologia,26,5.9,69,0,0,1
+C47000079,10,2027-01-07,Centro,Odontologia,62,5.1,67,0,0,1
+C47000080,10,2027-01-07,Centro,Dermatologia,42,10.3,2,0,0,0
+C47000081,10,2027-01-07,Centro,Medicina general,76,10.6,49,1,0,0
+C47000082,10,2027-01-07,Norte,Dermatologia,40,6.1,57,0,1,0
+C47000083,10,2027-01-07,Sur,Medicina general,33,7.1,55,1,0,0
+C47000084,10,2027-01-07,Norte,Medicina general,45,9.4,13,0,0,1
+C47000085,10,2027-01-07,Norte,Odontologia,60,7.2,36,1,0,0
+C47000086,10,2027-01-07,Centro,Medicina general,76,9.0,3,1,1,0
+C47000087,10,2027-01-07,Centro,Dermatologia,50,16.1,12,0,1,0
+C47000088,10,2027-01-07,Centro,Cardiologia,61,10.6,44,1,0,0
+C47000089,10,2027-01-07,Centro,Odontologia,67,6.9,20,0,1,0
+C47000090,10,2027-01-07,Norte,Dermatologia,70,6.1,73,1,0,1
+C47000091,10,2027-01-07,Sur,Medicina general,45,4.3,10,1,0,1
+C47000092,10,2027-01-07,Norte,Medicina general,79,8.3,22,0,0,1
+C47000093,10,2027-01-07,Sur,Medicina general,37,5.4,73,1,0,0
+C47000094,10,2027-01-07,Centro,Odontologia,44,13.0,66,0,0,1
+C47000095,10,2027-01-07,Centro,Odontologia,33,5.8,60,1,1,1
+C47000096,10,2027-01-07,Centro,Medicina general,68,7.0,10,0,0,0
+C47000097,10,2027-01-07,Norte,Medicina general,74,6.5,0,1,0,0
+C47000098,10,2027-01-07,Norte,Cardiologia,71,8.7,40,1,1,1
+C47000099,10,2027-01-07,Centro,Medicina general,33,6.3,49,0,0,1
+C47000100,10,2027-01-07,Sur,Odontologia,18,4.0,3,1,1,1
+C47000101,10,2027-01-07,Sur,Dermatologia,39,13.7,49,0,1,1
+C47000102,10,2027-01-07,Sur,Medicina general,44,8.0,47,0,0,1
+C47000103,10,2027-01-07,Centro,Cardiologia,39,8.3,12,0,0,0
+C47000104,10,2027-01-08,Norte,Medicina general,55,7.6,25,0,0,1
+C47000105,10,2027-01-08,Centro,Medicina general,56,5.2,72,0,0,1
+C47000106,10,2027-01-08,Norte,Medicina general,52,4.9,2,0,1,0
+C47000107,10,2027-01-08,Sur,Odontologia,69,11.9,37,0,1,0
+C47000108,10,2027-01-08,Norte,Dermatologia,29,11.9,23,0,0,0
+C47000109,10,2027-01-08,Norte,Medicina general,26,6.7,61,1,0,0
+C47000110,10,2027-01-08,Norte,Medicina general,58,11.9,32,0,0,0
+C47000111,10,2027-01-08,Centro,Dermatologia,19,13.7,12,0,1,0
+C47000112,10,2027-01-08,Sur,Cardiologia,60,10.6,45,0,0,1
+C47000113,10,2027-01-08,Norte,Medicina general,77,18.7,20,0,0,1
+C47000114,10,2027-01-08,Centro,Odontologia,76,4.3,38,0,0,0
+C47000115,10,2027-01-08,Norte,Cardiologia,62,10.9,7,0,0,0
+C47000116,10,2027-01-08,Norte,Medicina general,48,5.9,31,1,1,0
+C47000117,10,2027-01-08,Norte,Cardiologia,60,10.5,39,0,0,0
+C47000118,10,2027-01-08,Norte,Medicina general,64,9.1,28,1,1,1
+C47000119,10,2027-01-08,Norte,Odontologia,75,7.9,0,0,1,0
+C47000120,10,2027-01-08,Sur,Medicina general,42,13.8,42,1,0,0
+C47000121,10,2027-01-08,Norte,Odontologia,29,10.2,67,0,1,0
+C47000122,10,2027-01-08,Centro,Dermatologia,22,6.6,70,0,0,1
+C47000123,10,2027-01-08,Centro,Odontologia,52,11.0,17,0,0,0
+C47000124,10,2027-01-08,Norte,Dermatologia,28,6.2,61,0,2,1
+C47000125,10,2027-01-08,Centro,Medicina general,18,8.2,59,1,1,1
+C47000126,10,2027-01-08,Norte,Medicina general,77,6.4,6,0,1,1
+C47000127,10,2027-01-08,Centro,Odontologia,69,6.6,73,0,1,1
+C47000128,10,2027-01-08,Sur,Dermatologia,39,11.0,39,0,1,1
+C47000129,10,2027-01-09,Norte,Odontologia,41,6.9,26,1,1,1
+C47000130,10,2027-01-09,Centro,Cardiologia,74,8.5,48,0,2,0
+C47000131,10,2027-01-09,Norte,Dermatologia,62,15.8,38,0,0,1
+C47000132,10,2027-01-09,Norte,Medicina general,64,11.5,52,0,1,1
+C47000133,10,2027-01-09,Centro,Dermatologia,73,13.6,65,1,1,1
+C47000134,10,2027-01-09,Centro,Medicina general,30,5.5,9,0,2,0
+C47000135,10,2027-01-09,Norte,Dermatologia,35,8.8,64,0,1,1
+C47000136,10,2027-01-09,Centro,Dermatologia,61,6.0,73,0,0,1
+C47000137,10,2027-01-09,Centro,Odontologia,61,4.6,11,0,0,0
+C47000138,10,2027-01-09,Sur,Cardiologia,40,4.7,23,1,1,0
+C47000139,10,2027-01-09,Sur,Medicina general,35,6.3,57,0,0,1
+C47000140,10,2027-01-09,Centro,Dermatologia,73,11.1,48,1,0,0
+C47000141,10,2027-01-09,Sur,Medicina general,18,7.3,61,0,0,1
+C47000142,10,2027-01-09,Norte,Cardiologia,21,8.5,49,0,0,0
+C47000143,10,2027-01-09,Norte,Odontologia,56,5.7,22,0,1,0
+C47000144,10,2027-01-09,Centro,Medicina general,47,8.2,24,1,2,0
+C47000145,10,2027-01-09,Centro,Medicina general,77,9.0,21,0,1,1
+C47000146,10,2027-01-09,Sur,Odontologia,29,5.8,38,0,0,0
+C47000147,10,2027-01-09,Sur,Dermatologia,22,7.0,56,0,0,1
+C47000148,10,2027-01-09,Sur,Odontologia,74,18.0,1,1,0,1
+C47000149,10,2027-01-09,Sur,Odontologia,28,6.1,37,0,1,1
+C47100000,11,2027-01-11,Norte,Dermatologia,30,15.6,1,0,0,1
+C47100001,11,2027-01-11,Sur,Medicina general,66,16.3,5,0,2,1
+C47100002,11,2027-01-11,Sur,Medicina general,43,12.2,54,0,0,1
+C47100003,11,2027-01-11,Norte,Dermatologia,66,7.4,26,0,0,1
+C47100004,11,2027-01-11,Sur,Medicina general,31,6.9,21,1,0,0
+C47100005,11,2027-01-11,Sur,Medicina general,63,5.3,28,0,3,0
+C47100006,11,2027-01-11,Norte,Odontologia,53,15.3,54,1,0,1
+C47100007,11,2027-01-11,Centro,Odontologia,64,3.5,68,1,1,0
+C47100008,11,2027-01-11,Norte,Dermatologia,59,14.6,13,0,1,1
+C47100009,11,2027-01-11,Sur,Dermatologia,48,5.0,42,0,0,0
+C47100010,11,2027-01-11,Sur,Medicina general,47,10.6,10,0,1,0
+C47100011,11,2027-01-11,Norte,Dermatologia,32,15.5,14,1,0,0
+C47100012,11,2027-01-11,Centro,Cardiologia,76,5.6,46,0,0,1
+C47100013,11,2027-01-11,Sur,Odontologia,69,4.7,9,1,1,0
+C47100014,11,2027-01-11,Sur,Odontologia,59,8.4,71,1,0,0
+C47100015,11,2027-01-11,Centro,Medicina general,61,9.4,22,1,0,0
+C47100016,11,2027-01-11,Centro,Cardiologia,19,6.0,71,0,1,1
+C47100017,11,2027-01-11,Centro,Odontologia,27,10.2,28,0,0,1
+C47100018,11,2027-01-11,Sur,Odontologia,28,12.9,35,0,1,1
+C47100019,11,2027-01-11,Sur,Odontologia,51,11.1,56,0,1,0
+C47100020,11,2027-01-11,Centro,Dermatologia,78,12.2,16,0,0,0
+C47100021,11,2027-01-11,Norte,Dermatologia,61,11.3,9,0,2,1
+C47100022,11,2027-01-11,Norte,Medicina general,29,8.3,6,1,0,0
+C47100023,11,2027-01-11,Norte,Medicina general,59,5.6,54,1,0,1
+C47100024,11,2027-01-11,Centro,Medicina general,59,7.9,19,0,2,0
+C47100025,11,2027-01-12,Centro,Medicina general,55,12.8,19,0,1,0
+C47100026,11,2027-01-12,Centro,Medicina general,59,6.4,49,1,0,0
+C47100027,11,2027-01-12,Norte,Dermatologia,40,12.8,72,0,0,0
+C47100028,11,2027-01-12,Centro,Odontologia,39,8.8,60,0,0,1
+C47100029,11,2027-01-12,Norte,Medicina general,69,14.6,0,0,0,0
+C47100030,11,2027-01-12,Centro,Medicina general,29,16.1,56,0,1,1
+C47100031,11,2027-01-12,Sur,Medicina general,76,16.9,30,0,0,1
+C47100032,11,2027-01-12,Norte,Medicina general,18,9.1,43,1,0,1
+C47100033,11,2027-01-12,Sur,Dermatologia,71,9.4,30,0,0,0
+C47100034,11,2027-01-12,Norte,Medicina general,30,14.1,71,1,0,1
+C47100035,11,2027-01-12,Norte,Medicina general,66,6.8,13,0,1,0
+C47100036,11,2027-01-12,Norte,Odontologia,56,14.1,28,1,0,0
+C47100037,11,2027-01-12,Centro,Medicina general,29,17.1,61,0,1,1
+C47100038,11,2027-01-12,Centro,Cardiologia,74,8.3,19,0,0,0
+C47100039,11,2027-01-12,Centro,Medicina general,80,20.6,42,0,0,1
+C47100040,11,2027-01-12,Norte,Medicina general,19,4.8,35,0,0,0
+C47100041,11,2027-01-12,Norte,Odontologia,80,16.3,17,0,0,1
+C47100042,11,2027-01-12,Centro,Medicina general,19,8.4,28,0,0,0
+C47100043,11,2027-01-12,Norte,Odontologia,50,14.3,23,0,1,1
+C47100044,11,2027-01-12,Sur,Medicina general,42,6.9,27,0,2,1
+C47100045,11,2027-01-12,Centro,Dermatologia,36,15.0,3,0,1,0
+C47100046,11,2027-01-12,Centro,Medicina general,42,9.3,14,0,0,1
+C47100047,11,2027-01-12,Norte,Dermatologia,76,10.8,37,0,1,0
+C47100048,11,2027-01-12,Norte,Odontologia,54,3.4,13,0,0,0
+C47100049,11,2027-01-12,Sur,Cardiologia,51,5.2,73,0,2,1
+C47100050,11,2027-01-12,Sur,Odontologia,38,13.6,55,0,1,1
+C47100051,11,2027-01-12,Sur,Dermatologia,67,12.9,24,1,0,0
+C47100052,11,2027-01-12,Sur,Medicina general,52,13.6,22,0,0,0
+C47100053,11,2027-01-13,Sur,Medicina general,31,17.8,25,0,0,1
+C47100054,11,2027-01-13,Sur,Dermatologia,20,5.4,10,0,0,0
+C47100055,11,2027-01-13,Norte,Cardiologia,50,4.6,56,0,0,1
+C47100056,11,2027-01-13,Norte,Cardiologia,46,31.5,66,0,1,1
+C47100057,11,2027-01-13,Centro,Dermatologia,61,11.8,69,0,0,1
+C47100058,11,2027-01-13,Norte,Dermatologia,59,5.5,73,0,1,1
+C47100059,11,2027-01-13,Sur,Medicina general,44,4.7,55,0,1,1
+C47100060,11,2027-01-13,Centro,Cardiologia,20,6.8,17,0,1,1
+C47100061,11,2027-01-13,Sur,Medicina general,68,15.9,65,0,0,1
+C47100062,11,2027-01-13,Centro,Odontologia,50,5.4,51,0,0,1
+C47100063,11,2027-01-13,Norte,Medicina general,59,14.5,22,1,0,0
+C47100064,11,2027-01-13,Norte,Odontologia,55,19.4,69,0,0,1
+C47100065,11,2027-01-13,Sur,Medicina general,38,7.6,44,0,0,1
+C47100066,11,2027-01-13,Centro,Medicina general,22,11.0,71,1,0,1
+C47100067,11,2027-01-13,Sur,Medicina general,29,7.4,24,0,1,1
+C47100068,11,2027-01-13,Norte,Dermatologia,76,4.9,22,0,0,0
+C47100069,11,2027-01-13,Centro,Cardiologia,23,5.0,66,0,0,1
+C47100070,11,2027-01-13,Centro,Medicina general,73,5.7,72,1,1,1
+C47100071,11,2027-01-13,Centro,Medicina general,59,8.7,10,0,1,0
+C47100072,11,2027-01-13,Norte,Medicina general,50,6.7,56,0,1,1
+C47100073,11,2027-01-13,Sur,Cardiologia,30,13.3,32,0,0,0
+C47100074,11,2027-01-13,Norte,Medicina general,49,13.2,63,0,0,1
+C47100075,11,2027-01-13,Sur,Medicina general,67,8.0,37,0,0,1
+C47100076,11,2027-01-13,Centro,Dermatologia,30,8.4,28,0,1,0
+C47100077,11,2027-01-14,Sur,Odontologia,63,5.9,63,0,0,1
+C47100078,11,2027-01-14,Sur,Cardiologia,63,13.7,22,1,0,0
+C47100079,11,2027-01-14,Centro,Medicina general,30,7.7,66,1,0,0
+C47100080,11,2027-01-14,Sur,Dermatologia,73,16.0,26,0,0,0
+C47100081,11,2027-01-14,Centro,Dermatologia,65,10.3,18,0,0,0
+C47100082,11,2027-01-14,Centro,Medicina general,30,8.5,22,1,0,0
+C47100083,11,2027-01-14,Centro,Medicina general,32,10.9,4,0,0,0
+C47100084,11,2027-01-14,Centro,Cardiologia,28,6.0,54,0,1,1
+C47100085,11,2027-01-14,Norte,Medicina general,78,19.4,19,1,1,0
+C47100086,11,2027-01-14,Norte,Odontologia,73,14.3,5,1,0,0
+C47100087,11,2027-01-14,Centro,Medicina general,49,8.6,47,0,0,1
+C47100088,11,2027-01-14,Centro,Odontologia,34,10.2,20,0,0,0
+C47100089,11,2027-01-14,Norte,Medicina general,70,7.3,51,0,0,0
+C47100090,11,2027-01-14,Norte,Medicina general,26,4.0,21,0,2,1
+C47100091,11,2027-01-14,Norte,Odontologia,36,7.1,12,0,0,0
+C47100092,11,2027-01-14,Norte,Medicina general,57,9.3,36,0,0,0
+C47100093,11,2027-01-14,Sur,Odontologia,22,15.0,48,1,0,1
+C47100094,11,2027-01-14,Sur,Odontologia,65,5.6,68,0,0,0
+C47100095,11,2027-01-14,Centro,Medicina general,71,8.4,38,1,0,0
+C47100096,11,2027-01-14,Centro,Odontologia,75,5.2,30,1,0,0
+C47100097,11,2027-01-14,Centro,Medicina general,49,12.3,35,0,1,1
+C47100098,11,2027-01-14,Centro,Medicina general,74,10.2,39,1,0,1
+C47100099,11,2027-01-14,Centro,Odontologia,31,10.8,32,0,1,0
+C47100100,11,2027-01-14,Centro,Medicina general,24,29.8,66,0,1,1
+C47100101,11,2027-01-14,Norte,Dermatologia,47,9.9,57,1,1,1
+C47100102,11,2027-01-14,Centro,Cardiologia,46,15.3,38,0,1,1
+C47100103,11,2027-01-15,Sur,Medicina general,38,12.9,71,0,0,0
+C47100104,11,2027-01-15,Centro,Medicina general,60,6.3,25,0,0,1
+C47100105,11,2027-01-15,Centro,Medicina general,45,10.7,69,0,1,1
+C47100106,11,2027-01-15,Centro,Odontologia,26,8.8,25,0,0,1
+C47100107,11,2027-01-15,Sur,Dermatologia,28,3.1,51,0,1,1
+C47100108,11,2027-01-15,Centro,Medicina general,63,9.0,49,0,0,1
+C47100109,11,2027-01-15,Sur,Dermatologia,70,5.4,71,0,0,0
+C47100110,11,2027-01-15,Centro,Dermatologia,66,9.7,38,1,0,0
+C47100111,11,2027-01-15,Norte,Cardiologia,63,6.8,66,0,0,1
+C47100112,11,2027-01-15,Centro,Cardiologia,38,9.0,5,1,0,0
+C47100113,11,2027-01-15,Sur,Odontologia,73,5.2,58,1,0,1
+C47100114,11,2027-01-15,Norte,Medicina general,37,18.0,43,0,3,1
+C47100115,11,2027-01-15,Sur,Odontologia,46,16.1,40,0,0,0
+C47100116,11,2027-01-15,Norte,Medicina general,53,22.8,29,0,1,1
+C47100117,11,2027-01-15,Centro,Dermatologia,27,8.3,73,0,2,1
+C47100118,11,2027-01-15,Centro,Medicina general,74,5.8,41,0,1,1
+C47100119,11,2027-01-15,Centro,Medicina general,28,12.0,43,0,0,1
+C47100120,11,2027-01-15,Norte,Cardiologia,61,10.1,43,0,2,1
+C47100121,11,2027-01-15,Centro,Odontologia,69,10.5,48,0,1,1
+C47100122,11,2027-01-15,Norte,Medicina general,71,17.0,29,0,0,0
+C47100123,11,2027-01-15,Norte,Medicina general,75,6.5,58,0,0,1
+C47100124,11,2027-01-15,Norte,Medicina general,46,7.3,7,0,2,1
+C47100125,11,2027-01-15,Sur,Medicina general,42,10.8,47,0,1,1
+C47100126,11,2027-01-15,Centro,Cardiologia,19,6.2,17,0,0,0
+C47100127,11,2027-01-15,Centro,Cardiologia,41,7.3,27,0,0,0
+C47100128,11,2027-01-16,Sur,Dermatologia,46,5.7,54,1,0,0
+C47100129,11,2027-01-16,Norte,Cardiologia,66,6.9,64,0,0,1
+C47100130,11,2027-01-16,Centro,Medicina general,47,8.6,28,0,0,1
+C47100131,11,2027-01-16,Norte,Dermatologia,32,21.8,38,0,0,1
+C47100132,11,2027-01-16,Centro,Dermatologia,24,9.8,4,1,1,0
+C47100133,11,2027-01-16,Norte,Medicina general,38,4.5,28,0,0,1
+C47100134,11,2027-01-16,Norte,Dermatologia,50,9.6,1,1,0,1
+C47100135,11,2027-01-16,Sur,Medicina general,24,13.0,73,0,0,1
+C47100136,11,2027-01-16,Centro,Medicina general,63,13.9,55,0,0,0
+C47100137,11,2027-01-16,Sur,Odontologia,74,7.5,54,0,2,1
+C47100138,11,2027-01-16,Centro,Dermatologia,55,8.5,64,0,1,1
+C47100139,11,2027-01-16,Norte,Medicina general,62,9.5,32,1,0,0
+C47100140,11,2027-01-16,Centro,Odontologia,78,12.7,55,0,0,1
+C47100141,11,2027-01-16,Centro,Odontologia,34,6.2,0,0,0,0
+C47100142,11,2027-01-16,Centro,Medicina general,63,4.3,34,0,0,0
+C47100143,11,2027-01-16,Centro,Odontologia,64,13.0,65,1,0,0
+C47100144,11,2027-01-16,Sur,Dermatologia,59,10.8,71,1,0,1
+C47100145,11,2027-01-16,Centro,Medicina general,76,4.8,23,0,0,0
+C47100146,11,2027-01-16,Sur,Odontologia,39,22.9,51,0,0,1
+C47100147,11,2027-01-16,Norte,Odontologia,40,7.5,63,1,0,1
+C47100148,11,2027-01-16,Centro,Cardiologia,23,18.5,17,0,1,0
+C47100149,11,2027-01-16,Sur,Medicina general,52,23.4,5,0,0,1
+C47200000,12,2027-01-18,Centro,Medicina general,61,8.2,19,1,1,0
+C47200001,12,2027-01-18,Centro,Dermatologia,80,8.0,17,1,0,0
+C47200002,12,2027-01-18,Sur,Medicina general,49,5.0,1,0,0,0
+C47200003,12,2027-01-18,Norte,Medicina general,23,11.0,37,0,0,1
+C47200004,12,2027-01-18,Norte,Cardiologia,49,9.8,67,0,0,1
+C47200005,12,2027-01-18,Centro,Dermatologia,65,4.6,17,0,1,0
+C47200006,12,2027-01-18,Norte,Cardiologia,37,12.8,38,1,0,1
+C47200007,12,2027-01-18,Centro,Odontologia,59,7.6,32,0,0,1
+C47200008,12,2027-01-18,Centro,Medicina general,43,8.0,31,1,1,1
+C47200009,12,2027-01-18,Centro,Dermatologia,38,10.3,5,0,0,0
+C47200010,12,2027-01-18,Norte,Odontologia,52,7.2,41,0,0,0
+C47200011,12,2027-01-18,Centro,Odontologia,76,16.2,43,1,2,0
+C47200012,12,2027-01-18,Norte,Dermatologia,27,9.2,8,0,1,0
+C47200013,12,2027-01-18,Norte,Medicina general,67,4.9,44,0,1,0
+C47200014,12,2027-01-18,Norte,Medicina general,59,8.5,57,0,1,1
+C47200015,12,2027-01-18,Centro,Medicina general,69,8.7,70,0,1,1
+C47200016,12,2027-01-18,Centro,Medicina general,43,12.2,72,1,0,1
+C47200017,12,2027-01-18,Norte,Medicina general,42,7.5,33,0,0,1
+C47200018,12,2027-01-18,Sur,Odontologia,58,3.8,59,0,2,1
+C47200019,12,2027-01-18,Sur,Medicina general,53,6.1,9,0,0,0
+C47200020,12,2027-01-18,Norte,Odontologia,18,12.2,33,0,0,0
+C47200021,12,2027-01-18,Centro,Medicina general,80,10.3,30,1,1,1
+C47200022,12,2027-01-18,Centro,Medicina general,58,6.8,71,1,0,0
+C47200023,12,2027-01-18,Centro,Odontologia,51,8.4,48,0,1,0
+C47200024,12,2027-01-18,Sur,Odontologia,35,10.0,13,0,0,0
+C47200025,12,2027-01-18,Norte,Dermatologia,33,8.8,34,0,1,0
+C47200026,12,2027-01-19,Centro,Dermatologia,75,11.1,47,0,4,1
+C47200027,12,2027-01-19,Norte,Cardiologia,71,9.5,24,1,0,0
+C47200028,12,2027-01-19,Centro,Medicina general,75,9.5,49,1,0,0
+C47200029,12,2027-01-19,Sur,Medicina general,70,4.7,29,1,0,0
+C47200030,12,2027-01-19,Centro,Medicina general,53,10.2,72,0,0,1
+C47200031,12,2027-01-19,Sur,Cardiologia,69,18.3,21,1,0,0
+C47200032,12,2027-01-19,Norte,Dermatologia,33,8.1,45,1,1,0
+C47200033,12,2027-01-19,Norte,Medicina general,34,10.3,39,0,1,1
+C47200034,12,2027-01-19,Sur,Medicina general,79,4.8,49,1,0,1
+C47200035,12,2027-01-19,Sur,Cardiologia,67,8.1,5,0,2,1
+C47200036,12,2027-01-19,Centro,Medicina general,52,18.7,55,0,0,1
+C47200037,12,2027-01-19,Centro,Medicina general,32,4.3,12,1,0,1
+C47200038,12,2027-01-19,Norte,Medicina general,58,9.2,57,1,1,1
+C47200039,12,2027-01-19,Norte,Dermatologia,79,12.9,30,0,1,1
+C47200040,12,2027-01-19,Centro,Dermatologia,58,9.4,41,0,0,1
+C47200041,12,2027-01-19,Norte,Cardiologia,61,8.5,56,0,2,1
+C47200042,12,2027-01-19,Norte,Odontologia,72,6.1,52,0,0,1
+C47200043,12,2027-01-19,Centro,Odontologia,18,10.6,33,1,1,0
+C47200044,12,2027-01-19,Centro,Medicina general,56,17.2,43,1,1,1
+C47200045,12,2027-01-19,Sur,Odontologia,30,14.8,25,0,0,0
+C47200046,12,2027-01-19,Norte,Odontologia,37,10.2,11,0,0,1
+C47200047,12,2027-01-20,Centro,Odontologia,71,15.7,62,0,1,1
+C47200048,12,2027-01-20,Norte,Cardiologia,28,6.8,16,0,0,1
+C47200049,12,2027-01-20,Norte,Odontologia,21,11.2,39,0,0,1
+C47200050,12,2027-01-20,Sur,Dermatologia,22,3.6,45,1,0,0
+C47200051,12,2027-01-20,Norte,Medicina general,80,14.7,12,1,0,0
+C47200052,12,2027-01-20,Centro,Medicina general,60,3.9,57,0,1,1
+C47200053,12,2027-01-20,Norte,Odontologia,32,6.7,61,0,0,1
+C47200054,12,2027-01-20,Norte,Odontologia,62,6.3,62,0,0,1
+C47200055,12,2027-01-20,Norte,Medicina general,24,10.5,46,0,0,1
+C47200056,12,2027-01-20,Norte,Cardiologia,48,9.7,2,0,1,0
+C47200057,12,2027-01-20,Norte,Dermatologia,51,5.9,40,1,0,1
+C47200058,12,2027-01-20,Norte,Medicina general,58,5.2,22,0,0,1
+C47200059,12,2027-01-20,Centro,Odontologia,62,12.6,18,0,0,0
+C47200060,12,2027-01-20,Norte,Dermatologia,32,4.6,58,0,0,0
+C47200061,12,2027-01-20,Sur,Medicina general,53,15.7,23,0,1,1
+C47200062,12,2027-01-20,Sur,Medicina general,51,11.9,7,0,2,1
+C47200063,12,2027-01-20,Centro,Dermatologia,53,7.7,26,0,1,0
+C47200064,12,2027-01-20,Norte,Odontologia,48,8.9,2,0,0,1
+C47200065,12,2027-01-20,Centro,Medicina general,69,14.5,29,0,1,1
+C47200066,12,2027-01-20,Sur,Dermatologia,78,9.1,1,0,0,0
+C47200067,12,2027-01-20,Norte,Medicina general,59,9.9,6,0,1,0
+C47200068,12,2027-01-20,Centro,Medicina general,18,17.9,23,0,0,0
+C47200069,12,2027-01-20,Centro,Dermatologia,67,16.1,8,0,1,0
+C47200070,12,2027-01-20,Centro,Odontologia,67,8.1,51,0,0,0
+C47200071,12,2027-01-20,Norte,Dermatologia,60,9.4,30,1,0,0
+C47200072,12,2027-01-21,Norte,Dermatologia,65,15.0,47,1,1,1
+C47200073,12,2027-01-21,Norte,Cardiologia,39,12.2,13,0,0,0
+C47200074,12,2027-01-21,Centro,Cardiologia,29,9.9,57,1,0,1
+C47200075,12,2027-01-21,Centro,Medicina general,35,7.4,65,0,0,1
+C47200076,12,2027-01-21,Centro,Medicina general,76,12.1,7,0,0,0
+C47200077,12,2027-01-21,Centro,Dermatologia,71,7.7,35,0,1,1
+C47200078,12,2027-01-21,Norte,Medicina general,77,9.8,4,0,0,1
+C47200079,12,2027-01-21,Norte,Medicina general,39,10.5,37,0,0,0
+C47200080,12,2027-01-21,Centro,Odontologia,63,6.8,58,1,0,1
+C47200081,12,2027-01-21,Sur,Dermatologia,41,13.8,73,0,2,1
+C47200082,12,2027-01-21,Sur,Dermatologia,49,9.6,18,1,2,0
+C47200083,12,2027-01-21,Norte,Dermatologia,26,9.5,40,0,1,1
+C47200084,12,2027-01-21,Sur,Cardiologia,37,8.5,21,1,1,0
+C47200085,12,2027-01-21,Norte,Odontologia,35,6.5,29,1,1,0
+C47200086,12,2027-01-21,Sur,Dermatologia,39,14.9,74,0,1,1
+C47200087,12,2027-01-21,Centro,Dermatologia,72,9.0,1,1,0,0
+C47200088,12,2027-01-21,Sur,Medicina general,73,8.5,46,1,1,0
+C47200089,12,2027-01-21,Norte,Odontologia,75,6.0,1,0,1,1
+C47200090,12,2027-01-21,Norte,Medicina general,43,6.4,45,1,1,0
+C47200091,12,2027-01-21,Norte,Cardiologia,60,12.1,41,0,1,0
+C47200092,12,2027-01-21,Norte,Odontologia,61,12.0,30,0,1,0
+C47200093,12,2027-01-21,Norte,Odontologia,51,6.1,25,0,0,0
+C47200094,12,2027-01-21,Centro,Odontologia,56,8.3,19,1,0,0
+C47200095,12,2027-01-22,Centro,Medicina general,55,12.6,45,0,0,0
+C47200096,12,2027-01-22,Centro,Cardiologia,22,17.6,4,0,0,0
+C47200097,12,2027-01-22,Centro,Odontologia,68,6.8,57,0,0,0
+C47200098,12,2027-01-22,Centro,Medicina general,35,9.4,15,1,2,0
+C47200099,12,2027-01-22,Norte,Medicina general,40,6.6,49,0,0,1
+C47200100,12,2027-01-22,Centro,Medicina general,75,8.3,53,0,0,0
+C47200101,12,2027-01-22,Centro,Medicina general,44,6.7,29,0,0,1
+C47200102,12,2027-01-22,Centro,Cardiologia,29,5.6,25,0,2,1
+C47200103,12,2027-01-22,Sur,Dermatologia,27,10.2,33,0,0,1
+C47200104,12,2027-01-22,Centro,Dermatologia,49,9.0,55,1,0,1
+C47200105,12,2027-01-22,Sur,Cardiologia,68,9.2,24,1,0,0
+C47200106,12,2027-01-22,Norte,Odontologia,71,14.9,28,0,0,1
+C47200107,12,2027-01-22,Norte,Medicina general,35,12.7,66,0,1,1
+C47200108,12,2027-01-22,Sur,Medicina general,20,5.2,0,0,1,0
+C47200109,12,2027-01-22,Norte,Medicina general,42,9.2,20,1,1,1
+C47200110,12,2027-01-22,Norte,Odontologia,68,8.8,14,0,0,1
+C47200111,12,2027-01-22,Norte,Medicina general,36,3.4,51,0,0,1
+C47200112,12,2027-01-22,Centro,Odontologia,67,11.8,22,0,1,0
+C47200113,12,2027-01-22,Sur,Medicina general,58,8.8,52,1,0,1
+C47200114,12,2027-01-22,Norte,Cardiologia,29,13.6,8,0,0,0
+C47200115,12,2027-01-22,Sur,Medicina general,77,8.3,64,0,0,1
+C47200116,12,2027-01-22,Centro,Odontologia,49,25.2,73,0,0,0
+C47200117,12,2027-01-22,Sur,Medicina general,30,5.3,30,1,0,1
+C47200118,12,2027-01-22,Centro,Dermatologia,35,8.0,15,1,0,0
+C47200119,12,2027-01-22,Norte,Medicina general,38,11.1,14,1,0,0
+C47200120,12,2027-01-22,Sur,Medicina general,50,7.8,73,0,0,1
+C47200121,12,2027-01-22,Sur,Dermatologia,63,8.1,73,0,0,1
+C47200122,12,2027-01-22,Centro,Cardiologia,50,6.8,21,1,0,0
+C47200123,12,2027-01-23,Centro,Medicina general,26,8.3,59,0,1,0
+C47200124,12,2027-01-23,Sur,Odontologia,73,14.7,20,1,0,1
+C47200125,12,2027-01-23,Centro,Odontologia,39,4.4,45,1,3,1
+C47200126,12,2027-01-23,Norte,Dermatologia,69,15.6,40,0,2,0
+C47200127,12,2027-01-23,Centro,Cardiologia,69,15.2,21,0,0,1
+C47200128,12,2027-01-23,Sur,Odontologia,19,8.2,39,0,1,1
+C47200129,12,2027-01-23,Centro,Medicina general,31,11.9,55,1,0,1
+C47200130,12,2027-01-23,Norte,Medicina general,33,11.1,37,0,0,1
+C47200131,12,2027-01-23,Sur,Medicina general,43,5.7,31,0,0,1
+C47200132,12,2027-01-23,Sur,Medicina general,31,15.0,67,1,1,1
+C47200133,12,2027-01-23,Norte,Dermatologia,30,5.8,14,0,1,1
+C47200134,12,2027-01-23,Norte,Medicina general,75,9.2,13,0,1,0
+C47200135,12,2027-01-23,Sur,Medicina general,45,5.2,61,0,0,1
+C47200136,12,2027-01-23,Norte,Cardiologia,56,15.4,44,0,1,1
+C47200137,12,2027-01-23,Norte,Medicina general,55,7.4,67,0,0,1
+C47200138,12,2027-01-23,Norte,Medicina general,52,11.4,74,1,0,0
+C47200139,12,2027-01-23,Norte,Medicina general,28,4.4,10,0,0,0
+C47200140,12,2027-01-23,Centro,Odontologia,53,11.2,36,1,0,0
+C47200141,12,2027-01-23,Centro,Medicina general,73,7.4,42,0,0,1
+C47200142,12,2027-01-23,Norte,Medicina general,65,5.9,25,1,0,0
+C47200143,12,2027-01-23,Sur,Medicina general,60,10.3,34,0,1,1
+C47200144,12,2027-01-23,Norte,Medicina general,76,15.2,61,0,0,1
+C47200145,12,2027-01-23,Centro,Dermatologia,33,8.4,24,0,0,0
+C47200146,12,2027-01-23,Norte,Odontologia,66,5.2,44,0,1,1
+C47200147,12,2027-01-23,Sur,Odontologia,49,5.3,59,0,1,1
+C47200148,12,2027-01-23,Centro,Odontologia,39,4.9,44,0,0,1
+C47200149,12,2027-01-23,Norte,Cardiologia,53,6.9,23,0,0,1

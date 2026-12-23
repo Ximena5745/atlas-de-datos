@@ -1,0 +1,901 @@
+cita_id,fecha_cita,sede,especialidad,no_asistio,costo_cita
+C4100000,2026-01-05,Sur,Medicina general,1,45000
+C4100001,2026-01-05,Norte,Odontologia,0,70000
+C4100002,2026-01-06,Norte,Odontologia,0,70000
+C4100003,2026-01-07,Sur,Odontologia,0,70000
+C4100004,2026-01-07,Norte,Odontologia,0,70000
+C4100005,2026-01-07,Sur,Odontologia,0,70000
+C4100006,2026-01-08,Centro,Dermatologia,0,90000
+C4100007,2026-01-08,Norte,Medicina general,0,45000
+C4100008,2026-01-09,Centro,Medicina general,0,45000
+C4100009,2026-01-09,Norte,Medicina general,0,45000
+C4100010,2026-01-09,Norte,Odontologia,0,70000
+C4100011,2026-01-09,Norte,Medicina general,1,45000
+C4100012,2026-01-10,Sur,Medicina general,0,45000
+C4100013,2026-01-10,Norte,Medicina general,0,45000
+C4100014,2026-01-11,Centro,Medicina general,0,45000
+C4100015,2026-01-13,Norte,Cardiologia,1,130000
+C4100016,2026-01-13,Centro,Odontologia,0,70000
+C4100017,2026-01-13,Sur,Dermatologia,0,90000
+C4100018,2026-01-14,Norte,Odontologia,1,70000
+C4100019,2026-01-14,Centro,Odontologia,0,70000
+C4100020,2026-01-15,Centro,Odontologia,0,70000
+C4100021,2026-01-15,Sur,Odontologia,1,70000
+C4100022,2026-01-15,Centro,Dermatologia,0,90000
+C4100023,2026-01-15,Centro,Odontologia,0,70000
+C4100024,2026-01-15,Norte,Cardiologia,0,130000
+C4100025,2026-01-16,Sur,Medicina general,0,45000
+C4100026,2026-01-16,Norte,Medicina general,1,45000
+C4100027,2026-01-16,Norte,Medicina general,1,45000
+C4100028,2026-01-16,Norte,Odontologia,0,70000
+C4100029,2026-01-16,Centro,Medicina general,0,45000
+C4100030,2026-01-17,Centro,Dermatologia,0,90000
+C4100031,2026-01-17,Sur,Cardiologia,0,130000
+C4100032,2026-01-18,Centro,Medicina general,0,45000
+C4100033,2026-01-18,Norte,Odontologia,1,70000
+C4100034,2026-01-18,Norte,Odontologia,0,70000
+C4100035,2026-01-18,Centro,Medicina general,1,45000
+C4100036,2026-01-19,Norte,Medicina general,0,45000
+C4100037,2026-01-19,Centro,Medicina general,0,45000
+C4100038,2026-01-19,Centro,Medicina general,1,45000
+C4100039,2026-01-20,Centro,Dermatologia,0,90000
+C4100040,2026-01-20,Centro,Odontologia,0,70000
+C4100041,2026-01-20,Norte,Odontologia,0,70000
+C4100042,2026-01-20,Norte,Medicina general,1,45000
+C4100043,2026-01-20,Sur,Medicina general,0,45000
+C4100044,2026-01-21,Norte,Medicina general,1,45000
+C4100045,2026-01-21,Centro,Medicina general,0,45000
+C4100046,2026-01-22,Centro,Dermatologia,1,90000
+C4100047,2026-01-22,Centro,Medicina general,0,45000
+C4100048,2026-01-22,Norte,Medicina general,1,45000
+C4100049,2026-01-23,Sur,Medicina general,1,45000
+C4100050,2026-01-24,Centro,Odontologia,0,70000
+C4100051,2026-01-25,Norte,Dermatologia,0,90000
+C4100052,2026-01-25,Norte,Medicina general,0,45000
+C4100053,2026-01-26,Sur,Dermatologia,1,90000
+C4100054,2026-01-27,Norte,Medicina general,0,45000
+C4100055,2026-01-28,Sur,Medicina general,0,45000
+C4100056,2026-01-28,Norte,Medicina general,0,45000
+C4100057,2026-01-28,Centro,Dermatologia,1,90000
+C4100058,2026-01-28,Centro,Odontologia,0,70000
+C4100059,2026-01-28,Sur,Odontologia,0,70000
+C4100060,2026-01-29,Sur,Cardiologia,0,130000
+C4100061,2026-01-29,Norte,Odontologia,0,70000
+C4100062,2026-01-29,Norte,Medicina general,0,45000
+C4100063,2026-01-29,Centro,Cardiologia,0,130000
+C4100064,2026-01-29,Norte,Medicina general,0,45000
+C4100065,2026-01-30,Centro,Dermatologia,0,90000
+C4100066,2026-01-30,Centro,Medicina general,1,45000
+C4100067,2026-01-30,Norte,Medicina general,1,45000
+C4100068,2026-01-30,Norte,Dermatologia,0,90000
+C4100069,2026-01-30,Sur,Odontologia,1,70000
+C4100070,2026-01-31,Centro,Cardiologia,0,130000
+C4100071,2026-02-01,Norte,Medicina general,1,45000
+C4100072,2026-02-01,Norte,Cardiologia,0,130000
+C4100073,2026-02-01,Norte,Dermatologia,0,90000
+C4100074,2026-02-02,Norte,Medicina general,1,45000
+C4100075,2026-02-02,Centro,Cardiologia,0,130000
+C4100076,2026-02-02,Norte,Odontologia,0,70000
+C4100077,2026-02-02,Norte,Odontologia,0,70000
+C4100078,2026-02-03,Norte,Medicina general,1,45000
+C4100079,2026-02-04,Sur,Medicina general,1,45000
+C4100080,2026-02-04,Norte,Medicina general,0,45000
+C4100081,2026-02-04,Sur,Odontologia,0,70000
+C4100082,2026-02-05,Norte,Medicina general,0,45000
+C4100083,2026-02-06,Centro,Dermatologia,0,90000
+C4100084,2026-02-06,Centro,Cardiologia,0,130000
+C4100085,2026-02-06,Norte,Medicina general,0,45000
+C4100086,2026-02-07,Sur,Dermatologia,1,90000
+C4100087,2026-02-07,Norte,Medicina general,0,45000
+C4100088,2026-02-07,Sur,Odontologia,0,70000
+C4100089,2026-02-08,Centro,Cardiologia,0,130000
+C4100090,2026-02-08,Norte,Odontologia,0,70000
+C4100091,2026-02-10,Centro,Dermatologia,1,90000
+C4100092,2026-02-10,Centro,Odontologia,0,70000
+C4100093,2026-02-10,Centro,Medicina general,1,45000
+C4100094,2026-02-10,Sur,Dermatologia,0,90000
+C4100095,2026-02-11,Centro,Cardiologia,1,130000
+C4100096,2026-02-11,Norte,Medicina general,0,45000
+C4100097,2026-02-11,Centro,Odontologia,1,70000
+C4100098,2026-02-12,Centro,Odontologia,0,70000
+C4100099,2026-02-12,Centro,Medicina general,0,45000
+C4100100,2026-02-12,Centro,Medicina general,0,45000
+C4100101,2026-02-12,Norte,Medicina general,0,45000
+C4100102,2026-02-12,Sur,Dermatologia,1,90000
+C4100103,2026-02-12,Centro,Dermatologia,1,90000
+C4100104,2026-02-13,Centro,Odontologia,0,70000
+C4100105,2026-02-13,Centro,Odontologia,0,70000
+C4100106,2026-02-13,Centro,Odontologia,0,70000
+C4100107,2026-02-14,Centro,Odontologia,1,70000
+C4100108,2026-02-14,Centro,Medicina general,0,45000
+C4100109,2026-02-14,Sur,Odontologia,0,70000
+C4100110,2026-02-15,Norte,Medicina general,0,45000
+C4100111,2026-02-15,Sur,Medicina general,1,45000
+C4100112,2026-02-16,Norte,Dermatologia,1,90000
+C4100113,2026-02-17,Centro,Medicina general,0,45000
+C4100114,2026-02-17,Norte,Medicina general,0,45000
+C4100115,2026-02-17,Centro,Dermatologia,1,90000
+C4100116,2026-02-17,Centro,Odontologia,1,70000
+C4100117,2026-02-17,Norte,Dermatologia,1,90000
+C4100118,2026-02-17,Sur,Medicina general,0,45000
+C4100119,2026-02-18,Norte,Odontologia,0,70000
+C4100120,2026-02-18,Norte,Medicina general,1,45000
+C4100121,2026-02-18,Centro,Dermatologia,1,90000
+C4100122,2026-02-19,Norte,Dermatologia,1,90000
+C4100123,2026-02-20,Norte,Cardiologia,1,130000
+C4100124,2026-02-20,Sur,Dermatologia,1,90000
+C4100125,2026-02-20,Norte,Cardiologia,1,130000
+C4100126,2026-02-20,Sur,Odontologia,0,70000
+C4100127,2026-02-21,Centro,Medicina general,0,45000
+C4100128,2026-02-21,Centro,Medicina general,0,45000
+C4100129,2026-02-21,Sur,Dermatologia,0,90000
+C4100130,2026-02-21,Norte,Odontologia,0,70000
+C4100131,2026-02-21,Norte,Medicina general,1,45000
+C4100132,2026-02-21,Centro,Odontologia,0,70000
+C4100133,2026-02-22,Norte,Dermatologia,0,90000
+C4100134,2026-02-22,Centro,Dermatologia,0,90000
+C4100135,2026-02-22,Norte,Medicina general,0,45000
+C4100136,2026-02-22,Centro,Medicina general,1,45000
+C4100137,2026-02-22,Centro,Odontologia,0,70000
+C4100138,2026-02-22,Centro,Dermatologia,1,90000
+C4100139,2026-02-23,Centro,Medicina general,0,45000
+C4100140,2026-02-23,Sur,Medicina general,0,45000
+C4100141,2026-02-24,Sur,Odontologia,1,70000
+C4100142,2026-02-24,Norte,Medicina general,0,45000
+C4100143,2026-02-24,Centro,Medicina general,0,45000
+C4100144,2026-02-24,Centro,Dermatologia,1,90000
+C4100145,2026-02-24,Norte,Odontologia,0,70000
+C4100146,2026-02-25,Centro,Dermatologia,0,90000
+C4100147,2026-02-25,Sur,Medicina general,1,45000
+C4100148,2026-02-25,Norte,Odontologia,0,70000
+C4100149,2026-02-25,Norte,Cardiologia,0,130000
+C4100150,2026-02-26,Sur,Cardiologia,0,130000
+C4100151,2026-02-26,Sur,Odontologia,0,70000
+C4100152,2026-02-26,Centro,Medicina general,0,45000
+C4100153,2026-02-26,Centro,Cardiologia,0,130000
+C4100154,2026-02-27,Norte,Dermatologia,0,90000
+C4100155,2026-02-27,Centro,Dermatologia,0,90000
+C4100156,2026-02-28,Sur,Medicina general,0,45000
+C4100157,2026-02-28,Centro,Medicina general,1,45000
+C4100158,2026-02-28,Centro,Dermatologia,1,90000
+C4100159,2026-02-28,Centro,Medicina general,1,45000
+C4100160,2026-02-28,Sur,Odontologia,0,70000
+C4100161,2026-02-28,Sur,Medicina general,0,45000
+C4100162,2026-03-01,Sur,Medicina general,0,45000
+C4100163,2026-03-01,Norte,Odontologia,0,70000
+C4100164,2026-03-01,Centro,Odontologia,1,70000
+C4100165,2026-03-01,Centro,Odontologia,0,70000
+C4100166,2026-03-02,Centro,Cardiologia,0,130000
+C4100167,2026-03-02,Centro,Cardiologia,0,130000
+C4100168,2026-03-02,Norte,Dermatologia,1,90000
+C4100169,2026-03-02,Norte,Odontologia,0,70000
+C4100170,2026-03-03,Centro,Medicina general,0,45000
+C4100171,2026-03-03,Sur,Odontologia,1,70000
+C4100172,2026-03-03,Norte,Dermatologia,1,90000
+C4100173,2026-03-03,Norte,Medicina general,0,45000
+C4100174,2026-03-03,Centro,Dermatologia,0,90000
+C4100175,2026-03-04,Centro,Cardiologia,0,130000
+C4100176,2026-03-04,Sur,Medicina general,1,45000
+C4100177,2026-03-04,Sur,Cardiologia,0,130000
+C4100178,2026-03-05,Sur,Cardiologia,1,130000
+C4100179,2026-03-05,Centro,Medicina general,0,45000
+C4100180,2026-03-05,Centro,Medicina general,0,45000
+C4100181,2026-03-05,Centro,Medicina general,1,45000
+C4100182,2026-03-06,Sur,Medicina general,0,45000
+C4100183,2026-03-06,Sur,Odontologia,0,70000
+C4100184,2026-03-06,Norte,Dermatologia,0,90000
+C4100185,2026-03-06,Centro,Medicina general,0,45000
+C4100186,2026-03-07,Sur,Medicina general,1,45000
+C4100187,2026-03-08,Norte,Odontologia,0,70000
+C4100188,2026-03-08,Sur,Dermatologia,0,90000
+C4100189,2026-03-08,Centro,Cardiologia,0,130000
+C4100190,2026-03-09,Norte,Dermatologia,0,90000
+C4100191,2026-03-09,Norte,Medicina general,0,45000
+C4100192,2026-03-09,Norte,Odontologia,1,70000
+C4100193,2026-03-10,Centro,Odontologia,0,70000
+C4100194,2026-03-10,Norte,Medicina general,1,45000
+C4100195,2026-03-11,Norte,Dermatologia,0,90000
+C4100196,2026-03-11,Norte,Dermatologia,0,90000
+C4100197,2026-03-11,Norte,Odontologia,0,70000
+C4100198,2026-03-11,Sur,Medicina general,1,45000
+C4100199,2026-03-11,Norte,Cardiologia,0,130000
+C4100200,2026-03-12,Norte,Cardiologia,1,130000
+C4100201,2026-03-12,Sur,Medicina general,0,45000
+C4100202,2026-03-12,Centro,Medicina general,0,45000
+C4100203,2026-03-12,Norte,Odontologia,0,70000
+C4100204,2026-03-13,Centro,Medicina general,0,45000
+C4100205,2026-03-14,Centro,Odontologia,0,70000
+C4100206,2026-03-15,Centro,Odontologia,0,70000
+C4100207,2026-03-15,Sur,Cardiologia,0,130000
+C4100208,2026-03-15,Centro,Dermatologia,0,90000
+C4100209,2026-03-15,Norte,Odontologia,0,70000
+C4100210,2026-03-16,Sur,Medicina general,0,45000
+C4100211,2026-03-16,Norte,Odontologia,1,70000
+C4100212,2026-03-17,Centro,Medicina general,1,45000
+C4100213,2026-03-17,Centro,Odontologia,0,70000
+C4100214,2026-03-18,Norte,Medicina general,0,45000
+C4100215,2026-03-18,Norte,Medicina general,1,45000
+C4100216,2026-03-20,Centro,Dermatologia,0,90000
+C4100217,2026-03-20,Norte,Odontologia,1,70000
+C4100218,2026-03-20,Sur,Medicina general,1,45000
+C4100219,2026-03-21,Norte,Dermatologia,0,90000
+C4100220,2026-03-21,Centro,Medicina general,1,45000
+C4100221,2026-03-21,Centro,Medicina general,0,45000
+C4100222,2026-03-21,Sur,Odontologia,0,70000
+C4100223,2026-03-21,Centro,Dermatologia,1,90000
+C4100224,2026-03-21,Sur,Cardiologia,0,130000
+C4100225,2026-03-22,Norte,Medicina general,0,45000
+C4100226,2026-03-22,Centro,Medicina general,0,45000
+C4100227,2026-03-22,Centro,Medicina general,0,45000
+C4100228,2026-03-22,Centro,Dermatologia,0,90000
+C4100229,2026-03-22,Norte,Medicina general,0,45000
+C4100230,2026-03-22,Sur,Dermatologia,1,90000
+C4100231,2026-03-22,Sur,Cardiologia,1,130000
+C4100232,2026-03-22,Centro,Medicina general,0,45000
+C4100233,2026-03-23,Centro,Odontologia,1,70000
+C4100234,2026-03-23,Centro,Medicina general,0,45000
+C4100235,2026-03-23,Sur,Dermatologia,1,90000
+C4100236,2026-03-23,Centro,Odontologia,0,70000
+C4100237,2026-03-24,Norte,Medicina general,1,45000
+C4100238,2026-03-25,Sur,Odontologia,0,70000
+C4100239,2026-03-25,Centro,Medicina general,1,45000
+C4100240,2026-03-25,Sur,Odontologia,0,70000
+C4100241,2026-03-25,Centro,Cardiologia,0,130000
+C4100242,2026-03-26,Centro,Cardiologia,0,130000
+C4100243,2026-03-26,Centro,Medicina general,0,45000
+C4100244,2026-03-26,Centro,Dermatologia,1,90000
+C4100245,2026-03-27,Centro,Odontologia,1,70000
+C4100246,2026-03-28,Centro,Odontologia,0,70000
+C4100247,2026-03-28,Norte,Medicina general,0,45000
+C4100248,2026-03-28,Sur,Medicina general,0,45000
+C4100249,2026-03-29,Centro,Medicina general,0,45000
+C4100250,2026-03-29,Centro,Cardiologia,1,130000
+C4100251,2026-03-29,Norte,Medicina general,0,45000
+C4100252,2026-03-30,Centro,Medicina general,1,45000
+C4100253,2026-03-30,Norte,Odontologia,0,70000
+C4100254,2026-03-30,Sur,Medicina general,0,45000
+C4100255,2026-03-30,Centro,Odontologia,0,70000
+C4100256,2026-03-30,Sur,Dermatologia,0,90000
+C4100257,2026-03-31,Norte,Dermatologia,1,90000
+C4100258,2026-04-01,Norte,Dermatologia,1,90000
+C4100259,2026-04-01,Centro,Medicina general,1,45000
+C4100260,2026-04-02,Norte,Dermatologia,0,90000
+C4100261,2026-04-02,Centro,Medicina general,1,45000
+C4100262,2026-04-02,Sur,Dermatologia,0,90000
+C4100263,2026-04-03,Norte,Medicina general,0,45000
+C4100264,2026-04-03,Sur,Dermatologia,0,90000
+C4100265,2026-04-03,Norte,Dermatologia,1,90000
+C4100266,2026-04-03,Centro,Cardiologia,0,130000
+C4100267,2026-04-03,Centro,Odontologia,0,70000
+C4100268,2026-04-04,Norte,Dermatologia,0,90000
+C4100269,2026-04-05,Sur,Medicina general,0,45000
+C4100270,2026-04-06,Norte,Medicina general,0,45000
+C4100271,2026-04-07,Norte,Odontologia,0,70000
+C4100272,2026-04-07,Sur,Odontologia,1,70000
+C4100273,2026-04-08,Sur,Medicina general,0,45000
+C4100274,2026-04-08,Sur,Cardiologia,1,130000
+C4100275,2026-04-08,Centro,Medicina general,0,45000
+C4100276,2026-04-09,Centro,Medicina general,0,45000
+C4100277,2026-04-09,Norte,Medicina general,0,45000
+C4100278,2026-04-10,Centro,Odontologia,0,70000
+C4100279,2026-04-10,Sur,Odontologia,0,70000
+C4100280,2026-04-10,Centro,Dermatologia,1,90000
+C4100281,2026-04-11,Norte,Dermatologia,0,90000
+C4100282,2026-04-12,Norte,Medicina general,1,45000
+C4100283,2026-04-13,Norte,Dermatologia,1,90000
+C4100284,2026-04-13,Centro,Odontologia,1,70000
+C4100285,2026-04-13,Centro,Odontologia,0,70000
+C4100286,2026-04-14,Sur,Medicina general,1,45000
+C4100287,2026-04-14,Centro,Odontologia,1,70000
+C4100288,2026-04-14,Centro,Medicina general,0,45000
+C4100289,2026-04-14,Centro,Medicina general,0,45000
+C4100290,2026-04-15,Centro,Medicina general,0,45000
+C4100291,2026-04-15,Sur,Medicina general,1,45000
+C4100292,2026-04-15,Centro,Cardiologia,0,130000
+C4100293,2026-04-16,Centro,Medicina general,0,45000
+C4100294,2026-04-16,Centro,Dermatologia,0,90000
+C4100295,2026-04-16,Sur,Odontologia,1,70000
+C4100296,2026-04-16,Norte,Medicina general,0,45000
+C4100297,2026-04-17,Sur,Odontologia,0,70000
+C4100298,2026-04-17,Norte,Odontologia,0,70000
+C4100299,2026-04-18,Centro,Dermatologia,0,90000
+C4100300,2026-04-18,Sur,Medicina general,0,45000
+C4100301,2026-04-18,Sur,Medicina general,0,45000
+C4100302,2026-04-19,Norte,Odontologia,0,70000
+C4100303,2026-04-19,Sur,Dermatologia,0,90000
+C4100304,2026-04-19,Norte,Medicina general,1,45000
+C4100305,2026-04-20,Norte,Dermatologia,0,90000
+C4100306,2026-04-20,Norte,Medicina general,0,45000
+C4100307,2026-04-21,Centro,Medicina general,0,45000
+C4100308,2026-04-21,Sur,Medicina general,0,45000
+C4100309,2026-04-22,Sur,Dermatologia,1,90000
+C4100310,2026-04-23,Sur,Medicina general,1,45000
+C4100311,2026-04-23,Sur,Cardiologia,0,130000
+C4100312,2026-04-24,Centro,Dermatologia,0,90000
+C4100313,2026-04-24,Norte,Dermatologia,0,90000
+C4100314,2026-04-24,Norte,Odontologia,0,70000
+C4100315,2026-04-25,Norte,Medicina general,0,45000
+C4100316,2026-04-26,Centro,Medicina general,0,45000
+C4100317,2026-04-26,Centro,Odontologia,1,70000
+C4100318,2026-04-27,Centro,Medicina general,0,45000
+C4100319,2026-04-27,Centro,Cardiologia,0,130000
+C4100320,2026-04-28,Centro,Medicina general,1,45000
+C4100321,2026-04-28,Sur,Dermatologia,0,90000
+C4100322,2026-04-28,Centro,Medicina general,1,45000
+C4100323,2026-04-29,Norte,Medicina general,0,45000
+C4100324,2026-04-29,Sur,Medicina general,1,45000
+C4100325,2026-04-30,Centro,Medicina general,1,45000
+C4100326,2026-04-30,Sur,Medicina general,0,45000
+C4100327,2026-04-30,Norte,Medicina general,0,45000
+C4100328,2026-04-30,Sur,Dermatologia,0,90000
+C4100329,2026-04-30,Sur,Medicina general,0,45000
+C4100330,2026-04-30,Centro,Dermatologia,0,90000
+C4100331,2026-05-01,Norte,Medicina general,1,45000
+C4100332,2026-05-01,Norte,Medicina general,0,45000
+C4100333,2026-05-01,Centro,Odontologia,0,70000
+C4100334,2026-05-02,Centro,Medicina general,0,45000
+C4100335,2026-05-02,Centro,Medicina general,1,45000
+C4100336,2026-05-03,Centro,Dermatologia,0,90000
+C4100337,2026-05-04,Norte,Medicina general,0,45000
+C4100338,2026-05-05,Norte,Odontologia,1,70000
+C4100339,2026-05-05,Centro,Medicina general,1,45000
+C4100340,2026-05-06,Norte,Medicina general,0,45000
+C4100341,2026-05-06,Centro,Dermatologia,1,90000
+C4100342,2026-05-06,Sur,Odontologia,0,70000
+C4100343,2026-05-06,Centro,Dermatologia,1,90000
+C4100344,2026-05-08,Norte,Medicina general,0,45000
+C4100345,2026-05-08,Norte,Odontologia,0,70000
+C4100346,2026-05-09,Centro,Cardiologia,0,130000
+C4100347,2026-05-09,Norte,Medicina general,0,45000
+C4100348,2026-05-09,Norte,Odontologia,0,70000
+C4100349,2026-05-09,Sur,Dermatologia,0,90000
+C4100350,2026-05-09,Norte,Cardiologia,0,130000
+C4100351,2026-05-09,Norte,Odontologia,0,70000
+C4100352,2026-05-10,Norte,Medicina general,0,45000
+C4100353,2026-05-10,Centro,Medicina general,1,45000
+C4100354,2026-05-10,Centro,Cardiologia,0,130000
+C4100355,2026-05-10,Centro,Dermatologia,0,90000
+C4100356,2026-05-11,Norte,Medicina general,0,45000
+C4100357,2026-05-11,Sur,Medicina general,0,45000
+C4100358,2026-05-11,Centro,Medicina general,0,45000
+C4100359,2026-05-11,Sur,Dermatologia,0,90000
+C4100360,2026-05-12,Centro,Dermatologia,1,90000
+C4100361,2026-05-12,Norte,Medicina general,0,45000
+C4100362,2026-05-12,Sur,Medicina general,1,45000
+C4100363,2026-05-12,Norte,Medicina general,0,45000
+C4100364,2026-05-12,Centro,Odontologia,1,70000
+C4100365,2026-05-12,Centro,Medicina general,0,45000
+C4100366,2026-05-13,Sur,Medicina general,1,45000
+C4100367,2026-05-13,Centro,Medicina general,0,45000
+C4100368,2026-05-13,Sur,Odontologia,0,70000
+C4100369,2026-05-14,Centro,Cardiologia,0,130000
+C4100370,2026-05-14,Norte,Medicina general,1,45000
+C4100371,2026-05-14,Norte,Medicina general,0,45000
+C4100372,2026-05-14,Sur,Dermatologia,1,90000
+C4100373,2026-05-14,Centro,Odontologia,0,70000
+C4100374,2026-05-15,Norte,Odontologia,0,70000
+C4100375,2026-05-15,Sur,Odontologia,0,70000
+C4100376,2026-05-15,Norte,Medicina general,0,45000
+C4100377,2026-05-15,Centro,Cardiologia,0,130000
+C4100378,2026-05-15,Centro,Odontologia,1,70000
+C4100379,2026-05-15,Centro,Medicina general,0,45000
+C4100380,2026-05-16,Sur,Medicina general,0,45000
+C4100381,2026-05-16,Centro,Cardiologia,0,130000
+C4100382,2026-05-16,Norte,Dermatologia,1,90000
+C4100383,2026-05-17,Centro,Medicina general,1,45000
+C4100384,2026-05-17,Norte,Medicina general,0,45000
+C4100385,2026-05-18,Sur,Dermatologia,1,90000
+C4100386,2026-05-19,Sur,Medicina general,0,45000
+C4100387,2026-05-19,Sur,Medicina general,0,45000
+C4100388,2026-05-19,Sur,Medicina general,0,45000
+C4100389,2026-05-19,Centro,Medicina general,0,45000
+C4100390,2026-05-19,Norte,Medicina general,0,45000
+C4100391,2026-05-19,Norte,Medicina general,1,45000
+C4100392,2026-05-19,Centro,Medicina general,1,45000
+C4100393,2026-05-20,Norte,Medicina general,0,45000
+C4100394,2026-05-20,Norte,Odontologia,0,70000
+C4100395,2026-05-20,Norte,Odontologia,0,70000
+C4100396,2026-05-21,Norte,Dermatologia,0,90000
+C4100397,2026-05-21,Norte,Medicina general,0,45000
+C4100398,2026-05-21,Centro,Cardiologia,0,130000
+C4100399,2026-05-21,Centro,Dermatologia,0,90000
+C4100400,2026-05-21,Norte,Odontologia,0,70000
+C4100401,2026-05-21,Norte,Odontologia,0,70000
+C4100402,2026-05-22,Centro,Cardiologia,0,130000
+C4100403,2026-05-22,Centro,Odontologia,1,70000
+C4100404,2026-05-22,Norte,Medicina general,0,45000
+C4100405,2026-05-22,Centro,Dermatologia,0,90000
+C4100406,2026-05-22,Sur,Odontologia,0,70000
+C4100407,2026-05-23,Norte,Medicina general,0,45000
+C4100408,2026-05-23,Centro,Medicina general,0,45000
+C4100409,2026-05-23,Norte,Cardiologia,0,130000
+C4100410,2026-05-25,Sur,Dermatologia,1,90000
+C4100411,2026-05-25,Norte,Dermatologia,0,90000
+C4100412,2026-05-25,Centro,Medicina general,0,45000
+C4100413,2026-05-26,Sur,Dermatologia,1,90000
+C4100414,2026-05-26,Sur,Medicina general,0,45000
+C4100415,2026-05-29,Sur,Odontologia,1,70000
+C4100416,2026-05-30,Centro,Dermatologia,0,90000
+C4100417,2026-05-31,Centro,Odontologia,1,70000
+C4100418,2026-05-31,Norte,Medicina general,1,45000
+C4100419,2026-06-01,Centro,Medicina general,1,45000
+C4100420,2026-06-01,Sur,Medicina general,0,45000
+C4100421,2026-06-01,Sur,Odontologia,0,70000
+C4100422,2026-06-02,Centro,Medicina general,0,45000
+C4100423,2026-06-03,Centro,Medicina general,0,45000
+C4100424,2026-06-03,Centro,Cardiologia,0,130000
+C4100425,2026-06-04,Centro,Cardiologia,0,130000
+C4100426,2026-06-04,Norte,Medicina general,0,45000
+C4100427,2026-06-05,Centro,Medicina general,0,45000
+C4100428,2026-06-05,Norte,Medicina general,0,45000
+C4100429,2026-06-05,Norte,Odontologia,0,70000
+C4100430,2026-06-05,Norte,Cardiologia,0,130000
+C4100431,2026-06-05,Centro,Medicina general,1,45000
+C4100432,2026-06-05,Centro,Medicina general,0,45000
+C4100433,2026-06-05,Centro,Odontologia,1,70000
+C4100434,2026-06-07,Centro,Medicina general,0,45000
+C4100435,2026-06-07,Centro,Medicina general,0,45000
+C4100436,2026-06-07,Norte,Odontologia,1,70000
+C4100437,2026-06-07,Centro,Dermatologia,1,90000
+C4100438,2026-06-08,Norte,Medicina general,0,45000
+C4100439,2026-06-08,Centro,Cardiologia,0,130000
+C4100440,2026-06-08,Sur,Dermatologia,0,90000
+C4100441,2026-06-08,Norte,Medicina general,0,45000
+C4100442,2026-06-08,Norte,Dermatologia,0,90000
+C4100443,2026-06-09,Sur,Medicina general,1,45000
+C4100444,2026-06-09,Centro,Dermatologia,1,90000
+C4100445,2026-06-09,Norte,Odontologia,0,70000
+C4100446,2026-06-10,Norte,Medicina general,0,45000
+C4100447,2026-06-10,Sur,Medicina general,1,45000
+C4100448,2026-06-10,Norte,Odontologia,1,70000
+C4100449,2026-06-10,Centro,Medicina general,0,45000
+C4100450,2026-06-10,Sur,Medicina general,0,45000
+C4100451,2026-06-11,Norte,Odontologia,0,70000
+C4100452,2026-06-11,Sur,Cardiologia,0,130000
+C4100453,2026-06-11,Centro,Medicina general,1,45000
+C4100454,2026-06-12,Norte,Medicina general,0,45000
+C4100455,2026-06-12,Sur,Odontologia,0,70000
+C4100456,2026-06-13,Centro,Odontologia,0,70000
+C4100457,2026-06-13,Norte,Medicina general,1,45000
+C4100458,2026-06-14,Centro,Dermatologia,0,90000
+C4100459,2026-06-15,Sur,Odontologia,1,70000
+C4100460,2026-06-15,Centro,Dermatologia,0,90000
+C4100461,2026-06-16,Norte,Medicina general,0,45000
+C4100462,2026-06-17,Norte,Medicina general,1,45000
+C4100463,2026-06-17,Centro,Cardiologia,0,130000
+C4100464,2026-06-17,Sur,Medicina general,0,45000
+C4100465,2026-06-18,Centro,Dermatologia,1,90000
+C4100466,2026-06-18,Centro,Cardiologia,0,130000
+C4100467,2026-06-18,Centro,Medicina general,0,45000
+C4100468,2026-06-19,Centro,Medicina general,0,45000
+C4100469,2026-06-19,Norte,Cardiologia,1,130000
+C4100470,2026-06-19,Sur,Medicina general,0,45000
+C4100471,2026-06-19,Sur,Dermatologia,0,90000
+C4100472,2026-06-19,Norte,Odontologia,1,70000
+C4100473,2026-06-20,Centro,Dermatologia,0,90000
+C4100474,2026-06-20,Sur,Odontologia,0,70000
+C4100475,2026-06-21,Sur,Medicina general,0,45000
+C4100476,2026-06-21,Sur,Odontologia,0,70000
+C4100477,2026-06-21,Centro,Cardiologia,0,130000
+C4100478,2026-06-21,Centro,Dermatologia,0,90000
+C4100479,2026-06-21,Norte,Medicina general,0,45000
+C4100480,2026-06-22,Centro,Medicina general,0,45000
+C4100481,2026-06-22,Sur,Medicina general,0,45000
+C4100482,2026-06-23,Centro,Odontologia,0,70000
+C4100483,2026-06-23,Centro,Odontologia,0,70000
+C4100484,2026-06-24,Norte,Cardiologia,0,130000
+C4100485,2026-06-25,Sur,Odontologia,0,70000
+C4100486,2026-06-25,Centro,Medicina general,1,45000
+C4100487,2026-06-25,Norte,Medicina general,0,45000
+C4100488,2026-06-25,Sur,Medicina general,0,45000
+C4100489,2026-06-26,Centro,Medicina general,1,45000
+C4100490,2026-06-26,Norte,Odontologia,0,70000
+C4100491,2026-06-27,Centro,Cardiologia,0,130000
+C4100492,2026-06-28,Centro,Medicina general,1,45000
+C4100493,2026-06-28,Centro,Medicina general,0,45000
+C4100494,2026-06-28,Centro,Medicina general,0,45000
+C4100495,2026-06-28,Norte,Medicina general,0,45000
+C4100496,2026-06-28,Sur,Dermatologia,0,90000
+C4100497,2026-06-29,Sur,Dermatologia,0,90000
+C4100498,2026-06-29,Sur,Medicina general,0,45000
+C4100499,2026-06-29,Norte,Medicina general,0,45000
+C4100500,2026-06-29,Sur,Medicina general,0,45000
+C4100501,2026-06-29,Centro,Odontologia,0,70000
+C4100502,2026-06-30,Norte,Medicina general,0,45000
+C4100503,2026-06-30,Norte,Medicina general,0,45000
+C4100504,2026-07-01,Centro,Medicina general,0,45000
+C4100505,2026-07-01,Norte,Medicina general,1,45000
+C4100506,2026-07-01,Centro,Odontologia,1,70000
+C4100507,2026-07-01,Sur,Dermatologia,0,90000
+C4100508,2026-07-01,Norte,Dermatologia,1,90000
+C4100509,2026-07-01,Norte,Medicina general,0,45000
+C4100510,2026-07-02,Norte,Dermatologia,0,90000
+C4100511,2026-07-02,Centro,Odontologia,0,70000
+C4100512,2026-07-03,Centro,Odontologia,0,70000
+C4100513,2026-07-03,Sur,Odontologia,0,70000
+C4100514,2026-07-03,Sur,Medicina general,0,45000
+C4100515,2026-07-04,Sur,Dermatologia,1,90000
+C4100516,2026-07-04,Centro,Odontologia,0,70000
+C4100517,2026-07-05,Centro,Medicina general,1,45000
+C4100518,2026-07-05,Norte,Dermatologia,1,90000
+C4100519,2026-07-05,Centro,Medicina general,0,45000
+C4100520,2026-07-06,Norte,Medicina general,0,45000
+C4100521,2026-07-07,Centro,Dermatologia,1,90000
+C4100522,2026-07-07,Centro,Dermatologia,0,90000
+C4100523,2026-07-07,Centro,Medicina general,1,45000
+C4100524,2026-07-08,Centro,Medicina general,0,45000
+C4100525,2026-07-09,Centro,Medicina general,0,45000
+C4100526,2026-07-09,Norte,Medicina general,0,45000
+C4100527,2026-07-09,Norte,Cardiologia,0,130000
+C4100528,2026-07-09,Norte,Medicina general,1,45000
+C4100529,2026-07-10,Norte,Medicina general,0,45000
+C4100530,2026-07-10,Centro,Odontologia,0,70000
+C4100531,2026-07-10,Centro,Medicina general,0,45000
+C4100532,2026-07-10,Centro,Odontologia,1,70000
+C4100533,2026-07-10,Norte,Medicina general,0,45000
+C4100534,2026-07-10,Centro,Cardiologia,0,130000
+C4100535,2026-07-10,Sur,Odontologia,1,70000
+C4100536,2026-07-11,Sur,Medicina general,0,45000
+C4100537,2026-07-11,Centro,Medicina general,0,45000
+C4100538,2026-07-12,Centro,Odontologia,1,70000
+C4100539,2026-07-12,Norte,Medicina general,1,45000
+C4100540,2026-07-12,Centro,Medicina general,1,45000
+C4100541,2026-07-13,Norte,Odontologia,1,70000
+C4100542,2026-07-13,Norte,Dermatologia,0,90000
+C4100543,2026-07-14,Centro,Medicina general,1,45000
+C4100544,2026-07-15,Norte,Odontologia,0,70000
+C4100545,2026-07-15,Norte,Medicina general,0,45000
+C4100546,2026-07-16,Sur,Dermatologia,0,90000
+C4100547,2026-07-16,Sur,Odontologia,1,70000
+C4100548,2026-07-16,Sur,Medicina general,0,45000
+C4100549,2026-07-16,Norte,Medicina general,1,45000
+C4100550,2026-07-17,Centro,Odontologia,0,70000
+C4100551,2026-07-17,Centro,Cardiologia,0,130000
+C4100552,2026-07-17,Norte,Odontologia,1,70000
+C4100553,2026-07-17,Sur,Medicina general,1,45000
+C4100554,2026-07-17,Centro,Medicina general,0,45000
+C4100555,2026-07-17,Centro,Odontologia,1,70000
+C4100556,2026-07-18,Sur,Medicina general,0,45000
+C4100557,2026-07-19,Centro,Dermatologia,0,90000
+C4100558,2026-07-19,Centro,Odontologia,0,70000
+C4100559,2026-07-19,Norte,Medicina general,1,45000
+C4100560,2026-07-19,Centro,Medicina general,0,45000
+C4100561,2026-07-19,Centro,Medicina general,1,45000
+C4100562,2026-07-20,Norte,Odontologia,0,70000
+C4100563,2026-07-21,Norte,Medicina general,0,45000
+C4100564,2026-07-22,Norte,Cardiologia,0,130000
+C4100565,2026-07-22,Centro,Medicina general,0,45000
+C4100566,2026-07-22,Norte,Medicina general,1,45000
+C4100567,2026-07-22,Sur,Cardiologia,0,130000
+C4100568,2026-07-23,Sur,Medicina general,0,45000
+C4100569,2026-07-23,Norte,Dermatologia,0,90000
+C4100570,2026-07-24,Norte,Medicina general,0,45000
+C4100571,2026-07-24,Centro,Cardiologia,0,130000
+C4100572,2026-07-24,Centro,Cardiologia,1,130000
+C4100573,2026-07-24,Centro,Odontologia,0,70000
+C4100574,2026-07-24,Centro,Medicina general,1,45000
+C4100575,2026-07-25,Sur,Medicina general,0,45000
+C4100576,2026-07-25,Sur,Medicina general,1,45000
+C4100577,2026-07-26,Sur,Medicina general,0,45000
+C4100578,2026-07-26,Norte,Medicina general,0,45000
+C4100579,2026-07-26,Centro,Cardiologia,1,130000
+C4100580,2026-07-26,Norte,Medicina general,0,45000
+C4100581,2026-07-27,Norte,Odontologia,1,70000
+C4100582,2026-07-27,Centro,Medicina general,0,45000
+C4100583,2026-07-28,Centro,Odontologia,0,70000
+C4100584,2026-07-28,Norte,Dermatologia,0,90000
+C4100585,2026-07-28,Norte,Odontologia,0,70000
+C4100586,2026-07-29,Centro,Odontologia,0,70000
+C4100587,2026-07-29,Norte,Dermatologia,1,90000
+C4100588,2026-07-29,Sur,Cardiologia,1,130000
+C4100589,2026-07-29,Centro,Odontologia,0,70000
+C4100590,2026-07-29,Norte,Medicina general,1,45000
+C4100591,2026-07-30,Centro,Odontologia,1,70000
+C4100592,2026-07-31,Sur,Dermatologia,1,90000
+C4100593,2026-07-31,Norte,Medicina general,0,45000
+C4100594,2026-07-31,Sur,Dermatologia,0,90000
+C4100595,2026-08-01,Norte,Medicina general,0,45000
+C4100596,2026-08-01,Centro,Medicina general,0,45000
+C4100597,2026-08-01,Norte,Medicina general,1,45000
+C4100598,2026-08-01,Centro,Medicina general,0,45000
+C4100599,2026-08-02,Centro,Odontologia,0,70000
+C4100600,2026-08-02,Sur,Odontologia,0,70000
+C4100601,2026-08-02,Norte,Odontologia,0,70000
+C4100602,2026-08-02,Centro,Medicina general,0,45000
+C4100603,2026-08-02,Centro,Odontologia,1,70000
+C4100604,2026-08-02,Norte,Medicina general,0,45000
+C4100605,2026-08-02,Sur,Medicina general,0,45000
+C4100606,2026-08-03,Sur,Medicina general,0,45000
+C4100607,2026-08-03,Norte,Medicina general,0,45000
+C4100608,2026-08-03,Centro,Medicina general,1,45000
+C4100609,2026-08-03,Centro,Odontologia,1,70000
+C4100610,2026-08-03,Norte,Odontologia,0,70000
+C4100611,2026-08-04,Centro,Odontologia,0,70000
+C4100612,2026-08-04,Sur,Medicina general,0,45000
+C4100613,2026-08-04,Centro,Medicina general,0,45000
+C4100614,2026-08-04,Centro,Odontologia,0,70000
+C4100615,2026-08-05,Norte,Dermatologia,1,90000
+C4100616,2026-08-05,Norte,Odontologia,0,70000
+C4100617,2026-08-05,Centro,Odontologia,0,70000
+C4100618,2026-08-05,Centro,Odontologia,1,70000
+C4100619,2026-08-05,Centro,Medicina general,0,45000
+C4100620,2026-08-06,Sur,Odontologia,0,70000
+C4100621,2026-08-06,Centro,Dermatologia,0,90000
+C4100622,2026-08-06,Sur,Odontologia,0,70000
+C4100623,2026-08-07,Centro,Odontologia,0,70000
+C4100624,2026-08-07,Sur,Medicina general,0,45000
+C4100625,2026-08-08,Norte,Medicina general,1,45000
+C4100626,2026-08-08,Norte,Odontologia,0,70000
+C4100627,2026-08-08,Norte,Odontologia,1,70000
+C4100628,2026-08-09,Centro,Dermatologia,1,90000
+C4100629,2026-08-09,Sur,Odontologia,1,70000
+C4100630,2026-08-09,Centro,Medicina general,0,45000
+C4100631,2026-08-10,Centro,Odontologia,0,70000
+C4100632,2026-08-10,Sur,Medicina general,0,45000
+C4100633,2026-08-10,Norte,Medicina general,1,45000
+C4100634,2026-08-10,Sur,Dermatologia,0,90000
+C4100635,2026-08-11,Norte,Medicina general,0,45000
+C4100636,2026-08-11,Centro,Medicina general,0,45000
+C4100637,2026-08-11,Sur,Medicina general,1,45000
+C4100638,2026-08-11,Centro,Dermatologia,0,90000
+C4100639,2026-08-12,Centro,Odontologia,1,70000
+C4100640,2026-08-13,Norte,Medicina general,0,45000
+C4100641,2026-08-13,Centro,Dermatologia,1,90000
+C4100642,2026-08-13,Norte,Odontologia,0,70000
+C4100643,2026-08-13,Norte,Odontologia,0,70000
+C4100644,2026-08-14,Sur,Odontologia,0,70000
+C4100645,2026-08-14,Centro,Dermatologia,0,90000
+C4100646,2026-08-14,Centro,Medicina general,1,45000
+C4100647,2026-08-15,Centro,Medicina general,0,45000
+C4100648,2026-08-15,Norte,Dermatologia,1,90000
+C4100649,2026-08-15,Norte,Medicina general,1,45000
+C4100650,2026-08-15,Centro,Odontologia,1,70000
+C4100651,2026-08-16,Centro,Dermatologia,0,90000
+C4100652,2026-08-16,Norte,Odontologia,0,70000
+C4100653,2026-08-16,Centro,Cardiologia,0,130000
+C4100654,2026-08-17,Centro,Medicina general,0,45000
+C4100655,2026-08-17,Centro,Odontologia,0,70000
+C4100656,2026-08-17,Sur,Odontologia,0,70000
+C4100657,2026-08-18,Sur,Odontologia,0,70000
+C4100658,2026-08-18,Sur,Odontologia,0,70000
+C4100659,2026-08-18,Sur,Dermatologia,0,90000
+C4100660,2026-08-19,Norte,Medicina general,0,45000
+C4100661,2026-08-19,Norte,Medicina general,0,45000
+C4100662,2026-08-19,Sur,Medicina general,0,45000
+C4100663,2026-08-19,Sur,Medicina general,1,45000
+C4100664,2026-08-20,Sur,Medicina general,1,45000
+C4100665,2026-08-20,Norte,Medicina general,0,45000
+C4100666,2026-08-20,Norte,Cardiologia,1,130000
+C4100667,2026-08-20,Centro,Medicina general,0,45000
+C4100668,2026-08-20,Sur,Cardiologia,1,130000
+C4100669,2026-08-21,Norte,Cardiologia,0,130000
+C4100670,2026-08-21,Sur,Dermatologia,1,90000
+C4100671,2026-08-21,Norte,Odontologia,0,70000
+C4100672,2026-08-22,Norte,Odontologia,0,70000
+C4100673,2026-08-22,Norte,Medicina general,1,45000
+C4100674,2026-08-22,Centro,Medicina general,0,45000
+C4100675,2026-08-22,Centro,Odontologia,0,70000
+C4100676,2026-08-22,Centro,Dermatologia,0,90000
+C4100677,2026-08-23,Sur,Odontologia,0,70000
+C4100678,2026-08-23,Centro,Medicina general,0,45000
+C4100679,2026-08-23,Norte,Cardiologia,0,130000
+C4100680,2026-08-23,Centro,Medicina general,0,45000
+C4100681,2026-08-23,Norte,Dermatologia,0,90000
+C4100682,2026-08-25,Sur,Cardiologia,1,130000
+C4100683,2026-08-26,Norte,Dermatologia,0,90000
+C4100684,2026-08-26,Sur,Medicina general,0,45000
+C4100685,2026-08-26,Centro,Medicina general,0,45000
+C4100686,2026-08-26,Sur,Dermatologia,1,90000
+C4100687,2026-08-27,Sur,Dermatologia,0,90000
+C4100688,2026-08-27,Norte,Medicina general,0,45000
+C4100689,2026-08-27,Norte,Dermatologia,0,90000
+C4100690,2026-08-27,Norte,Dermatologia,0,90000
+C4100691,2026-08-27,Centro,Medicina general,0,45000
+C4100692,2026-08-27,Norte,Medicina general,0,45000
+C4100693,2026-08-28,Norte,Medicina general,0,45000
+C4100694,2026-08-29,Centro,Odontologia,0,70000
+C4100695,2026-08-29,Sur,Medicina general,0,45000
+C4100696,2026-08-29,Norte,Medicina general,1,45000
+C4100697,2026-08-29,Norte,Odontologia,0,70000
+C4100698,2026-08-29,Norte,Odontologia,0,70000
+C4100699,2026-08-29,Sur,Medicina general,1,45000
+C4100700,2026-08-30,Centro,Medicina general,1,45000
+C4100701,2026-08-31,Norte,Cardiologia,0,130000
+C4100702,2026-08-31,Norte,Dermatologia,0,90000
+C4100703,2026-08-31,Sur,Odontologia,0,70000
+C4100704,2026-08-31,Norte,Cardiologia,0,130000
+C4100705,2026-09-01,Centro,Odontologia,1,70000
+C4100706,2026-09-01,Centro,Medicina general,0,45000
+C4100707,2026-09-02,Centro,Medicina general,0,45000
+C4100708,2026-09-02,Centro,Odontologia,1,70000
+C4100709,2026-09-02,Sur,Cardiologia,0,130000
+C4100710,2026-09-02,Centro,Cardiologia,0,130000
+C4100711,2026-09-02,Centro,Cardiologia,0,130000
+C4100712,2026-09-03,Sur,Medicina general,0,45000
+C4100713,2026-09-03,Sur,Cardiologia,1,130000
+C4100714,2026-09-04,Norte,Medicina general,1,45000
+C4100715,2026-09-04,Norte,Cardiologia,0,130000
+C4100716,2026-09-04,Centro,Dermatologia,1,90000
+C4100717,2026-09-04,Sur,Medicina general,0,45000
+C4100718,2026-09-04,Centro,Odontologia,1,70000
+C4100719,2026-09-05,Norte,Medicina general,0,45000
+C4100720,2026-09-05,Norte,Odontologia,0,70000
+C4100721,2026-09-06,Centro,Cardiologia,0,130000
+C4100722,2026-09-07,Sur,Medicina general,0,45000
+C4100723,2026-09-07,Norte,Dermatologia,1,90000
+C4100724,2026-09-07,Centro,Medicina general,1,45000
+C4100725,2026-09-07,Centro,Medicina general,0,45000
+C4100726,2026-09-08,Centro,Odontologia,0,70000
+C4100727,2026-09-08,Sur,Dermatologia,0,90000
+C4100728,2026-09-08,Norte,Medicina general,0,45000
+C4100729,2026-09-08,Centro,Medicina general,0,45000
+C4100730,2026-09-08,Norte,Dermatologia,1,90000
+C4100731,2026-09-08,Centro,Medicina general,0,45000
+C4100732,2026-09-08,Centro,Odontologia,0,70000
+C4100733,2026-09-09,Norte,Dermatologia,0,90000
+C4100734,2026-09-09,Centro,Cardiologia,0,130000
+C4100735,2026-09-09,Norte,Medicina general,0,45000
+C4100736,2026-09-09,Sur,Medicina general,0,45000
+C4100737,2026-09-09,Norte,Dermatologia,0,90000
+C4100738,2026-09-09,Sur,Medicina general,1,45000
+C4100739,2026-09-09,Norte,Cardiologia,1,130000
+C4100740,2026-09-09,Centro,Medicina general,0,45000
+C4100741,2026-09-10,Norte,Dermatologia,1,90000
+C4100742,2026-09-10,Centro,Medicina general,0,45000
+C4100743,2026-09-10,Norte,Medicina general,0,45000
+C4100744,2026-09-10,Norte,Odontologia,0,70000
+C4100745,2026-09-10,Norte,Dermatologia,0,90000
+C4100746,2026-09-11,Centro,Odontologia,0,70000
+C4100747,2026-09-11,Centro,Odontologia,0,70000
+C4100748,2026-09-11,Centro,Medicina general,0,45000
+C4100749,2026-09-11,Centro,Odontologia,0,70000
+C4100750,2026-09-12,Sur,Odontologia,0,70000
+C4100751,2026-09-12,Sur,Cardiologia,0,130000
+C4100752,2026-09-13,Norte,Odontologia,1,70000
+C4100753,2026-09-13,Centro,Dermatologia,0,90000
+C4100754,2026-09-13,Centro,Dermatologia,1,90000
+C4100755,2026-09-13,Centro,Odontologia,0,70000
+C4100756,2026-09-14,Centro,Medicina general,0,45000
+C4100757,2026-09-15,Centro,Cardiologia,0,130000
+C4100758,2026-09-15,Centro,Dermatologia,1,90000
+C4100759,2026-09-15,Centro,Cardiologia,1,130000
+C4100760,2026-09-15,Centro,Medicina general,0,45000
+C4100761,2026-09-16,Centro,Odontologia,1,70000
+C4100762,2026-09-16,Centro,Odontologia,0,70000
+C4100763,2026-09-16,Centro,Cardiologia,0,130000
+C4100764,2026-09-16,Sur,Dermatologia,1,90000
+C4100765,2026-09-16,Norte,Medicina general,0,45000
+C4100766,2026-09-16,Centro,Medicina general,1,45000
+C4100767,2026-09-17,Norte,Odontologia,0,70000
+C4100768,2026-09-17,Centro,Medicina general,0,45000
+C4100769,2026-09-17,Norte,Odontologia,1,70000
+C4100770,2026-09-17,Norte,Dermatologia,0,90000
+C4100771,2026-09-18,Centro,Odontologia,1,70000
+C4100772,2026-09-19,Sur,Medicina general,0,45000
+C4100773,2026-09-19,Norte,Cardiologia,0,130000
+C4100774,2026-09-19,Norte,Medicina general,0,45000
+C4100775,2026-09-20,Sur,Medicina general,0,45000
+C4100776,2026-09-20,Centro,Cardiologia,0,130000
+C4100777,2026-09-20,Sur,Medicina general,0,45000
+C4100778,2026-09-20,Norte,Dermatologia,0,90000
+C4100779,2026-09-20,Sur,Odontologia,1,70000
+C4100780,2026-09-21,Sur,Odontologia,1,70000
+C4100781,2026-09-22,Centro,Odontologia,0,70000
+C4100782,2026-09-22,Sur,Cardiologia,0,130000
+C4100783,2026-09-22,Norte,Odontologia,0,70000
+C4100784,2026-09-22,Centro,Odontologia,0,70000
+C4100785,2026-09-24,Norte,Odontologia,0,70000
+C4100786,2026-09-24,Norte,Medicina general,0,45000
+C4100787,2026-09-25,Centro,Medicina general,1,45000
+C4100788,2026-09-25,Centro,Medicina general,0,45000
+C4100789,2026-09-25,Centro,Cardiologia,0,130000
+C4100790,2026-09-26,Norte,Medicina general,1,45000
+C4100791,2026-09-26,Norte,Cardiologia,0,130000
+C4100792,2026-09-27,Centro,Odontologia,1,70000
+C4100793,2026-09-28,Centro,Dermatologia,1,90000
+C4100794,2026-09-28,Centro,Medicina general,1,45000
+C4100795,2026-09-28,Centro,Medicina general,0,45000
+C4100796,2026-09-28,Sur,Medicina general,0,45000
+C4100797,2026-09-28,Centro,Medicina general,0,45000
+C4100798,2026-09-28,Sur,Medicina general,1,45000
+C4100799,2026-09-29,Centro,Medicina general,1,45000
+C4100800,2026-09-29,Norte,Cardiologia,1,130000
+C4100801,2026-09-29,Norte,Medicina general,1,45000
+C4100802,2026-09-30,Norte,Dermatologia,0,90000
+C4100803,2026-09-30,Sur,Medicina general,0,45000
+C4100804,2026-10-01,Sur,Odontologia,0,70000
+C4100805,2026-10-01,Sur,Medicina general,0,45000
+C4100806,2026-10-01,Norte,Dermatologia,1,90000
+C4100807,2026-10-02,Centro,Medicina general,0,45000
+C4100808,2026-10-02,Centro,Cardiologia,1,130000
+C4100809,2026-10-03,Centro,Odontologia,0,70000
+C4100810,2026-10-03,Centro,Dermatologia,0,90000
+C4100811,2026-10-04,Sur,Medicina general,1,45000
+C4100812,2026-10-04,Centro,Cardiologia,0,130000
+C4100813,2026-10-04,Norte,Odontologia,0,70000
+C4100814,2026-10-04,Norte,Medicina general,0,45000
+C4100815,2026-10-04,Norte,Medicina general,0,45000
+C4100816,2026-10-05,Centro,Odontologia,1,70000
+C4100817,2026-10-05,Centro,Dermatologia,0,90000
+C4100818,2026-10-05,Norte,Odontologia,0,70000
+C4100819,2026-10-06,Sur,Cardiologia,1,130000
+C4100820,2026-10-07,Centro,Medicina general,0,45000
+C4100821,2026-10-08,Sur,Medicina general,0,45000
+C4100822,2026-10-08,Centro,Medicina general,0,45000
+C4100823,2026-10-08,Centro,Dermatologia,0,90000
+C4100824,2026-10-08,Centro,Odontologia,0,70000
+C4100825,2026-10-09,Centro,Medicina general,1,45000
+C4100826,2026-10-09,Centro,Cardiologia,0,130000
+C4100827,2026-10-09,Centro,Medicina general,0,45000
+C4100828,2026-10-09,Centro,Dermatologia,0,90000
+C4100829,2026-10-09,Sur,Medicina general,1,45000
+C4100830,2026-10-09,Norte,Dermatologia,1,90000
+C4100831,2026-10-09,Centro,Cardiologia,0,130000
+C4100832,2026-10-10,Norte,Medicina general,1,45000
+C4100833,2026-10-10,Sur,Odontologia,0,70000
+C4100834,2026-10-11,Centro,Cardiologia,0,130000
+C4100835,2026-10-11,Sur,Cardiologia,0,130000
+C4100836,2026-10-12,Sur,Medicina general,1,45000
+C4100837,2026-10-12,Centro,Medicina general,0,45000
+C4100838,2026-10-12,Centro,Medicina general,0,45000
+C4100839,2026-10-12,Centro,Medicina general,0,45000
+C4100840,2026-10-12,Centro,Medicina general,0,45000
+C4100841,2026-10-12,Norte,Odontologia,0,70000
+C4100842,2026-10-14,Sur,Dermatologia,1,90000
+C4100843,2026-10-14,Centro,Cardiologia,0,130000
+C4100844,2026-10-14,Centro,Medicina general,0,45000
+C4100845,2026-10-15,Centro,Odontologia,0,70000
+C4100846,2026-10-15,Centro,Odontologia,0,70000
+C4100847,2026-10-16,Centro,Odontologia,0,70000
+C4100848,2026-10-16,Centro,Odontologia,0,70000
+C4100849,2026-10-16,Sur,Cardiologia,1,130000
+C4100850,2026-10-17,Norte,Odontologia,0,70000
+C4100851,2026-10-17,Norte,Odontologia,0,70000
+C4100852,2026-10-18,Sur,Odontologia,0,70000
+C4100853,2026-10-18,Centro,Medicina general,0,45000
+C4100854,2026-10-18,Centro,Odontologia,0,70000
+C4100855,2026-10-18,Centro,Dermatologia,0,90000
+C4100856,2026-10-18,Sur,Cardiologia,0,130000
+C4100857,2026-10-18,Centro,Medicina general,0,45000
+C4100858,2026-10-19,Norte,Medicina general,1,45000
+C4100859,2026-10-19,Sur,Dermatologia,1,90000
+C4100860,2026-10-19,Sur,Medicina general,0,45000
+C4100861,2026-10-20,Centro,Cardiologia,0,130000
+C4100862,2026-10-20,Centro,Medicina general,0,45000
+C4100863,2026-10-20,Norte,Medicina general,0,45000
+C4100864,2026-10-21,Centro,Medicina general,0,45000
+C4100865,2026-10-21,Centro,Medicina general,0,45000
+C4100866,2026-10-22,Norte,Odontologia,0,70000
+C4100867,2026-10-23,Centro,Medicina general,1,45000
+C4100868,2026-10-23,Centro,Odontologia,1,70000
+C4100869,2026-10-24,Sur,Odontologia,0,70000
+C4100870,2026-10-24,Centro,Odontologia,1,70000
+C4100871,2026-10-24,Norte,Dermatologia,0,90000
+C4100872,2026-10-24,Centro,Dermatologia,0,90000
+C4100873,2026-10-24,Centro,Medicina general,0,45000
+C4100874,2026-10-25,Sur,Medicina general,0,45000
+C4100875,2026-10-25,Norte,Medicina general,0,45000
+C4100876,2026-10-25,Centro,Medicina general,1,45000
+C4100877,2026-10-25,Norte,Medicina general,0,45000
+C4100878,2026-10-26,Centro,Medicina general,0,45000
+C4100879,2026-10-26,Sur,Dermatologia,1,90000
+C4100880,2026-10-26,Norte,Dermatologia,0,90000
+C4100881,2026-10-27,Centro,Dermatologia,0,90000
+C4100882,2026-10-27,Norte,Medicina general,0,45000
+C4100883,2026-10-27,Norte,Cardiologia,0,130000
+C4100884,2026-10-27,Centro,Odontologia,1,70000
+C4100885,2026-10-27,Norte,Dermatologia,0,90000
+C4100886,2026-10-27,Sur,Medicina general,0,45000
+C4100887,2026-10-28,Norte,Cardiologia,0,130000
+C4100888,2026-10-28,Centro,Medicina general,0,45000
+C4100889,2026-10-28,Sur,Medicina general,0,45000
+C4100890,2026-10-29,Sur,Odontologia,0,70000
+C4100891,2026-10-29,Centro,Medicina general,0,45000
+C4100892,2026-10-29,Norte,Dermatologia,1,90000
+C4100893,2026-10-29,Norte,Dermatologia,0,90000
+C4100894,2026-10-30,Sur,Odontologia,0,70000
+C4100895,2026-10-30,Centro,Medicina general,0,45000
+C4100896,2026-10-30,Sur,Odontologia,0,70000
+C4100897,2026-10-31,Norte,Cardiologia,0,130000
+C4100898,2026-10-31,Sur,Cardiologia,1,130000
+C4100899,2026-10-31,Centro,Odontologia,0,70000
